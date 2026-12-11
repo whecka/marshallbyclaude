@@ -223,19 +223,19 @@
 
   /* Rooms page loading screen. Olive empties <main> before its rooms are drawn,
      so keep a copy of the loader in place until the room cards actually appear. */
-  const loader = $(".booking-loader");
-  if (loader) {
-    const keep = loader.cloneNode(true); keep.classList.add("is-floating");
+  const tpl = $("#booking-loader-tpl");
+  if (tpl) {
+    const keep = tpl.content.firstElementChild.cloneNode(true); keep.classList.add("is-floating");
     const t0 = Date.now();
     const tick = () => {
-      const root = d.getElementById("olive-root");
-      if (root && root.querySelector("img") && root.offsetHeight > 240) { keep.remove(); return; }
-      if (!loader.isConnected && !keep.isConnected) { if (root) root.before(keep); else d.getElementById("brx-content")?.after(keep); }
+      const root = d.getElementById("olive-root"), inMain = $("#brx-content .booking-loader");
+      if (root && root.offsetHeight > 240) { keep.remove(); return; }
+      if (!inMain && !keep.isConnected) { if (root) root.before(keep); else d.getElementById("brx-content")?.after(keep); }
       if (Date.now() - t0 > 12000) {
-        [loader, keep].forEach((l) => { if (l.isConnected) { $(".booking-loader__text", l).hidden = true; $(".booking-loader__fail", l).hidden = false; l.classList.add("is-stalled"); } });
+        [inMain, keep].forEach((l) => { if (l && l.isConnected) { $(".booking-loader__text", l).hidden = true; $(".booking-loader__fail", l).hidden = false; l.classList.add("is-stalled"); } });
         return;
       }
-      setTimeout(tick, 150);
+      setTimeout(tick, 120);
     };
     tick();
   }

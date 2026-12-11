@@ -27,3 +27,10 @@ description: "Original floors and doors, tall ceilings, and memorable architectu
     <span class="booking-loader__fail" hidden>The reservation window is taking longer than usual. Please refresh, or call <a href="{{ site.phoneHref }}">{{ site.phone }}</a> and the front desk will book your stay directly.</span>
   </div>
 </main>
+<template id="booking-loader-tpl">
+  <div class="booking-loader" role="status">
+    <span class="booking-loader__mark">{% svg "lettermark" %}</span>
+    <span class="booking-loader__text">{% draft "rooms-loading" %}Gathering rooms &amp; rates…{% enddraft %}</span>
+    <span class="booking-loader__fail" hidden>The reservation window is taking longer than usual. Please refresh, or call <a href="{{ site.phoneHref }}">{{ site.phone }}</a> and the front desk will book your stay directly.</span>
+  </div>
+</template>
