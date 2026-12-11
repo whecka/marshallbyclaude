@@ -57,6 +57,7 @@ export const SOURCES = {
   "social-wine": [`${P}/3 Amenities/MH 5-8-25 -16.webp`, "half"],
   "breakfast-buffet": [`${P}/3 Amenities/MH-Breakfast-6.webp`, "half"],
   "breakfast-table": [`${P}/3 Amenities/Breakfast-14.webp`, "half"],
+  "breakfast-atrium": [`${P}/3 Amenities/SED00359.jpg`, "half"],
   "breakfast-coffee": [`${P}/3 Amenities/MH-Breakfast.webp`, "half"],
   "robe": [`${P}/3 Amenities/Robe-0279.webp`, "half"],
   "library-2": [`${W}/Library/Library 2.webp`, "half"],

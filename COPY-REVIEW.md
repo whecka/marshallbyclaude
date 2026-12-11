@@ -50,9 +50,10 @@ These notes disappear automatically at midnight on January 1.
 
 | ID | Page | Draft |
 |---|---|---|
+| `explore-intro` | Explore Savannah, intro (trimmed; concierge reference removed) | Savannah’s the perfect place for a few days away, and The Marshall House puts you right in the center of everything you’ll want to see. Here are a few favorites close by. Need a dinner reservation or a tour? Just ask at the front desk. |
+| `rooms-loading` | Rooms, loading screen | Gathering rooms & rates… (and, after 12 seconds, a note to refresh or call) |
 | `lineup-note` | Amenities, under the weekly lineup | The lineup changes from time to time; the front desk always has the latest. |
 | `404` | Not-found page | The page you were after has wandered off, as guests in a 175-year-old hotel sometimes do. |
-| (fallback) | Rooms, shown only if the booking engine fails to load | "Booking is taking a moment…" with the phone number. |
 | (consent) | Cookie notice | "This site uses cookies to understand how it's used and to show relevant offers…" |
 
 ## Factual edits to existing copy (not drafts, but please confirm)
@@ -67,5 +68,5 @@ These notes disappear automatically at midnight on January 1.
 
 1. Will non-guests / additional guests still be able to buy breakfast, and at what price? (Currently $15.95 on Amenities and $20 in the FAQ.) The January copy leaves price out.
 2. Do children under 13 still "eat free" in the new format? Left out of the January copy.
-3. Is the weekly entertainment lineup (from the calendar sign) current? It's in `src/_data/entertainment.json`.
+3. The entertainment lineup now comes from the monthly calendar PDFs in `/calendars` (see `calendars/README.md`).
 4. New photography for the grab-and-go breakfast and the tea social. Stand-ins for now: coffee being poured at breakfast, and the Library.

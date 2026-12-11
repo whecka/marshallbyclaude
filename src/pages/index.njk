@@ -6,7 +6,7 @@ preloadImage: exterior-11
 ---
 {% if site.renovation.enabled %}{% set renoSlot = true %}{% endif %}
 <section class="hero" aria-label="The Marshall House">
-  <div class="hero__stage" data-olive-insertion-target="true">
+  <div class="hero__stage" id="brxe-dbfefp">{# Olive mounts the trip pill into this element by its ID (configured in Olive) #}
     <div class="hero__slide is-active">{% img "exterior-11", "the exterior of the Marshall House in Savannah Georgia in summer", { eager: true, sizes: "100vw" } %}</div>
     <div class="hero__slide">{% img "lobby-4", "the checkerboard floor and grand stair in the lobby of the Marshall House", { sizes: "100vw" } %}</div>
     <div class="hero__slide">{% img "savannah-skyline", "the skyline of Savannah at dusk, as seen from the riverfront", { sizes: "100vw" } %}</div>
@@ -58,19 +58,21 @@ preloadImage: exterior-11
     <div class="carousel__track" tabindex="0" aria-label="Room types">
       {%- for r in rooms %}
       <article class="carousel__item">
-        {% img r.img, r.alt, { sizes: "(min-width: 1230px) 1080px, 88vw", cls: "notch" } %}
+        {% img r.img, r.alt, { sizes: "(min-width: 900px) 520px, 84vw", cls: "notch" } %}
         <div class="carousel__meta">
-          <div><h3>{{ r.name }}</h3><div class="quote-caps">“{{ r.quote }}”</div></div>
-          <a class="btn notch" href="/rooms/">Explore Rooms</a>
+          <div><h3>{{ r.name }}</h3><div class="room-quote">“{{ r.quote }}”</div></div>
+          <a class="link-arrow" href="/rooms/">Explore {% svg "arrow-long" %}</a>
         </div>
       </article>
       {%- endfor %}
     </div>
-    <div class="carousel__nav">
-      <button type="button" data-prev aria-label="Previous room">{% svg "caret-left" %}</button>
-      <button type="button" data-next aria-label="Next room">{% svg "caret-right" %}</button>
+    <div class="carousel__foot">
+      <div class="carousel__count caps" aria-live="polite"></div>
+      <div class="carousel__nav">
+        <button type="button" data-prev aria-label="Previous room">{% svg "caret-left" %}</button>
+        <button type="button" data-next aria-label="Next room">{% svg "caret-right" %}</button>
+      </div>
     </div>
-    <div class="carousel__count caps" aria-live="polite"></div>
   </div>
 </section>
 
@@ -80,11 +82,11 @@ preloadImage: exterior-11
     <div class="feature__pics" data-reveal>
       {% era "current" %}
         <div class="a">{% img "social-wine", "The spread of cheeses, crackers, grapes, and other bites, with red and white wine, at the evening social at the Marshall House", { sizes: "(min-width: 900px) 40vw, 70vw", ratio: "4/3", cls: "notch" } %}</div>
-        <div class="b">{% img "breakfast-table", "breakfast with coffee and biscuits on a table in the atrium of the Marshall House", { sizes: "(min-width: 900px) 34vw, 60vw", ratio: "4/3", cls: "notch" } %}</div>
+        <div class="b">{% img "breakfast-atrium", "a guest sits down to breakfast with coffee, fruit, and a bagel in the atrium of the Marshall House", { sizes: "(min-width: 900px) 34vw, 60vw", ratio: "4/3", cls: "notch" } %}</div>
       {% endera %}
       {% era "new" %}
         <div class="a">{% img "library-2", "the Library at the Marshall House, where the Evening Tea Social is held, with its fireplace and portrait of Mary Marshall", { sizes: "(min-width: 900px) 40vw, 70vw", ratio: "4/3", cls: "notch" } %}</div>
-        <div class="b">{% img "breakfast-coffee", "freshly brewed coffee being poured at breakfast in the Marshall House atrium", { sizes: "(min-width: 900px) 34vw, 60vw", ratio: "4/3", cls: "notch" } %}</div>
+        <div class="b">{% img "breakfast-atrium", "a guest sits down to breakfast with coffee, fruit, and a bagel in the atrium of the Marshall House", { sizes: "(min-width: 900px) 34vw, 60vw", ratio: "4/3", cls: "notch" } %}</div>
       {% endera %}
     </div>
     <div class="stack" data-reveal style="--d:.15s">

@@ -1,0 +1,5 @@
+{#- Server-rendered week starting on the build date (the browser re-renders for today) -#}
+{%- set wk = entertainment.days | week -%}
+{%- for d in wk %}
+<li data-day="{{ d.weekday }}"{% if loop.first %} class="is-today"{% endif %}><span class="day">{{ d.short }}<small>{{ d.label }}</small></span><span class="what">{% if d.acts.length %}{% for a in d.acts %}<span class="act-name">{{ a.name }}</span><span class="who">{{ a.act }}{% if a.note %} · {{ a.note }}{% endif %}</span>{% endfor %}{% else %}<span class="who tba">To be announced</span>{% endif %}</span></li>
+{%- endfor %}

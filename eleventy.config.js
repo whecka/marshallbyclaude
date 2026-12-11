@@ -64,6 +64,17 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addFilter("slug", (s) => String(s).toLowerCase().replace(/[’']/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""));
   eleventyConfig.addFilter("cats", (list) => [...new Set(list.map((x) => x.cat).filter(Boolean))].sort());
+  // Seven nights starting today (Savannah time), for the entertainment card
+  eleventyConfig.addFilter("week", (days = {}, start) => {
+    const fmt = (d, o) => new Intl.DateTimeFormat("en-US", { timeZone: "UTC", ...o }).format(d);
+    const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(start ? new Date(start) : new Date());
+    const base = new Date(today + "T00:00:00Z");
+    return Array.from({ length: 7 }, (_, i) => {
+      const d = new Date(base.getTime() + i * 864e5);
+      const key = d.toISOString().slice(0, 10);
+      return { key, weekday: fmt(d, { weekday: "long" }), short: fmt(d, { weekday: "short" }), label: fmt(d, { month: "short", day: "numeric" }), acts: days[key] || [] };
+    });
+  });
   eleventyConfig.addFilter("json", (v) => JSON.stringify(v));
   eleventyConfig.addFilter("year", () => new Date().getFullYear());
   eleventyConfig.addGlobalData("buildEra", site.buildEra);

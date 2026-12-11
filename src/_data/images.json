@@ -755,5 +755,17 @@
   ],
   "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADwBACdASoYABgAPu1gqU4ppSOiMBgMATAdiUAW2Qpjukex3gkk3tuq3DGlX7jmqAAA/r93CAi42IP5Ox4wWP0bx783FUXfda7AJr8zI8wt3VFG20c1VqtyitwN0kutao/3GtWa3I8Qe3+FVHvFmWfahobuOI6r6p3Y33V4HroPUAAA",
   "src": "Map/Map Photos/savannah theatre.webp"
+ },
+ "breakfast-atrium": {
+  "w": 2576,
+  "h": 1717,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAQBACdASoYABAAPu1kqk4ppaQiMAgBMB2JYgCsABnx96kjb/V/zaWwAAD+8N+t6ip2tbIO45QUNQEMaKAB9t8R2AmN6hbEwgva3gcTSt0UCtyeOebPkS3LwSb53nu0XoUgi9PwikQAAA==",
+  "src": "Photography/3 Amenities/SED00359.jpg"
  }
 }

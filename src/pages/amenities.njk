@@ -9,23 +9,20 @@ ogImage: veranda-3
   <div class="page-hero__img">{% img "veranda-3", "ivy and rocking chairs on the veranda of the Marshall House", { eager: true, sizes: "(min-width: 1400px) 1320px, 94vw", pos: "50% 60%" } %}</div>
   <div class="page-hero__head">
     <h1>Amenities</h1>
-    <div>
-      {% era "current" %}
-      <p class="lede">Start your day with a delicious breakfast in the atrium, then head out to discover the charm of Savannah. Each night, unwind at our Evening Reception with wine, hors d’oeuvres, and live music, trivia, or local history. There’s lots to love about a stay at The Marshall House. All amenities are covered by our standard nightly {{ site.amenityFee }} fee.</p>
-      <div class="note"><strong>Coming January 1</strong>{% draft "amenities-note" %}Breakfast becomes a grab-and-go selection of thoughtfully curated, locally made fare with freshly brewed coffee, and the evening wine reception becomes an Evening Tea Social, with premium teas, pastries, finger sandwiches, and the same signature entertainment. The nightly amenity fee and the hours for both stay the same, and the front desk will share the details at check-in.{% enddraft %}</div>
-      {% endera %}
-      {% era "new" %}
-      <p class="lede">{% draft "amenities-intro" %}Start your day with a grab-and-go breakfast and a cup of freshly brewed coffee, then head out to discover the charm of Savannah. Each evening, unwind at the Evening Tea Social with premium teas, pastries, finger sandwiches, and live music, trivia, or local history.{% enddraft %} There’s lots to love about a stay at The Marshall House. All amenities are covered by our standard nightly {{ site.amenityFee }} fee.</p>
-      {% endera %}
-    </div>
+    {% era "current" %}<p class="lede">Start your day with a delicious breakfast in the atrium, then head out to discover the charm of Savannah. Each night, unwind at our Evening Reception with wine, hors d’oeuvres, and live music, trivia, or local history. There’s lots to love about a stay at The Marshall House. All amenities are covered by our standard nightly {{ site.amenityFee }} fee.</p>{% endera %}
+    {% era "new" %}<p class="lede">{% draft "amenities-intro" %}Start your day with a grab-and-go breakfast and a cup of freshly brewed coffee, then head out to discover the charm of Savannah. Each evening, unwind at the Evening Tea Social with premium teas, pastries, finger sandwiches, and live music, trivia, or local history.{% enddraft %} There’s lots to love about a stay at The Marshall House. All amenities are covered by our standard nightly {{ site.amenityFee }} fee.</p>{% endera %}
   </div>
 </section>
+
+{% era "current" %}
+<div class="wrap after-hero"><div class="note"><strong>Coming January 1</strong>{% draft "amenities-note" %}Breakfast becomes a grab-and-go selection of thoughtfully curated, locally made fare with freshly brewed coffee, and the evening wine reception becomes an Evening Tea Social, with premium teas, pastries, finger sandwiches, and the same signature entertainment. The nightly amenity fee and the hours for both stay the same, and the front desk will share the details at check-in.{% enddraft %}</div></div>
+{% endera %}
 
 {# ── Breakfast ── #}
 <section class="section" aria-labelledby="breakfast-h">
   <div class="wrap amenity">
     <div data-reveal>
-      {% era "current" %}{% img "breakfast-buffet", "A breakfast spread in the atrium of the Marshall House", { sizes: "(min-width: 900px) 46vw, 94vw", cls: "notch" } %}{% endera %}
+      {% era "current" %}{% img "breakfast-atrium", "a guest sits down to breakfast with coffee, fruit, and a bagel in the atrium of the Marshall House", { sizes: "(min-width: 900px) 46vw, 94vw", cls: "notch" } %}{% endera %}
       {% era "new" %}
       <div class="broadside" aria-hidden="true">
         <span class="bs-ambroise">The Marshall House</span>
@@ -56,7 +53,7 @@ ogImage: veranda-3
           <li>Freshly brewed coffee</li>
           <li>Included in the nightly amenity fee</li>
         </ul>
-        {% img "breakfast-coffee", "freshly brewed coffee being poured at breakfast in the Marshall House atrium", { sizes: "(min-width: 900px) 40vw, 94vw", cls: "notch", ratio: "16/9" } %}
+        {% img "breakfast-atrium", "a guest sits down to breakfast with coffee, fruit, and a bagel in the atrium of the Marshall House", { sizes: "(min-width: 900px) 40vw, 94vw", cls: "notch", ratio: "16/9" } %}
       {% endera %}
     </div>
   </div>
@@ -101,22 +98,25 @@ ogImage: veranda-3
   </div>
 </section>
 
-{# ── Weekly entertainment, set like the lobby calendar sign ── #}
+{# ── Nightly entertainment, set like the lobby calendar sign. Data: /calendars (monthly PDFs) ── #}
 <section class="section" style="padding-top:0" aria-labelledby="lineup-h">
   <div class="wrap-text">
-    <div class="broadside" data-reveal>
-      <span class="bs-wide" style="font-size:clamp(1.1rem,.8rem + 1.4vw,2.1rem)">This week’s nightly</span>
-      <h2 class="bs-stilson" id="lineup-h" style="color:var(--navy)">Entertainment</h2>
+    <div class="broadside lineup-card" data-reveal>
+      <span class="bs-wide">This week’s nightly</span>
+      <h2 class="bs-stilson bs-fit" id="lineup-h">Entertainment</h2>
       {% era "current", "span" %}<span class="bs-gothic">Wine &amp; cheese at 5, entertainment at 5:30</span>{% endera %}
       {% era "new", "span" %}<span class="bs-gothic">Tea at 5, entertainment at 5:30</span>{% endera %}
-      <ul class="lineup">
-        {%- for n in entertainment.nights %}
-        <li data-day="{{ n.day }}"><span class="day">{{ n.day }}</span><span class="what">{{ n.kind }}<span class="who">{{ n.who }}</span></span></li>
-        {%- endfor %}
-      </ul>
+      <ul class="lineup" data-lineup aria-live="polite">{% include "partials/lineup-week.njk" %}</ul>
     </div>
+    {% if entertainment.months.length %}
+    <details class="month-lineup" data-month-lineup>
+      <summary><span data-month-label>The full {{ entertainment.months[entertainment.months.length - 1].label.split(" ")[0] }} lineup</span>{% svg "plus", "ico" %}</summary>
+      <ol class="month-list" data-month-list></ol>
+    </details>
+    {% endif %}
     <p class="small center" style="margin-top:1rem">{% draft "lineup-note" %}The lineup changes from time to time; the front desk always has the latest.{% enddraft %}</p>
   </div>
+  <script type="application/json" id="lineup-data">{{ { days: entertainment.days, recurring: entertainment.recurring, months: entertainment.months } | json | safe }}</script>
 </section>
 
 <section class="section" style="padding-top:0">

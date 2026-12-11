@@ -19,7 +19,7 @@ ERA=new npm run build   # build as if it were after January 1
 | Rooms on the homepage slider | `src/_data/rooms.json` |
 | Explore Savannah places (map pins) | `src/_data/destinations.json` |
 | Offers & promo codes | `src/_data/offers.json` |
-| Weekly entertainment lineup | `src/_data/entertainment.json` |
+| Nightly entertainment | Monthly calendar PDFs in `calendars/` (see `calendars/README.md`); standing acts and fixes in `calendars/overrides.json` |
 | Press & awards | `src/_data/press.json` |
 | Styles | `src/assets/css/main.css` (inlined into every page at build) |
 | Behavior | `src/assets/js/main.js` |
@@ -53,7 +53,7 @@ Use it in a page with `{% img "slug-name", "alt text", { sizes: "100vw" } %}`. I
 
 ## Third parties (same accounts as the WordPress site)
 
-- **Olive** booking engine: property `ol_pty_VKEo6CksGmXSt7pgsej`. The search bar mounts on the homepage hero and the rooms widget on /rooms/ (elements with `data-olive-insertion-target`). Promo links use `/rooms/#/marshall-house-savannah/group?promo=CODE`.
+- **Olive** booking engine: property `ol_pty_VKEo6CksGmXSt7pgsej`. Olive's own settings place the trip pill inside `#brxe-dbfefp` on the homepage (the hero) and the rooms widget right after `main#brx-content` on /rooms/ (clearing that element first, which is how the loading screen disappears). Those IDs come from the old WordPress build; keep them, or ask Olive to update the selectors if they change. Promo links use `/rooms/#/marshall-house-savannah/group?promo=CODE`.
 - **Google Tag Manager** `GTM-KMDCZDQS`, loaded after the page is interactive, with Consent Mode v2 (denied until the visitor accepts). This replaces the Complianz WordPress plugin.
 - **Klaviyo** company `YrmiiQ`, footer form `SDAenh`.
 - **Mapbox** map on the homepage and Explore Savannah; the library loads only when the map is about to scroll into view. The public token is read from the `MAPBOX_TOKEN` environment variable (set it in Netlify), since GitHub blocks committing it.

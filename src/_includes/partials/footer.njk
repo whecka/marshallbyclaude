@@ -10,16 +10,23 @@
         <a href="{{ site.facebook }}" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H8v3h2.4V21h3.1Z"/></svg></a>
       </div>
     </div>
-    <div class="footer__cols">
-      <ul>
-        {%- for item in nav %}<li><a href="{{ item.url }}">{{ item.label }}</a></li>{% endfor %}
-      </ul>
-      <ul class="contact">
-        <li><a href="{{ site.phoneHref }}">{{ site.phone }}</a></li>
-        <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
-        <li><a href="{{ site.mapsUrl }}" rel="noopener">{{ site.address }}</a></li>
-      </ul>
-      <ul>
+    <div class="footer__links">
+      <nav class="footer__nav" aria-label="Footer">
+        <ul>
+          <li><a href="/rooms/">Rooms &amp; Suites</a></li>
+          {%- for item in nav %}{% if item.url != "/rooms/" %}<li><a href="{{ item.url }}">{{ item.label }}</a></li>{% endif %}{% endfor %}
+        </ul>
+      </nav>
+      <div class="footer__contact">
+        <h2 class="caps">Find Us</h2>
+        <ul>
+          <li><a href="{{ site.mapsUrl }}" rel="noopener">123 E. Broughton Street<br>Savannah, Georgia 31401</a></li>
+          <li><a href="{{ site.phoneHref }}">{{ site.phone }}</a></li>
+          <li><a class="nowrap" href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+        </ul>
+        <a class="btn notch" href="/rooms/" style="margin-top:1.4rem">Book Your Stay</a>
+      </div>
+      <ul class="footer__legal">
         <li><a href="/press/">Press &amp; Awards</a></li>
         <li><a href="{{ site.careers }}" rel="noopener">Careers</a></li>
         <li><a href="/privacy-policy/">Privacy</a></li>

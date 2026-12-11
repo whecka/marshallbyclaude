@@ -62,9 +62,9 @@ try{var c=localStorage.getItem("mh-consent");if(c==="granted"){gtag("consent","u
 
 {% include "partials/header.njk" %}
 
-<main id="main">
+{% if ownMain %}{{ content | safe }}{% else %}<main id="main">
 {{ content | safe }}
-</main>
+</main>{% endif %}
 
 {% include "partials/footer.njk" %}
 {% include "partials/consent.njk" %}

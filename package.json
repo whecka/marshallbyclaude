@@ -23,5 +23,8 @@
     "sharp": "^0.34.5"
   },
   "private": true,
-  "type": "module"
+  "type": "module",
+  "dependencies": {
+    "pdfjs-dist": "^4.10.38"
+  }
 }

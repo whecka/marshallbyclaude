@@ -90,7 +90,7 @@
       const n = current();
       if (c.dataset.seen) warm(n);
       if (prev) prev.disabled = n <= 0;
-      if (next) next.disabled = n >= items.length - 1;
+      if (next) next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
       if (count) count.textContent = `${String(n + 1).padStart(2, "0")} / ${String(items.length).padStart(2, "0")}`;
     };
     prev?.addEventListener("click", () => track.scrollBy({ left: -step(), behavior: reduced ? "auto" : "smooth" }));
@@ -108,11 +108,37 @@
     rio.observe(ribbon);
   }
 
-  /* Tonight's entertainment: highlight the current day (Savannah time). */
-  const lineups = $$(".lineup");
-  if (lineups.length) {
-    const day = new Intl.DateTimeFormat("en-US", { weekday: "long", timeZone: "America/New_York" }).format(new Date());
-    lineups.forEach((l) => $$("li", l).forEach((li) => li.classList.toggle("is-today", li.dataset.day === day)));
+  /* Nightly entertainment: the coming week and the full month, from the calendar data */
+  const ld = $("#lineup-data");
+  if (ld) {
+    const data = JSON.parse(ld.textContent);
+    const f = (d, o) => new Intl.DateTimeFormat("en-US", { timeZone: "UTC", ...o }).format(d);
+    const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    const todayKey = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date());
+    const base = new Date(todayKey + "T00:00:00Z");
+    const covered = (key) => data.months.some((m) => key.startsWith(m.key));
+    const acts = (key, d) => data.days[key] || (!covered(key) && data.recurring[f(d, { weekday: "long" })] ? [data.recurring[f(d, { weekday: "long" })]] : []);
+    const actHtml = (a) => `<span class="act-name">${esc(a.name)}</span><span class="who">${esc(a.act)}${a.note ? " · " + esc(a.note) : ""}</span>`;
+    const week = $("[data-lineup]");
+    if (week) {
+      week.innerHTML = Array.from({ length: 7 }, (_, i) => {
+        const d = new Date(base.getTime() + i * 864e5), key = d.toISOString().slice(0, 10), list = acts(key, d);
+        return `<li class="${i === 0 ? "is-today" : ""}"><span class="day">${i === 0 ? "Tonight" : f(d, { weekday: "short" })}<small>${f(d, { month: "short", day: "numeric" })}</small></span><span class="what">${list.length ? list.map(actHtml).join("") : '<span class="who tba">To be announced</span>'}</span></li>`;
+      }).join("");
+    }
+    const ml = $("[data-month-list]");
+    if (ml && data.months.length) {
+      const m = data.months.find((x) => todayKey.startsWith(x.key)) || data.months[data.months.length - 1];
+      $("[data-month-label]").textContent = `The full ${m.label.split(" ")[0]} lineup`;
+      const [y, mo] = m.key.split("-").map(Number), last = new Date(Date.UTC(y, mo, 0)).getUTCDate();
+      let html = "";
+      for (let n = 1; n <= last; n++) {
+        const d = new Date(Date.UTC(y, mo - 1, n)), key = d.toISOString().slice(0, 10), list = acts(key, d);
+        if (!list.length) continue;
+        html += `<li class="${key < todayKey ? "past" : key === todayKey ? "is-today" : ""}"><span class="md">${f(d, { weekday: "short" })} ${n}</span><span>${list.map((a) => `<b>${esc(a.name)}</b> <i>${esc(a.act)}</i>`).join("<br>")}</span></li>`;
+      }
+      ml.innerHTML = html;
+    }
   }
 
   /* Explore: filters + lazily loaded Mapbox map */
@@ -195,9 +221,11 @@
     } else initMap();
   }
 
-  /* Booking widget safety net: if Olive hasn't rendered, show a phone/book fallback. */
-  const fb = $(".booking-fallback");
-  if (fb) setTimeout(() => { if (!d.getElementById("olive-root")) fb.hidden = false; }, 9000);
+  /* Rooms page: if Olive hasn't replaced the loading screen after a while, say so */
+  const loader = $(".booking-loader");
+  if (loader) setTimeout(() => {
+    if (loader.isConnected) { $(".booking-loader__text", loader).hidden = true; $(".booking-loader__fail", loader).hidden = false; loader.classList.add("is-stalled"); }
+  }, 12000);
 
   /* Consent + third-party tags (loaded after the page is interactive) */
   const consent = $("#consent");
