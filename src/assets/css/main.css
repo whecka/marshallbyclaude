@@ -97,6 +97,7 @@ button { font: inherit; color: inherit; text-transform: inherit; letter-spacing:
 /* Manicule-flanked headline */
 .manicules { display: flex; align-items: center; justify-content: center; gap: clamp(.8rem, 2.5vw, 2.2rem); }
 .manicules img { width: clamp(34px, 6vw, 92px); height: auto; flex: none; }
+@media (max-width: 480px) { .manicules img { display: none; } }
 
 /* Notched ("ticket") corners — the shape of the brand's buttons and borders */
 .notch {
