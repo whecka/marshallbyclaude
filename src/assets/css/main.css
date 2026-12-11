@@ -348,8 +348,8 @@ button { font: inherit; color: inherit; text-transform: inherit; letter-spacing:
 .bs-ambroise { font: 600 clamp(1.05rem, .8rem + 1.1vw, 1.7rem)/1 var(--f-ambroise); letter-spacing: .02em; }
 .bs-fat { font: 100 min(clamp(3.4rem, 2rem + 6.5vw, 7.2rem), 22cqi)/.82 var(--f-fat); letter-spacing: -.01em; }
 .bs-stilson { font: 400 min(clamp(3.2rem, 2rem + 6vw, 7rem), 15.5cqi)/.82 var(--f-headline); color: var(--navy); }
-.bs-stilson.bs-fit { font-size: min(clamp(2.4rem, 1.6rem + 5vw, 6rem), 12.6cqi); }
-.bs-wide { font: 400 min(clamp(1.1rem, .8rem + 1.4vw, 2.1rem), 6.5cqi)/1 var(--f-rosella); letter-spacing: .02em; }
+.bs-stilson.bs-fit { font-size: min(clamp(2.4rem, 1.6rem + 5vw, 5.4rem), 10.4cqi); text-transform: uppercase; }
+.bs-wide { font: 400 min(clamp(1.1rem, .8rem + 1.4vw, 2.1rem), 5.2cqi)/1 var(--f-rosella); letter-spacing: .02em; }
 .bs-spaced { font: 400 clamp(.9rem, .7rem + .9vw, 1.45rem)/1 var(--f-sub); letter-spacing: .38em; padding-left: .38em; }
 .bs-gothic { font: 500 clamp(1rem, .85rem + .6vw, 1.35rem)/1.1 var(--f-gothic); letter-spacing: .02em; margin-top: .6rem; }
 .bs-gothic-x { font: 200 min(clamp(2.4rem, 1.6rem + 3.6vw, 4.8rem), 16cqi)/.85 var(--f-gothic-x); letter-spacing: .01em; }
@@ -451,7 +451,7 @@ details.qa .a > div { overflow: hidden; }
 .footer__sign .pic { position: absolute; inset: 0; }
 .footer__sign::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 40%, var(--navy)); }
 .footer__body { width: var(--w); margin-inline: auto; padding: clamp(2.5rem, 5vw, 4rem) 0 2rem; display: grid; gap: 3rem; }
-@media (min-width: 960px) { .footer__body { grid-template-columns: 1.2fr 1fr; } }
+@media (min-width: 1100px) { .footer__body { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); } }
 .footer__sub h2 { color: var(--cream); font: 400 clamp(2.2rem, 1.6rem + 2.5vw, 3.6rem)/.92 var(--f-headline-c); text-transform: uppercase; }
 .footer__sub h2 small { display: block; font: 400 1.1rem/1 var(--f-rosella); color: var(--red-light); letter-spacing: .06em; margin-bottom: .6rem; }
 .footer__sub p { margin-top: .8rem; opacity: .9; }
@@ -459,8 +459,9 @@ details.qa .a > div { overflow: hidden; }
 .footer__links { display: grid; gap: 2.4rem 3rem; grid-template-columns: 1fr; align-content: start; }
 @media (min-width: 620px) { .footer__links { grid-template-columns: 1fr auto; } .footer__legal { grid-column: 1 / -1; } }
 .footer__nav ul, .footer__contact ul, .footer__legal { list-style: none; margin: 0; padding: 0; }
-.footer__nav ul { display: grid; grid-template-columns: repeat(2, minmax(0, max-content)); gap: .55rem 2.6rem; }
-.footer__nav a { font: 400 clamp(1.35rem, 1.15rem + .6vw, 1.7rem)/1.15 var(--f-headline-c); text-transform: uppercase; letter-spacing: .02em; text-decoration: none; }
+.footer__nav ul { display: grid; grid-template-columns: repeat(2, max-content); gap: .6rem 2.6rem; }
+@media (max-width: 400px) { .footer__nav ul { grid-template-columns: 1fr; } }
+.footer__nav a { white-space: nowrap; font: 400 clamp(1.3rem, 1.15rem + .45vw, 1.6rem)/1.15 var(--f-headline-c); text-transform: uppercase; letter-spacing: .02em; text-decoration: none; }
 .footer__contact h2 { color: var(--red-light); margin-bottom: .8rem; font-size: .7rem; }
 .footer__contact ul { display: grid; gap: .55rem; font: 400 1rem/1.4 var(--f-body); }
 .footer__contact a { text-decoration: none; }
@@ -525,3 +526,5 @@ html[data-era="current"] [data-era="new"], html[data-era="new"] [data-era="curre
 /* Ornaments */
 .ornament { width: min(320px, 70%); margin: 0 auto; opacity: .9; }
 .crest { width: 92px; margin: 0 auto 1.2rem; }
+
+.booking-loader.is-floating { min-height: 70vh; }

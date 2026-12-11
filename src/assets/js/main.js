@@ -221,11 +221,24 @@
     } else initMap();
   }
 
-  /* Rooms page: if Olive hasn't replaced the loading screen after a while, say so */
+  /* Rooms page loading screen. Olive empties <main> before its rooms are drawn,
+     so keep a copy of the loader in place until the room cards actually appear. */
   const loader = $(".booking-loader");
-  if (loader) setTimeout(() => {
-    if (loader.isConnected) { $(".booking-loader__text", loader).hidden = true; $(".booking-loader__fail", loader).hidden = false; loader.classList.add("is-stalled"); }
-  }, 12000);
+  if (loader) {
+    const keep = loader.cloneNode(true); keep.classList.add("is-floating");
+    const t0 = Date.now();
+    const tick = () => {
+      const root = d.getElementById("olive-root");
+      if (root && root.querySelector("img") && root.offsetHeight > 240) { keep.remove(); return; }
+      if (!loader.isConnected && !keep.isConnected) { if (root) root.before(keep); else d.getElementById("brx-content")?.after(keep); }
+      if (Date.now() - t0 > 12000) {
+        [loader, keep].forEach((l) => { if (l.isConnected) { $(".booking-loader__text", l).hidden = true; $(".booking-loader__fail", l).hidden = false; l.classList.add("is-stalled"); } });
+        return;
+      }
+      setTimeout(tick, 150);
+    };
+    tick();
+  }
 
   /* Consent + third-party tags (loaded after the page is interactive) */
   const consent = $("#consent");
