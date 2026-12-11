@@ -1,0 +1,156 @@
+---
+layout: layouts/base.njk
+title: Amenities
+permalink: /amenities/
+description: "Breakfast each morning, a nightly social with live music, trivia, or local history, and all the comforts of a historic Savannah hotel, covered by one nightly amenity fee."
+ogImage: veranda-3
+---
+<section class="page-hero">
+  <div class="page-hero__img">{% img "veranda-3", "ivy and rocking chairs on the veranda of the Marshall House", { eager: true, sizes: "(min-width: 1400px) 1320px, 94vw", pos: "50% 60%" } %}</div>
+  <div class="page-hero__head">
+    <h1>Amenities</h1>
+    <div>
+      {% era "current" %}
+      <p class="lede">Start your day with a delicious breakfast in the atrium, then head out to discover the charm of Savannah. Each night, unwind at our Evening Reception with wine, hors d’oeuvres, and live music, trivia, or local history. There’s lots to love about a stay at The Marshall House. All amenities are covered by our standard nightly {{ site.amenityFee }} fee.</p>
+      <div class="note"><strong>Coming January 1</strong>{% draft "amenities-note" %}Breakfast becomes a grab-and-go selection of thoughtfully curated, locally made fare with freshly brewed coffee, and the evening wine reception becomes an Evening Tea Social, with premium teas, pastries, finger sandwiches, and the same signature entertainment. The nightly amenity fee and the hours for both stay the same, and the front desk will share the details at check-in.{% enddraft %}</div>
+      {% endera %}
+      {% era "new" %}
+      <p class="lede">{% draft "amenities-intro" %}Start your day with a grab-and-go breakfast and a cup of freshly brewed coffee, then head out to discover the charm of Savannah. Each evening, unwind at the Evening Tea Social with premium teas, pastries, finger sandwiches, and live music, trivia, or local history.{% enddraft %} There’s lots to love about a stay at The Marshall House. All amenities are covered by our standard nightly {{ site.amenityFee }} fee.</p>
+      {% endera %}
+    </div>
+  </div>
+</section>
+
+{# ── Breakfast ── #}
+<section class="section" aria-labelledby="breakfast-h">
+  <div class="wrap amenity">
+    <div data-reveal>
+      {% era "current" %}{% img "breakfast-buffet", "A breakfast spread in the atrium of the Marshall House", { sizes: "(min-width: 900px) 46vw, 94vw", cls: "notch" } %}{% endera %}
+      {% era "new" %}
+      <div class="broadside" aria-hidden="true">
+        <span class="bs-ambroise">The Marshall House</span>
+        <span class="bs-spaced">wishes you the most</span>
+        <span class="bs-stilson">Excellent</span>
+        <span class="bs-fat">Morning</span>
+        <span class="bs-gothic">Grab-and-go breakfast · 7 to 10 am</span>
+      </div>
+      {% endera %}
+    </div>
+    <div class="stack" data-reveal style="--d:.12s">
+      {% era "current" %}
+        <span class="kicker">Each Morning</span>
+        <h2 id="breakfast-h">Southern Breakfast</h2>
+        <p>Each morning, the atrium tables are spread with a rotating buffet of delightful Southern favorites.</p>
+        <ul class="facts facts--caps">
+          <li>7–10 am</li>
+          <li>Children under 13 eat free</li>
+          <li>Additional visitors may dine for $15.95 per person</li>
+        </ul>
+      {% endera %}
+      {% era "new" %}
+        <span class="kicker">Each Morning</span>
+        <h2 id="breakfast-h">Grab-and-Go Breakfast</h2>
+        <p>{% draft "amenities-breakfast" %}Each morning, a thoughtfully curated selection of locally made breakfast offerings is set out alongside freshly brewed coffee: easy to enjoy in the atrium, or to carry along on a morning stroll through the squares.{% enddraft %}</p>
+        <ul class="facts facts--caps">
+          <li>7–10 am</li>
+          <li>Freshly brewed coffee</li>
+          <li>Included in the nightly amenity fee</li>
+        </ul>
+        {% img "breakfast-coffee", "freshly brewed coffee being poured at breakfast in the Marshall House atrium", { sizes: "(min-width: 900px) 40vw, 94vw", cls: "notch", ratio: "16/9" } %}
+      {% endera %}
+    </div>
+  </div>
+</section>
+
+{# ── Evening social ── #}
+<section class="section" style="padding-top:0" aria-labelledby="social-h">
+  <div class="wrap amenity amenity--flip">
+    <div data-reveal>
+      {% era "current" %}{% img "social-wine", "The spread of cheeses, crackers, grapes, and other bites, with red and white wine, at the evening social at the Marshall House", { sizes: "(min-width: 900px) 46vw, 94vw", cls: "notch" } %}{% endera %}
+      {% era "new" %}
+      <div class="broadside" aria-hidden="true">
+        <span class="bs-ambroise">All guests are heartily</span>
+        <span class="bs-fat">Welcomed</span>
+        <span class="bs-spaced">to the nightly</span>
+        <span class="bs-gothic-x">Evening Tea</span>
+        <span class="bs-stilson">Social</span>
+      </div>
+      {% endera %}
+    </div>
+    <div class="stack" data-reveal style="--d:.12s">
+      {% era "current" %}
+        <span class="kicker">Each Evening</span>
+        <h2 id="social-h">Evening Socials</h2>
+        <p>Ease into each sultry evening with complimentary wine and charcuterie, followed by live nightly entertainment, in the Library on our first floor.</p>
+        <ul class="facts facts--caps">
+          <li>Reception 5–6:30 pm</li>
+          <li>Live Entertainment 5:30–6:30 pm</li>
+        </ul>
+      {% endera %}
+      {% era "new" %}
+        <span class="kicker">Each Evening</span>
+        <h2 id="social-h">Evening Tea Social</h2>
+        <p>{% draft "amenities-tea" %}Ease into each evening in the Library on the first floor, where premium teas, pastries, and finger sandwiches are served alongside the live nightly entertainment guests have come to know and love.{% enddraft %}</p>
+        <ul class="facts facts--caps">
+          <li>Tea Social 5–6:30 pm</li>
+          <li>Live Entertainment 5:30–6:30 pm</li>
+        </ul>
+        {% img "library-4", "the Library at the Marshall House, where the Evening Tea Social is held", { sizes: "(min-width: 900px) 40vw, 94vw", cls: "notch", ratio: "16/9" } %}
+      {% endera %}
+    </div>
+  </div>
+</section>
+
+{# ── Weekly entertainment, set like the lobby calendar sign ── #}
+<section class="section" style="padding-top:0" aria-labelledby="lineup-h">
+  <div class="wrap-text">
+    <div class="broadside" data-reveal>
+      <span class="bs-wide" style="font-size:clamp(1.1rem,.8rem + 1.4vw,2.1rem)">This week’s nightly</span>
+      <h2 class="bs-stilson" id="lineup-h" style="color:var(--navy)">Entertainment</h2>
+      {% era "current", "span" %}<span class="bs-gothic">Wine &amp; cheese at 5, entertainment at 5:30</span>{% endera %}
+      {% era "new", "span" %}<span class="bs-gothic">Tea at 5, entertainment at 5:30</span>{% endera %}
+      <ul class="lineup">
+        {%- for n in entertainment.nights %}
+        <li data-day="{{ n.day }}"><span class="day">{{ n.day }}</span><span class="what">{{ n.kind }}<span class="who">{{ n.who }}</span></span></li>
+        {%- endfor %}
+      </ul>
+    </div>
+    <p class="small center" style="margin-top:1rem">{% draft "lineup-note" %}The lineup changes from time to time; the front desk always has the latest.{% enddraft %}</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap cards cards--3">
+    <article class="card" data-reveal>
+      {% img "lobby-2", "the front desk in the lobby of the Marshall House", { sizes: "(min-width: 760px) 30vw, 94vw", ratio: "3/2" } %}
+      <h2 style="margin-top:1.4rem">Marshall Delights</h2>
+      <ul class="facts">
+        <li>Enhanced high-speed internet access in room and throughout the hotel</li>
+        <li>15% discount at select businesses on Broughton Street</li>
+        <li>Coffee &amp; bottled water available at the front desk</li>
+        <li>Concierge and itinerary assistance</li>
+      </ul>
+    </article>
+    <article class="card" data-reveal style="--d:.1s">
+      {% img "robe", "A robe on a guest bed in the Marshall House", { sizes: "(min-width: 760px) 30vw, 94vw", ratio: "3/2" } %}
+      <h2 style="margin-top:1.4rem">For Your Room</h2>
+      <ul class="facts">
+        <li>Two robes for use during your stay</li>
+        <li>Umbrellas for use during your stay</li>
+        <li>Hairdryer &amp; iron/ironing board</li>
+        <li>In-room safe &amp; mini-refrigerator</li>
+        <li>HD televisions</li>
+      </ul>
+    </article>
+    <article class="card" data-reveal style="--d:.2s">
+      {% img "exterior-7", "the Broughton Street facade of the Marshall House in Savannah Georgia, with other shops and stores", { sizes: "(min-width: 760px) 30vw, 94vw", ratio: "3/2" } %}
+      <h2 style="margin-top:1.4rem">Valet Parking</h2>
+      <ul class="facts">
+        <li>Valet parking is available at The Marshall House between the hours of 6:00 a.m. and 11:00 p.m.</li>
+        <li>Valet parking starts at $43 per day, which can be reserved as an add-on when you book. For oversized vehicles (such as trucks, vans, trailers or larger), please contact the hotel directly for pricing.</li>
+        <li>If you wish to self-park, we recommend finding a nearby garage for parking as street parking availability and costs will vary.</li>
+      </ul>
+    </article>
+  </div>
+  <div class="center" style="margin-top:3rem"><a class="btn notch" href="/rooms/">Book Your Stay</a></div>
+</section>

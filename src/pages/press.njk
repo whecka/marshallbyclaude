@@ -1,0 +1,21 @@
+---
+layout: layouts/base.njk
+title: Press
+permalink: /press/
+description: "Awards and press for The Marshall House, including #3 Best Classic Hotel in the South from Southern Living."
+ogImage: exterior-14
+---
+<section class="page-hero">
+  <div class="page-hero__img">{% img "exterior-14", "the exterior of the Marshall House in Savannah, Georgia, with prominent signage mounted on the brickwork", { eager: true, sizes: "(min-width: 1400px) 1320px, 94vw" } %}</div>
+  <div class="page-hero__head">
+    <h1>Press</h1>
+    <p class="lede">From “Best of Savannah” and “Architectural Gem” to “Perfect Preservation” and “Best Boutique Hotel,” The Marshall House has earned quite a few titles over the years. Come see for yourself why this historic hotel continues to capture hearts (and headlines) in Savannah.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    <ul class="accolades">
+      {%- for p in press %}<li><strong>{{ p[0] }}</strong><span>{{ p[1] }}</span></li>{% endfor %}
+    </ul>
+  </div>
+</section>

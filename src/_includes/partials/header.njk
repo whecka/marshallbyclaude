@@ -1,0 +1,22 @@
+<header class="site-header" id="site-header">
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu"><span class="bars" aria-hidden="true"></span><span class="label">Menu</span></button>
+  <a class="brand" href="/" aria-label="The Marshall House, home">{% svg "logo-long" %}</a>
+  <a class="book-btn" href="/rooms/">Book</a>
+</header>
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu__inner">
+    <nav class="menu__nav" aria-label="Main">
+      <ol>
+        {%- for item in nav %}
+        <li><a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+        {%- endfor %}
+      </ol>
+      <div class="menu__contact">
+        <a href="{{ site.phoneHref }}">Call {{ site.phone }}</a>
+        <a href="mailto:{{ site.innkeeperEmail }}">Email the Innkeeper</a>
+        <a href="{{ site.mapsUrl }}" rel="noopener">Map</a>
+      </div>
+    </nav>
+    <div class="menu__photo">{% img "forsyth-fountain", "A close shot of the fountain in Forsyth Park", { sizes: "45vw" } %}</div>
+  </div>
+</div>

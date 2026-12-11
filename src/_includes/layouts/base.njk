@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en-US" data-era="{{ buildEra }}" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+{%- set pageTitle = (title + " – " + site.name) if title else (site.name + " – " + site.tagline) %}
+<title>{{ pageTitle }}</title>
+<meta name="description" content="{{ description or site.description }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta name="robots" content="max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ pageTitle }}">
+<meta property="og:description" content="{{ description or site.description }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:image" content="{{ site.url }}{{ (ogImage or 'exterior-11') | imgUrl(1600) }}">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#292568">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+{# Era: which amenity copy to show. Built-in at build time, then corrected by the
+   visitor's clock against midnight Jan 1 in Savannah. ?era=new|current previews. #}
+<script>
+(function(d){var h=d.documentElement,q=new URLSearchParams(location.search),e=q.get("era");
+h.className=h.className.replace("no-js","js");
+if(e!=="new"&&e!=="current"){e=Date.now()>=Date.parse("{{ site.amenitySwitch }}")?"new":"current";}
+h.setAttribute("data-era",e);
+if(q.get("copy")==="review")h.classList.add("copy-review");
+})(document);
+</script>
+
+<link rel="preconnect" href="https://use.typekit.net" crossorigin>
+<link rel="preconnect" href="https://p.typekit.net" crossorigin>
+{% for kit in site.adobeFontKits %}<link rel="stylesheet" href="https://use.typekit.net/{{ kit }}.css">
+{% endfor %}
+<link rel="preload" as="image" href="/assets/img/paper.webp">
+{% if preloadImage %}<link rel="preload" as="image" type="image/avif" imagesrcset="{% for w in images[preloadImage].widths %}/assets/img/{{ preloadImage }}-{{ w }}.avif {{ w }}w{% if not loop.last %}, {% endif %}{% endfor %}" imagesizes="100vw" fetchpriority="high">{% endif %}
+
+<style>{% inlineCss %}</style>
+
+{# Consent Mode v2 defaults (denied until the visitor chooses). Tags in GTM respect these. #}
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied",functionality_storage:"granted",security_storage:"granted",wait_for_update:500});
+try{var c=localStorage.getItem("mh-consent");if(c==="granted"){gtag("consent","update",{ad_storage:"granted",ad_user_data:"granted",ad_personalization:"granted",analytics_storage:"granted"});}}catch(e){}
+</script>
+
+{% if booking !== false %}<script id="olive-travel" src="https://prod.olive.travel/static/bootstrap/bundle.js?propertyId={{ site.olivePropertyId }}" defer></script>{% endif %}
+
+<script type="application/ld+json">{% include "partials/schema.njk" %}</script>
+</head>
+<body class="page-{{ bodyClass or page.fileSlug or 'home' }}{% if site.renovation.enabled %} has-notice{% endif %}">
+<a class="skip" href="#main">Skip to main content</a>
+<a class="skip" href="#footer">Skip to footer</a>
+
+{% if site.renovation.enabled %}
+<div class="notice-bar" id="notice-bar">{{ site.renovation.banner }}{% if site.renovation.link %} <a href="{{ site.renovation.link.href }}">{{ site.renovation.link.label }}</a>{% endif %}</div>
+{% endif %}
+
+{% include "partials/header.njk" %}
+
+<main id="main">
+{{ content | safe }}
+</main>
+
+{% include "partials/footer.njk" %}
+{% include "partials/consent.njk" %}
+
+<script>window.MH={gtm:"{{ site.gtm }}",klaviyo:"{{ site.klaviyoCompany }}",mapbox:"{{ site.mapboxToken }}",hotel:[{{ site.geo.lng }},{{ site.geo.lat }}]};</script>
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>

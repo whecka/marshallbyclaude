@@ -1,0 +1,23 @@
+# Rebuilds the site just after the amenity switch (midnight Jan 1, Savannah time),
+# so the HTML that search engines and link previews read matches what visitors see.
+# Visitors already get the new content from the first second of the new year; this
+# only refreshes the pre-rendered version.
+#
+# Setup: in Netlify, Site configuration → Build & deploy → Build hooks → Add build hook.
+# Copy the URL into this repo's Settings → Secrets and variables → Actions as
+# NETLIFY_BUILD_HOOK.
+name: New Year rebuild
+on:
+  schedule:
+    - cron: "10 5 1 1 *"   # 00:10 on Jan 1 in Savannah (05:10 UTC)
+  workflow_dispatch:
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Netlify build
+        env:
+          HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then echo "NETLIFY_BUILD_HOOK secret is not set"; exit 1; fi
+          curl -fsS -X POST -d '{}' "$HOOK"

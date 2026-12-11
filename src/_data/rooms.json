@@ -1,0 +1,12 @@
+[
+  { "name": "Balcony King", "quote": "A fine view of the promenade", "img": "room-balcony-king", "alt": "a Balcony King room at the Marshall House hotel, with a small step up out the window to the veranda" },
+  { "name": "The Mary Marshall Suite", "quote": "Among the chief attractions of Savannah", "img": "room-mary-marshall-suite", "alt": "the beautiful antique bed in the famous Mary Marshall Suite at the Marshall House hotel" },
+  { "name": "Luxury King Suite", "quote": "Decked with characteristic good taste", "img": "room-luxury-king-suite", "alt": "a view through the lounge back to the bedroom of the luxury king suite at the Marshall House hotel" },
+  { "name": "Superior King", "quote": "Neatness of plan, coziness of place", "img": "room-superior-king", "alt": "a panorama of the room and bathroom in the superior king room at the Marshall House hotel" },
+  { "name": "Classic King", "quote": "Contentedness upon the tired soul", "img": "room-classic-king", "alt": "bed and chair in the classic king room at the Marshall House hotel" },
+  { "name": "Double Queen", "quote": "Good cheer and sociability", "img": "room-double-queen", "alt": "the double queen room at the Marshall House hotel" },
+  { "name": "Classic Queen", "quote": "Convenient and tasteful arrangements", "img": "room-classic-queen", "alt": "desk, bed, and armoire in the classic queen room at the Marshall House hotel" },
+  { "name": "Petite Queen", "quote": "Not a whit inferior", "img": "room-petite-queen", "alt": "bed, chair, and art in the petite queen room at the Marshall House hotel" },
+  { "name": "Full Bed", "quote": "Pleasant, and at a moderate rate", "img": "room-full-bed", "alt": "Full Bed at the Marshall House" },
+  { "name": "Accessible King", "quote": "Careful attention and hospitality", "img": "room-accessible-king", "alt": "an accessible king room at the Marshall House hotel" }
+]

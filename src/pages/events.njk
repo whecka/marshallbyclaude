@@ -1,0 +1,54 @@
+---
+layout: layouts/base.njk
+title: Events
+permalink: /events/
+description: "Three event spaces on the main floor of The Marshall House in Savannah, for meetings, weddings, and gatherings of 10 to 200 guests."
+ogImage: atrium-2
+booking: false
+---
+{%- set spaces = [
+  { name: "The Atrium", img: "atrium-2", alt: "tables surrounded by greenery in the atrium at the Marshall House in Savannah Georgia", body: "A sunlight-kissed courtyard at the heart of the hotel, for a quite-suitably tasteful gathering.", draft: "events-atrium", seated: "80", standing: "100", sqft: "1200", privacy: "Semi-Private" },
+  { name: "Leopold Adler Boardroom", img: "boardroom", alt: "Meeting space in the Leopold Adler Boardroom at the Marshall House", body: "Old-world trappings and a wraparound Savannah mural make for an elegant venue for conversations of great import.", seated: "10", standing: "10", sqft: "275", privacy: "Private" },
+  { name: "W. W. Law Banquet Hall", img: "banquet-hall", alt: "the W. W. Law Banquet Hall", body: "A classically-styled dinner or meeting hall that’s fully private and configurable to your wishes", seated: "70", standing: "80", sqft: "1200", privacy: "Private" }
+] %}
+<section class="page-hero">
+  <div class="page-hero__img">{% img "atrium-2", "tables surrounded by greenery in the atrium at the Marshall House in Savannah Georgia", { eager: true, sizes: "(min-width: 1400px) 1320px, 94vw" } %}</div>
+  <div class="page-hero__head">
+    <h1>Events</h1>
+    <p class="lede">{% draft "events-intro" %}The Marshall House features three beautifully appointed meeting venues with ample space for corporate functions, downtown Savannah business meetings, wedding events, and social gatherings.{% enddraft %} Located on the main floor, our three event spaces make it easy to host events for 10 to 200 guests.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    {%- for s in spaces %}
+    <article class="space" data-reveal>
+      {% img s.img, s.alt, { sizes: "(min-width: 900px) 52vw, 94vw", cls: "notch" } %}
+      <div>
+        <h2 class="h-section">{{ s.name }}</h2>
+        <p style="margin-top:1rem">{% if s.draft %}{% draft s.draft %}{{ s.body }}{% enddraft %}{% else %}{{ s.body }}{% endif %}</p>
+        <div class="specs">
+          <div><strong>{{ s.seated }}</strong>Seated</div>
+          <div><strong>{{ s.standing }}</strong>Standing</div>
+          <div><strong>{{ s.sqft }}</strong>Sq Ft</div>
+          <div><strong style="font-size:1.25rem;line-height:1.5">{{ s.privacy }}</strong>Privacy</div>
+        </div>
+        <a class="btn notch" href="#events-form">Book This Space</a>
+      </div>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+<section class="section" style="padding-top:0" id="events-form" aria-labelledby="form-h">
+  <div class="wrap-text">
+    <div class="center stack" style="margin-bottom:2rem">
+      <span class="kicker">Let's get in touch.</span>
+      <h2 class="h-section" id="form-h">Booking Request</h2>
+      <p>Please fill out the form below to request information about hosting your event.</p>
+    </div>
+    <div class="ts-form">
+      <script src="https://api.tripleseat.com/ts/dynamic_leads/ts_script.js?dynamic_lead_form_id={{ site.tripleseat.formId }}&amp;public_key={{ site.tripleseat.publicKey }}"></script>
+      <div id="tripleseat_embed_form"></div>
+      <noscript><p>Please email <a href="mailto:{{ site.email }}">{{ site.email }}</a> or call <a href="{{ site.phoneHref }}">{{ site.phone }}</a> to plan your event.</p></noscript>
+    </div>
+  </div>
+</section>

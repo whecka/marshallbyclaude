@@ -1,0 +1,94 @@
+---
+layout: layouts/base.njk
+title: History
+permalink: /history/
+description: "Savannah's oldest hotel, opened by Mary Marshall in 1851: a Union hospital, home to Joel Chandler Harris, closed in 1957, and restored in 1999."
+ogImage: history-1879
+---
+<section class="page-hero">
+  <div class="page-hero__head" style="margin-top:clamp(1.5rem,3vw,2.5rem)">
+    <h1>History</h1>
+    <p class="lede">The Marshall House is more than a place to stay—it’s a piece of Savannah’s living history. Explore the hotel's story through historic photographs, artifacts, and collectible memorabilia displayed throughout the hotel. Join us for a weekly history talk in the lobby, led by a local historian, and discover the legacy of Mary Marshall—founder of the hotel in 1851.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap grid-2">
+    <div data-reveal>{% img "history-1879", "An old photograph of the Marshall House from the 1870s, prominently featuring its iconic cast-iron veranda", { sizes: "(min-width: 900px) 46vw, 94vw", cls: "notch" } %}</div>
+    <div class="stack" data-reveal style="--d:.12s">
+      <span class="kicker">Since 1851</span>
+      <h2 class="h-section">Savannah's Oldest Hotel</h2>
+      <p>During the railroad boom of the 1840s and 1850s Savannah doubled in size and population. Seeing a real need for accommodations and housing, businesswoman Mary Marshall developed several properties in Savannah, most notably the iconic Marshall House hotel in 1851.</p>
+      <p>Mary Marshall and her estate leased and collected rents from The Marshall House until 1914. The hotel’s colorful history includes roles as a hospital during the Yellow Fever Epidemics in the mid-1800s, and as a Union hospital during the final months of the Civil War.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap grid-2">
+    <div class="stack" data-reveal>
+      <h2 class="h-section">A House of History and Letters</h2>
+      <p>The Marshall House was also home to Joel Chandler Harris, author of the famous Uncle Remus Stories, during the Reconstruction Period.</p>
+      <p>For economic and structural reasons, The Marshall House was closed in 1957. The 2nd, 3rd, and 4th floors were abandoned, but the ground floor was maintained for various shopkeepers and stores until 1998.</p>
+    </div>
+    <div data-reveal style="--d:.12s">{% img "history-gilbert", "A historic photo of the Marshall House during its time as \"The Gilbert Hotel\"", { sizes: "(min-width: 900px) 46vw, 94vw", cls: "notch" } %}</div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap grid-2">
+    <div data-reveal>{% img "exterior-6", "the facade of the Marshall House in Savannah Georgia", { sizes: "(min-width: 900px) 46vw, 94vw", cls: "notch" } %}</div>
+    <div class="stack" data-reveal style="--d:.12s">
+      <h2 class="h-section">The Hotel Reborn</h2>
+      <p>In 1999, The Marshall House was extensively restored, and once again became a Savannah fixture. Great efforts were taken to ensure the hallmarks of the historic hotel were preserved or recreated: including the Philadelphia Pressed Brick on the façade and the Savannah Grey Brick throughout, original staircases, original wood floors, fireplaces, brick walls, the doors to each guest room, and several claw foot tubs dating back to 1880.</p>
+      <p>The veranda and gas lights were reproduced in the likeness of the original features. The Courtyard Atrium was encased with a glass ceiling to give a sense of the area’s previous use as a courtyard. Artifacts found during the restoration are encased in display cabinets on the second and third floor.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0" aria-labelledby="timeline-h">
+  <div class="wrap-text">
+    <img class="ornament" src="/assets/svg/iron-vine.svg" alt="" width="320" height="64" loading="lazy" style="margin-bottom:2.5rem">
+    <h2 class="h-section center" id="timeline-h" style="margin-bottom:2.5rem">Timeline of The Marshall House</h2>
+    <ol class="timeline">
+      {%- set tl = [
+        ["1851", "Mary Magdalene Marshall opens the Marshall House on Broughton Street in Savannah's premier shopping district."],
+        ["1857", "The current manager, Ralph Meldrim, erects an iron veranda 120 feet in length and 12 feet deep — one of the hotel's signature features."],
+        ["1859", "Fully renovated, repainted, and refurnished, the hotel reopens to the public."],
+        ["1864–65", "The hotel is occupied by Union troops led by General William Tecumseh Sherman, serving as a Union hospital until the end of the Civil War."],
+        ["1867", "Marshall Hose Company (Volunteer Fire Department) is founded to protect The Marshall House and neighboring properties."],
+        ["1880", "The adjoining \"Florida House\" is annexed, expanding the hotel's capacity by roughly one third."],
+        ["1895", "Hotel closes."],
+        ["1899", "Hotel reopens as The Marshall House with electric lights and hot and cold baths on every floor."],
+        ["1933", "Herbert W. Gilbert leases the building and briefly renames it the Gilbert Hotel."],
+        ["1941", "Herbert Gilbert sells the hotel and eight stores. The property now features a lobby, dining room, 66 guest rooms, one suite, and more."],
+        ["1946", "The Marshall House reopens after a complete renovation."],
+        ["1957", "The 106-year-old Marshall House closes — fire code compliance on a short-term lease was not feasible."],
+        ["1998", "Renovations begin once again."],
+        ["1999", "The Marshall House, fully restored, reopens as Savannah's oldest hotel."]
+      ] %}
+      {%- for t in tl %}
+      <li data-reveal><span class="yr">{{ t[0] }}</span><p style="margin:0">{{ t[1] }}</p></li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0" aria-labelledby="mary-h">
+  <div class="wrap grid-2">
+    <div data-reveal>
+      <div class="portrait">
+        {% img "mary-marshall-portrait", "An oil portrait of Mary Magdalene Marshall", { sizes: "(min-width: 900px) 380px, 80vw" } %}
+        <img class="frame" src="/assets/svg/frame-corners.svg" alt="" width="420" height="420" loading="lazy">
+      </div>
+    </div>
+    <div class="stack" data-reveal style="--d:.12s">
+      <span class="kicker">The Founder</span>
+      <h2 class="h-section" id="mary-h">Who Was Mary Marshall?</h2>
+      <p>As you enter the lobby at The Marshall House, you’ll see an oil painting of Mary Marshall behind the reception desk. This portrait is our most treasured antique, acquired from the estate of Jim Williams — the central figure in John Berendt’s <em>Midnight in the Garden of Good and Evil</em>. Completed in 1830 by artist Peter Laurens, it depicts Mrs. Marshall in her early forties.</p>
+      <p>Mary Marshall was a prominent figure through much of Savannah’s turbulent history. She was born during the last year of the Revolution, and died at the age of 93 during the last days of Reconstruction in the South. At her death in 1877, she was considered very successful in Savannah’s financial and social circles.</p>
+      <p>Mary’s grandparents settled in Savannah during the early days of the founding of the colony. During the American Revolution, she had relatives fighting on both sides during the Siege of Savannah. Her father, Gabriel Leaver, was a cabinetmaker who shrewdly acquired several choice pieces of property in Savannah before his death in 1795.</p>
+      <p>Upon inheriting her father’s estate and his business acumen, Mary Marshall continued to buy and develop land, growing her wealth tenfold during her lifetime. Along with The Marshall House, there are two other notable Mary Marshall landmarks within a short walk. Her double-tenement house sits behind the hotel on Oglethorpe Square, and the iconic Marshall Row lies on Oglethorpe Street across from Colonial Park Cemetery.</p>
+    </div>
+  </div>
+</section>

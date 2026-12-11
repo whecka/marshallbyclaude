@@ -1,0 +1,23 @@
+<div data-explore {% if page.url == "/" %}data-shuffle{% endif %}>
+  <ul class="filters" aria-label="Filter places">
+    <li><button type="button" data-cat="" aria-pressed="true">Next-Door Neighbors</button></li>
+    {%- for c in destinations | cats %}<li><button type="button" data-cat="{{ c }}" aria-pressed="false">{{ c }}</button></li>{% endfor %}
+  </ul>
+  <div class="explore">
+    <ul class="dest-list" aria-label="Places near the hotel">
+      {%- for dd in destinations %}
+      <li class="dest" tabindex="0" data-name="{{ dd.name }}" data-cat="{{ dd.cat }}" data-lat="{{ dd.lat }}" data-lng="{{ dd.lng }}">
+        {% img dd.img, dd.alt, { sizes: "72px" } %}
+        <div>
+          <h3>{{ dd.name }}</h3>
+          <div class="walk">{% svg "walk" %} {{ dd.walk }} walk</div>
+          <p>{{ dd.phrase }}</p>
+        </div>
+      </li>
+      {%- endfor %}
+    </ul>
+    <div class="map" role="region" aria-label="Map of places near The Marshall House">
+      <div class="map__placeholder"><img src="/assets/svg/map-pin.svg" alt="" width="40" height="64" loading="lazy"></div>
+    </div>
+  </div>
+</div>

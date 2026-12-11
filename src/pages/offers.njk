@@ -1,0 +1,28 @@
+---
+layout: layouts/base.njk
+title: Offers & Packages
+permalink: /offers/
+description: "Packages and offers at The Marshall House in Savannah: holiday stays, historic walking tours, and 15% off when you book 60 days ahead."
+ogImage: forsyth-park
+---
+<section class="page-hero">
+  <div class="page-hero__img">{% img "forsyth-park", "a golden hour shot of Forsyth Park", { eager: true, sizes: "(min-width: 1400px) 1320px, 94vw" } %}</div>
+  <div class="page-hero__head">
+    <h1>Offers &amp; Packages</h1>
+    <p class="lede">We’ve bundled our most-loved extras to make your getaway even better.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    {%- for o in offers %}
+    <article class="offer-row" data-reveal>
+      {% img o.img, o.alt, { sizes: "(min-width: 900px) 46vw, 94vw", cls: "notch", ratio: "16/10" } %}
+      <div class="stack">
+        <h2 class="h-section">{{ o.title }}</h2>
+        <p>{{ o.body }}</p>
+        <a class="btn notch" href="{{ site.bookingBase }}?promo={{ o.code }}&adults=2&children=0">Book Now</a>
+      </div>
+    </article>
+    {%- endfor %}
+  </div>
+</section>

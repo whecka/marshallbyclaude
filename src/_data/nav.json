@@ -1,0 +1,9 @@
+[
+  { "label": "Rooms", "url": "/rooms/" },
+  { "label": "Amenities", "url": "/amenities/" },
+  { "label": "History", "url": "/history/" },
+  { "label": "Offers & Packages", "url": "/offers/" },
+  { "label": "Explore Savannah", "url": "/explore-savannah/" },
+  { "label": "Events", "url": "/events/" },
+  { "label": "FAQs", "url": "/faq/" }
+]

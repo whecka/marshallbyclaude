@@ -1,0 +1,12 @@
+{
+  "_note": "Weekly lineup, taken from the Evening Social calendar sign. Update here when the schedule changes.",
+  "nights": [
+    { "day": "Monday", "kind": "History Talk", "who": "with Mike Mack of Noble Jones Tours" },
+    { "day": "Tuesday", "kind": "Trivia Night", "who": "with Wayne!" },
+    { "day": "Wednesday", "kind": "Live Music", "who": "Kristin King, Harpist" },
+    { "day": "Thursday", "kind": "History Talk", "who": "Mike Mack of Noble Jones Tours" },
+    { "day": "Friday", "kind": "Live Music", "who": "Kenny Munshaw, Pianist" },
+    { "day": "Saturday", "kind": "Live Music", "who": "Kristin King, Harpist" },
+    { "day": "Sunday", "kind": "Live Music", "who": "Susanna Kennedy, Singer/Guitarist" }
+  ]
+}

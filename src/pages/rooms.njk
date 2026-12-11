@@ -1,0 +1,25 @@
+---
+layout: layouts/base.njk
+title: Rooms
+permalink: /rooms/
+description: "Original floors and doors, tall ceilings, and memorable architectural quirks: 3 suites and 65 guest rooms in Savannah's historic 1851 hotel on Broughton Street. Book direct for the best rate."
+---
+<section class="page-hero">
+  <div class="page-hero__head" style="margin-top:clamp(1.5rem,3vw,2.5rem)">
+    <h1>Rooms &amp; Suites</h1>
+    <p class="lede">Featuring original floors and doors, tall ceilings, and memorable architectural quirks, the 3 suites and 65 guest rooms at The Marshall House are the perfect complement to a day touring historic downtown Savannah.</p>
+  </div>
+</section>
+{% if site.renovation.enabled and site.renovation.bookingNote %}
+<div class="wrap" style="margin-top:2rem"><div class="note"><strong>{{ site.renovation.kicker }}</strong>{{ site.renovation.bookingNote }}</div></div>
+{% endif %}
+<div class="wrap" style="margin-top:1.5rem">
+  <div class="note" data-era="current"><strong>Staying after January 1?</strong>{% draft "rooms-note" %}Breakfast becomes a grab-and-go selection of locally made fare with freshly brewed coffee, and the evening wine reception becomes an Evening Tea Social. Hours and the nightly amenity fee stay the same.{% enddraft %} <a href="/amenities/">See amenities</a></div>
+</div>
+<div class="rooms-widget" data-olive-insertion-target="true"></div>
+<div class="wrap booking-fallback" hidden>
+  <div class="card center stack" style="margin-block:3rem">
+    <h2 class="h-card">Booking is taking a moment</h2>
+    <p>The reservation window hasn’t loaded. Please refresh the page, or call the front desk at <a href="{{ site.phoneHref }}">{{ site.phone }}</a> and the team will book your stay directly.</p>
+  </div>
+</div>

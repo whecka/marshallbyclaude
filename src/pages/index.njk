@@ -1,0 +1,161 @@
+---
+layout: layouts/base.njk
+permalink: /
+bodyClass: home
+preloadImage: exterior-11
+---
+{% if site.renovation.enabled %}{% set renoSlot = true %}{% endif %}
+<section class="hero" aria-label="The Marshall House">
+  <div class="hero__stage" data-olive-insertion-target="true">
+    <div class="hero__slide is-active">{% img "exterior-11", "the exterior of the Marshall House in Savannah Georgia in summer", { eager: true, sizes: "100vw" } %}</div>
+    <div class="hero__slide">{% img "lobby-4", "the checkerboard floor and grand stair in the lobby of the Marshall House", { sizes: "100vw" } %}</div>
+    <div class="hero__slide">{% img "savannah-skyline", "the skyline of Savannah at dusk, as seen from the riverfront", { sizes: "100vw" } %}</div>
+    <div class="hero__dots" role="group" aria-label="Choose photo">
+      <button type="button" aria-label="Photo 1" aria-current="true"></button><button type="button" aria-label="Photo 2" aria-current="false"></button><button type="button" aria-label="Photo 3" aria-current="false"></button>
+    </div>
+  </div>
+  <div class="hero__band manicules">
+    <img src="/assets/svg/manicule-right.svg" alt="" width="92" height="40">
+    <h1>The Hospitality Icon at Savannah's Heart</h1>
+    <img src="/assets/svg/manicule-left.svg" alt="" width="92" height="40">
+  </div>
+</section>
+
+{% if renoSlot %}
+<section class="section section--tight">
+  <div class="wrap-text center stack" data-reveal>
+    <span class="kicker">{{ site.renovation.kicker }}</span>
+    <h2 class="h-section">{{ site.renovation.headline }}</h2>
+    <p class="lede">{{ site.renovation.body }}</p>
+    {% if site.renovation.link %}<a class="link-arrow" href="{{ site.renovation.link.href }}">{{ site.renovation.link.label }} {% svg "arrow-long" %}</a>{% endif %}
+  </div>
+</section>
+{% endif %}
+
+<section class="section">
+  <div class="wrap thennow">
+    <div class="thennow__pics" data-reveal>
+      <figure class="then">{% img "history-1879", "An old photograph of the Marshall House from the 1870s, prominently featuring its iconic cast-iron veranda", { sizes: "(min-width: 960px) 32vw, 50vw", ratio: "3/4" } %}<figcaption>The hotel in the 1850s</figcaption></figure>
+      <figure class="now">{% img "exterior-6", "the facade of the Marshall House in Savannah Georgia", { sizes: "(min-width: 960px) 42vw, 66vw", ratio: "4/3" } %}<figcaption>The restored hotel in 2026</figcaption></figure>
+    </div>
+    <div class="welcome" data-reveal style="--d:.15s">
+      <p>Welcome to The Marshall House — a remarkable Savannah landmark since 1851, where rich history, a perfect location, and warm Southern hospitality come together for a one-of-a-kind stay.</p>
+      <div class="award">
+        <div class="h-sub">#3 Best Classic Hotel in the South</div>
+        <strong>Southern Living</strong>
+        <div class="caps" style="margin-top:.4rem">The South’s Best 2025</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0" aria-labelledby="rooms-h">
+  <div class="wrap-text center stack" data-reveal>
+    <h2 class="h-section ruled" id="rooms-h">Rooms &amp; Suites</h2>
+    <p>Featuring original floors and doors, tall ceilings, and memorable architectural quirks, the 3 suites and 65 guest rooms at The Marshall House are the perfect complement to a day touring historic downtown Savannah.</p>
+  </div>
+  <div class="carousel" style="margin-top:2.5rem" data-reveal>
+    <div class="carousel__track" tabindex="0" aria-label="Room types">
+      {%- for r in rooms %}
+      <article class="carousel__item">
+        {% img r.img, r.alt, { sizes: "(min-width: 1230px) 1080px, 88vw", cls: "notch" } %}
+        <div class="carousel__meta">
+          <div><h3>{{ r.name }}</h3><div class="quote-caps">“{{ r.quote }}”</div></div>
+          <a class="btn notch" href="/rooms/">Explore Rooms</a>
+        </div>
+      </article>
+      {%- endfor %}
+    </div>
+    <div class="carousel__nav">
+      <button type="button" data-prev aria-label="Previous room">{% svg "caret-left" %}</button>
+      <button type="button" data-next aria-label="Next room">{% svg "caret-right" %}</button>
+    </div>
+    <div class="carousel__count caps" aria-live="polite"></div>
+  </div>
+</section>
+
+{# ── Breakfast & socials: changes on January 1 ── #}
+<section class="section" aria-labelledby="socials-h">
+  <div class="wrap grid-2 grid-2--wide-left">
+    <div class="feature__pics" data-reveal>
+      {% era "current" %}
+        <div class="a">{% img "social-wine", "The spread of cheeses, crackers, grapes, and other bites, with red and white wine, at the evening social at the Marshall House", { sizes: "(min-width: 900px) 40vw, 70vw", ratio: "4/3", cls: "notch" } %}</div>
+        <div class="b">{% img "breakfast-table", "breakfast with coffee and biscuits on a table in the atrium of the Marshall House", { sizes: "(min-width: 900px) 34vw, 60vw", ratio: "4/3", cls: "notch" } %}</div>
+      {% endera %}
+      {% era "new" %}
+        <div class="a">{% img "library-2", "the Library at the Marshall House, where the Evening Tea Social is held, with its fireplace and portrait of Mary Marshall", { sizes: "(min-width: 900px) 40vw, 70vw", ratio: "4/3", cls: "notch" } %}</div>
+        <div class="b">{% img "breakfast-coffee", "freshly brewed coffee being poured at breakfast in the Marshall House atrium", { sizes: "(min-width: 900px) 34vw, 60vw", ratio: "4/3", cls: "notch" } %}</div>
+      {% endera %}
+    </div>
+    <div class="stack" data-reveal style="--d:.15s">
+      <h2 class="h-section" id="socials-h">Breakfast &amp; Nightly Socials</h2>
+      {% era "current" %}
+        <p>At The Marshall House, every stay comes with more than just a beautiful room. Guests enjoy a full breakfast each morning, along with wine &amp; hors d’oeuvres served daily in the evening. No visit to Savannah would be complete without experiencing these classic touches of Southern hospitality.</p>
+        <div class="note"><strong>Coming January 1</strong>{% draft "home-note" %}Breakfast becomes a grab-and-go selection of locally made fare with freshly brewed coffee, and the evening wine reception becomes an Evening Tea Social, with premium teas, pastries, finger sandwiches, and the same nightly entertainment. Hours and the nightly amenity fee stay the same.{% enddraft %}</div>
+      {% endera %}
+      {% era "new" %}
+        <p>{% draft "home-socials" %}At The Marshall House, every stay comes with more than just a beautiful room. Each morning brings a grab-and-go breakfast of thoughtfully curated, locally made fare and freshly brewed coffee, ready before a day on Savannah’s squares. Each evening, guests gather in the Library for the Evening Tea Social, with premium teas, pastries, finger sandwiches, and the live entertainment that has become a house tradition. No visit to Savannah would be complete without these classic touches of Southern hospitality.{% enddraft %}</p>
+      {% endera %}
+      <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.6rem">
+        <a class="btn notch" href="/rooms/">Book Your Stay</a>
+        <a class="btn btn--ghost" href="/amenities/">See Amenities</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ribbon" aria-hidden="true">
+  <div class="ribbon__track">
+    {%- for pass in [1, 2] %}
+    {% img "halls-1", "", { sizes: "240px", cls: "p" } %}
+    {% img "trolley", "", { sizes: "510px", cls: "l" } %}
+    {% img "broughton-street", "", { sizes: "240px", cls: "p" } %}
+    {% img "library-12", "", { sizes: "510px", cls: "l" } %}
+    {% img "forsyth-park", "", { sizes: "510px", cls: "l" } %}
+    {% img "mossy-oaks", "", { sizes: "510px", cls: "l" } %}
+    {%- endfor %}
+  </div>
+</div>
+
+<section class="section" aria-labelledby="heart-h">
+  <div class="wrap-text center stack" data-reveal>
+    <h2 class="h-section ruled" id="heart-h">The Heart of Savannah</h2>
+    <p>There's shopping and dining right outside our door, and beautiful squares and antebellum architecture at every turn.</p>
+  </div>
+  <div class="wrap">{% include "partials/explore.njk" %}</div>
+</section>
+
+<section class="section" style="padding-top:0" aria-labelledby="offers-h">
+  <div class="wrap-text center stack" data-reveal>
+    <h2 class="h-section ruled" id="offers-h">Special Offers</h2>
+    <p>We’ve bundled our most-loved extras to make your getaway even better.</p>
+  </div>
+  <div class="wrap offers" style="margin-top:2.6rem">
+    {%- for o in offers %}
+    <article class="offer" data-reveal style="--d:{{ loop.index0 * 0.1 }}s">
+      {% img o.img, o.alt, { sizes: "(min-width: 860px) 31vw, 92vw", cls: "notch" } %}
+      <h3>{{ o.title }}</h3>
+      {% if o.bullets %}<ul>{% for b in o.bullets %}<li>{{ b }}</li>{% endfor %}</ul>{% else %}<p>{{ o.summary }}</p>{% endif %}
+      <a class="btn notch" href="{{ site.bookingBase }}?promo={{ o.code }}&adults=2&children=0">Book Now</a>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap mosaic" data-reveal>
+    {% img "balcony-king-veranda", "the veranda outside the Balcony King room at the Marshall House hotel", { sizes: "(min-width: 700px) 33vw, 100vw" } %}
+    {% img "lobby-7", "a portrait of Mary Marshall over the check-in desk", { sizes: "(min-width: 700px) 33vw, 50vw" } %}
+    {% img "atrium-1", "tables in the atrium", { sizes: "(min-width: 700px) 33vw, 50vw" } %}
+    {% img "madison-square", "The Jasper monument in Madison Square in Savannah", { sizes: "(min-width: 700px) 33vw, 50vw" } %}
+    {% img "veranda-1", "detail of the cast iron veranda of the Marshall House in Savannah Georgia", { sizes: "(min-width: 700px) 33vw, 50vw" } %}
+  </div>
+</section>
+
+<section class="section press-quote">
+  <div class="wrap-text" data-reveal>
+    <img class="bird" src="/assets/svg/bird-emblem.svg" alt="" width="70" height="30" loading="lazy">
+    <blockquote>“All is tastefully and happily designed and executed to make it a Family Hotel, an ornament to the city, and an honor to the energetic lady who has given to it the prestige of her name.”</blockquote>
+    <cite class="caps">Savannah Morning News, Oct. 17, 1851</cite>
+  </div>
+</section>

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Home for the Holidays",
+    "code": "HOHOL",
+    "img": "christmas-market",
+    "alt": "Christmas market in Savannah, Georgia",
+    "bullets": ["A locally sourced holiday treat", "A keepsake ornament", "Late checkout"],
+    "body": "Experience the magic of the holiday season in historic Savannah. From festively adorned squares to twinkling lights along cobblestone streets, there is no better place to make yourself at home for the holidays than The Marshall House. Enjoy a locally sourced holiday treat upon arrival, a keepsake ornament to commemorate your stay, and a leisurely morning with an extended checkout."
+  },
+  {
+    "title": "The Savannah Story",
+    "code": "STRY",
+    "img": "square-monument",
+    "alt": "A monument in one of Savannah's historic squares",
+    "bullets": ["Explore the city's history with a Noble Jones walking tour", "Enjoy locally made snacks", "Indulge in late checkout"],
+    "body": "This package includes two tickets to a highly rated historic walking tour with Noble Jones Tours, with our team taking care of the tour arrangements for you. Locally made snacks are included for exploring along the way, plus late checkout so you have a little more time to take it all in. Enhance your experience by upgrading to a private tour for $250, subject to availability."
+  },
+  {
+    "title": "Plan Ahead",
+    "code": "ADPR",
+    "img": "lobby-10",
+    "alt": "Grand Stairway from the lobby of the Marshall House",
+    "summary": "Save 15% when you book 60+ days in advance.",
+    "body": "Give yourself something to look forward to. Book your stay at The Marshall House 60 days or more in advance and save 15% on your visit. Plan early, then take your time experiencing the history, charm, and character of Savannah from the heart of it all."
+  }
+]

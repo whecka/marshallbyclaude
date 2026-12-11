@@ -1,0 +1,34 @@
+---
+layout: layouts/base.njk
+title: FAQs
+permalink: /faq/
+description: "Answers to common questions about The Marshall House: check-in, parking, breakfast, the evening social, fees, accessibility, and getting around Savannah."
+ogImage: live-oak
+faqSchema: true
+---
+<section class="page-hero">
+  <div class="page-hero__img">{% img "live-oak", "A live oak tree in Savannah, covered in Spanish moss", { eager: true, sizes: "(min-width: 1400px) 1320px, 94vw" } %}</div>
+  <div class="page-hero__head">
+    <h1>Frequently Asked Questions</h1>
+    <p class="lede">Ask us anything! Our frequently asked questions give you quick answers to common queries. If you don't see what you're looking for, feel free to contact us via <a href="{{ site.phoneHref }}">phone</a> or <a href="mailto:{{ site.email }}">email</a>, and we're at your service, so your stay can be everything you expect and more.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap-text">
+    <ul class="faq-nav">{% for g in faq %}<li><a href="#{{ g.title | slug }}">{{ g.title }}</a></li>{% endfor %}</ul>
+    {%- for g in faq %}
+    <div class="faq-group" id="{{ g.title | slug }}">
+      <h2 class="h-card">{{ g.title }}</h2>
+      {%- for it in g.items %}
+        {%- if it.current %}
+          {%- for era in ["current", "new"] %}{% set v = it[era] %}
+          <details class="qa" data-era="{{ era }}"><summary>{{ v.q }}{% svg "plus", "ico" %}</summary><div class="a"><div>{% if v.draft %}{% draft v.draft, "div" %}{{ v.a | safe }}{% enddraft %}{% else %}{{ v.a | safe }}{% endif %}</div></div></details>
+          {%- endfor %}
+        {%- else %}
+          <details class="qa"><summary>{{ it.q }}{% svg "plus", "ico" %}</summary><div class="a"><div>{% if it.draft %}{% draft it.draft, "div" %}{{ it.a | safe }}{% enddraft %}{% else %}{{ it.a | safe }}{% endif %}</div></div></details>
+        {%- endif %}
+      {%- endfor %}
+    </div>
+    {%- endfor %}
+  </div>
+</section>

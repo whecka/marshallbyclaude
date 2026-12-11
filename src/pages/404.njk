@@ -1,0 +1,15 @@
+---
+layout: layouts/base.njk
+title: Page Not Found
+permalink: /404.html
+eleventyExcludeFromCollections: true
+booking: false
+---
+<section class="section" style="padding-top:calc(var(--header-h) + 4rem)">
+  <div class="wrap-text center stack">
+    <img src="/assets/svg/manicule-right.svg" alt="" width="120" height="52" style="margin:0 auto">
+    <h1 class="h-display">This Way, Please</h1>
+    <p class="lede">{% draft "404" %}The page you were after has wandered off, as guests in a 175-year-old hotel sometimes do.{% enddraft %}</p>
+    <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap"><a class="btn notch" href="/">Return to the Lobby</a><a class="btn btn--ghost" href="/rooms/">Book a Room</a></div>
+  </div>
+</section>

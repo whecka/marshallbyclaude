@@ -1,0 +1,27 @@
+{
+  "name": "marshallbyclaude",
+  "version": "1.0.0",
+  "description": "The Marshall House website (Era 2)",
+  "scripts": {
+    "build": "eleventy",
+    "dev": "eleventy --serve",
+    "images": "node scripts/images.mjs",
+    "build:new": "ERA=new eleventy"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/whecka/marshallbyclaude.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/whecka/marshallbyclaude/issues"
+  },
+  "homepage": "https://github.com/whecka/marshallbyclaude#readme",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "sharp": "^0.34.5"
+  },
+  "private": true,
+  "type": "module"
+}

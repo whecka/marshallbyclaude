@@ -1,0 +1,77 @@
+import fs from "node:fs";
+import site from "./src/_data/site.js";
+
+const images = () => {
+  try { return JSON.parse(fs.readFileSync("./src/_data/images.json", "utf8")); }
+  catch { return {}; }
+};
+
+const esc = (s = "") => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+
+export default function (eleventyConfig) {
+  eleventyConfig.addPassthroughCopy({ "src/assets/img": "assets/img" });
+  eleventyConfig.addPassthroughCopy({ "src/assets/svg": "assets/svg" });
+  eleventyConfig.addPassthroughCopy({ "src/assets/js": "assets/js" });
+  eleventyConfig.addPassthroughCopy({ "src/assets/icons": "/" });
+  eleventyConfig.addWatchTarget("src/assets/css");
+
+  // Inline the stylesheet: one fewer render-blocking request, and it is small.
+  eleventyConfig.addShortcode("inlineCss", () => fs.readFileSync("./src/assets/css/main.css", "utf8")
+    .replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "\n"));
+
+  // Inline an SVG file from src/assets/svg (so it can inherit currentColor).
+  eleventyConfig.addShortcode("svg", (name, cls = "", label = "") => {
+    let s = fs.readFileSync(`./src/assets/svg/${name}.svg`, "utf8").replace(/<\?xml[^>]*>\s*/, "");
+    const a11y = label ? `role="img" aria-label="${esc(label)}"` : `aria-hidden="true" focusable="false"`;
+    return s.replace("<svg", `<svg class="${cls}" ${a11y}`);
+  });
+
+  // Responsive <picture> from the image manifest: AVIF + WebP, real dimensions,
+  // a blurred placeholder, and lazy loading unless told otherwise.
+  eleventyConfig.addShortcode("img", (slug, alt = "", opts = {}) => {
+    const m = images()[slug];
+    if (!m) return `<!-- missing image: ${slug} -->`;
+    const { sizes = "100vw", cls = "", eager = false, ratio = "", pos = "" } = opts;
+    const set = (ext) => m.widths.map((w) => `/assets/img/${slug}-${w}.${ext} ${w}w`).join(", ");
+    const fallbackW = m.widths.find((w) => w >= 1000) || m.widths[m.widths.length - 1];
+    const h = Math.round((m.h / m.w) * fallbackW);
+    const style = [`--lqip:url(${m.lqip})`, ratio && `aspect-ratio:${ratio}`, pos && `--pos:${pos}`].filter(Boolean).join(";");
+    return `<picture class="pic ${cls}" style="${style}">` +
+      `<source type="image/avif" srcset="${set("avif")}" sizes="${sizes}">` +
+      `<source type="image/webp" srcset="${set("webp")}" sizes="${sizes}">` +
+      `<img src="/assets/img/${slug}-${fallbackW}.webp" width="${fallbackW}" height="${h}" alt="${esc(alt)}"` +
+      ` ${eager ? 'fetchpriority="high" loading="eager"' : 'loading="lazy"'} decoding="async"></picture>`;
+  });
+
+  // Plain image URL (for meta tags, map popups, etc.)
+  eleventyConfig.addFilter("imgUrl", (slug, want = 1200) => {
+    const m = images()[slug];
+    if (!m) return "";
+    const w = m.widths.find((x) => x >= want) || m.widths[m.widths.length - 1];
+    return `/assets/img/${slug}-${w}.webp`;
+  });
+
+  // Era blocks: content that changes with the January 1 amenity switch.
+  // Both versions are rendered; <html data-era> (set at build, corrected in the
+  // browser by the clock) decides which one shows.
+  eleventyConfig.addPairedShortcode("era", (content, which, tag = "div") =>
+    `<${tag} class="era" data-era="${which}">${content}</${tag}>`);
+
+  // Draft copy marker: wraps new wording that is waiting on a human rewrite.
+  // Visible as a highlight when the page is opened with ?copy=review.
+  eleventyConfig.addPairedShortcode("draft", (content, id, tag = "span") =>
+    `<${tag} data-copy="draft" data-copy-id="${id}">${content}</${tag}>`);
+
+  eleventyConfig.addFilter("slug", (s) => String(s).toLowerCase().replace(/[’']/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""));
+  eleventyConfig.addFilter("cats", (list) => [...new Set(list.map((x) => x.cat).filter(Boolean))].sort());
+  eleventyConfig.addFilter("json", (v) => JSON.stringify(v));
+  eleventyConfig.addFilter("year", () => new Date().getFullYear());
+  eleventyConfig.addGlobalData("buildEra", site.buildEra);
+
+  return {
+    dir: { input: "src", includes: "_includes", data: "_data", output: "_site" },
+    templateFormats: ["njk", "md", "11ty.js"],
+    htmlTemplateEngine: "njk",
+    markdownTemplateEngine: "njk",
+  };
+}

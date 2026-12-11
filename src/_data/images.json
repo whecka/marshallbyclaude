@@ -1,0 +1,759 @@
+{
+ "exterior-11": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   640,
+   1024,
+   1600,
+   2000
+  ],
+  "lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAABwAwCdASoYABAAPu1Ct1apoqakGAEwHYlAAAknNlg1jrS7roAA3uVBK2IZicXtHl6Ro/xIXcHNQwmZqRu0oc+ovUhcEzzXwrSuAA==",
+  "src": "Photography/0 Wild/Exterior/Exterior 11.webp"
+ },
+ "lobby-4": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   640,
+   1024,
+   1600,
+   2000
+  ],
+  "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACQAwCdASoYABAAPu1kqk4ppaQiMAgBMB2JQBOgAxOq1D7ZTsXIAP7oi2XsgUXR3OUWTMeDQ+FBR3dzKZSzdfaXg97712s9JGrtgD3+swWNNqyvVzbQV+QAAAA=",
+  "src": "Photography/0 Wild/Lobby/Lobby 4.webp"
+ },
+ "savannah-skyline": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   640,
+   1024,
+   1600,
+   2000
+  ],
+  "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAwCdASoYABAAPu1krU2ppaSiMAgBMB2JZQCdIICBTOxBRProvUAAws1xoBKFeTfoNFR+df87R1ghaOg+j0Uuwbv3hfcq02NplPAAAAA=",
+  "src": "Photography/6 Savannah/tyler-edic-xP1ySp_Nnjo-unsplash.webp"
+ },
+ "history-1879": {
+  "w": 2000,
+  "h": 1314,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACwAwCdASoYABAAPu1kqk2ppaQiMAgBMB2JaQAAS/9Sgpxj1R41YAD7pLOzP1jxejZ7tzIoJPQzZxiv/MYCwoZzsiMDWilk+szzRWzaTWqUfoAA",
+  "src": "Photography/4 History/1879 fine.webp"
+ },
+ "history-1875": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   480,
+   500
+  ],
+  "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAwBQCdASoYABgAPu1srlEppiQiqAqpMB2JZwC1nAtybsyuioqnMT7yPH3OAdRVn2II4AD2gKTc62ObTpq6IdbdC+UX7swSQTtiqvOvClGdTFjnvfP5cqIuga9BTFp5Xvt5+PM0tRIPVfV4g6ComxwzSS47SsgA",
+  "src": "Photography/4 History/1875 alt.webp"
+ },
+ "history-gilbert": {
+  "w": 701,
+  "h": 561,
+  "widths": [
+   480,
+   701
+  ],
+  "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwBQCdASoYABMAPu1oqk+ppiOiKA1RMB2JZwC7M47BrUho2aYaC/N9jwpmUvomIeLKaAD+1dmKFPe7BmLtBHLCKF7A1wPDWn+/v69cDXlvw8pbUSaYmOQWoo1JHWf9rBYHitpdQAA=",
+  "src": "Photography/4 History/Gilbert.webp"
+ },
+ "history-letter": {
+  "w": 728,
+  "h": 1000,
+  "widths": [
+   400,
+   700,
+   728
+  ],
+  "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAwCdASoYACEAPu10slOppqSoJWgBMB2JZwDPoAt22SfxOmCBYAD+xwyxKwptuuCMhN5afunBADKUuDuG0BYd70SFleo66hUp8eAAAAA=",
+  "src": "Photography/4 History/letter.webp"
+ },
+ "exterior-6": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAwCdASoYABAAPu1yrU+pp6QiMAgBMB2JZQCsABtj3tufArKGWJ6AAP5Z5kb9Bm91rGJb3/ZNJkHziFWE0ikrPoIB/m4Hv002c//tzcHWgAAA",
+  "src": "Photography/0 Wild/Exterior/Exterior 6.webp"
+ },
+ "exterior-7": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   640,
+   1024,
+   1400,
+   1800
+  ],
+  "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwBACdASoYABAAPu1iqk2ppaQiMAgBMB2JYwC+SCHw9QOE1FaCwNN3PjgA/t+8h54/vgLeu+gLS9DMWJSIPsvmk5OldFALMaiH9vAUXi+PdsgcmGWlcnohgiqB4SpOm7AAAA==",
+  "src": "Photography/0 Wild/Exterior/Exterior 7.webp"
+ },
+ "exterior-8": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   640,
+   1024,
+   1400,
+   1800
+  ],
+  "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAwCdASoYABAAPu1kqk4ppaQiMAgBMB2JYwC7ACDnvxWQD2vpJagA/umKACrnerPwT8Y58GHc8HFBxBEwNYQn4PBbxhEyEDsvJyh4AmoMQwAA",
+  "src": "Photography/0 Wild/Exterior/Exterior 8.webp"
+ },
+ "exterior-14": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   640,
+   1024,
+   1600,
+   2000
+  ],
+  "lqip": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JYwCdAB6FKuwfbxt1iAAAyqmgL18tNG5ylvLRzWoihgOqzYgw1ja1JenQ3V7FFfIUAAAA",
+  "src": "Photography/0 Wild/Exterior/Exterior 14.webp"
+ },
+ "mary-marshall-portrait": {
+  "w": 1200,
+  "h": 1522,
+  "widths": [
+   400,
+   700,
+   1000
+  ],
+  "lqip": "data:image/webp;base64,UklGRtgAAABXRUJQVlA4WAoAAAAQAAAAFwAAHQAAQUxQSCAAAAABF9D/iAgojiQlakCNi/zj8vj5juj/BAT0xstvTrCgAVZQOCCSAAAAsAUAnQEqGAAeAD7taq1QqaWkIqgKqTAdiWoAnTKEenjYARgYpSTYcRGQP17LrY/XRJSUdHrgAP6To2mcrqVMxgvPD/OSD/80iHS3iuEMgTsmoK0rFyUygJBnu/gJmaI13wIcUWHUrveQJTHdFT3016h0X29Cyr6k9/BLQCP/PWmkdSmPZJBigE8/I1ggEVKEgAA=",
+  "src": "Photography/0 Wild/Lobby/Mary Marshall Portrait.webp"
+ },
+ "room-balcony-king": {
+  "w": 6000,
+  "h": 4000,
+  "widths": [
+   640,
+   1024,
+   1400,
+   1800
+  ],
+  "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAABQBACdASoYABAAPu1kq04ppaQiMAgBMB2JYgCdBagBlO6ynFx5SOcI6TIAAP2aZiUb3qGDuSLajaHhricbk0DIK7yEzKEmC98bnNNlaavknlEA44EwvXbWwhtWQrYMPNRfUvnQIAA=",
+  "src": "Photography Rebuild/Rooms/Balcony King/2.jpg"
+ },
+ "room-mary-marshall-suite": {
+  "w": 6000,
+  "h": 4000,
+  "widths": [
+   640,
+   1024,
+   1400,
+   1800
+  ],
+  "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABQBACdASoYABAAPu1qrU8ppiQiMAgBMB2JZQCdACBYQy0ZA4jI74l//nwAAP7gQpb+p96wxX8whxkASiJSxWofOQfpQXy7XKGIXTAzJS5bMl43JsWyCU8kiAA=",
+  "src": "Photography Rebuild/Rooms/The Mary Marshall Suite/9.jpg"
+ },
+ "room-luxury-king-suite": {
+  "w": 6963,
+  "h": 4642,
+  "widths": [
+   640,
+   1024,
+   1400,
+   1800
+  ],
+  "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAwBACdASoYABAAPu1iqk2ppaQiMAgBMB2JZgCdMoACwXar9xurZ7eiKIAA/o8O76KJJlcOR6AouUb8knTpi4q/eclFL+luiPvaED1an0X+O7IT3sHitpHo7sMnx3bEZ7lyJT3utYQHa1nAAAA=",
+  "src": "Photography Rebuild/Rooms/Luxury King Suite/3.jpg"
+ },
+ "room-superior-king": {
+  "w": 5740,
+  "h": 3827,
+  "widths": [
+   640,
+   1024,
+   1400,
+   1800
+  ],
+  "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbACdMoRwACTeffwoQ6EIpwyWQAD81pr9ZaQTLJyeFtuWih/q8GVUkUHp8EhFdHbUspM37ScLvqGUBXICQn4NFk/+67i2X8e4Jj5T0UbDTAAA",
+  "src": "Photography Rebuild/Rooms/Superior King/2.jpg"
+ },
+ "room-classic-king": {
+  "w": 5741,
+  "h": 3827,
+  "widths": [
+   640,
+   1024,
+   1400,
+   1800
+  ],
+  "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAACQBACdASoYABAAPu1kqU2ppaQiMAgBMB2JZgCdMoRwAB/UlVz7+QYrUdLmWAAA/iXfBom6SMpaIj5TnGoiUHlHmvnwZ7j8HZRxPfXIyrTb3yZgCfs5EfPbKCU+oWjArIlxp2Y70NEdcEvAAAA=",
+  "src": "Photography Rebuild/Rooms/Classic King/1.jpg"
+ },
+ "room-double-queen": {
+  "w": 8256,
+  "h": 5504,
+  "widths": [
+   640,
+   1024,
+   1400,
+   1800
+  ],
+  "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADQAwCdASoYABAAPu1mq04ppaQiMAgBMB2JQBOmUABUd793XJc0r2gA/t7sPtTxU/qZwtD4Wt+18z7el0XEfdkfE/lFzrHFa1HcqImORDE5IAuL82UUq9AkItoXUY9vZ9tH7EoAAAA=",
+  "src": "Photography Rebuild/Rooms/Double Queen/1.jpg"
+ },
+ "room-classic-queen": {
+  "w": 5605,
+  "h": 3737,
+  "widths": [
+   640,
+   1024,
+   1400,
+   1800
+  ],
+  "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAwCdASoYABAAPu1Ct1apoqakGAEwHYljALsAGTQH266x94nz3vlAAP5ZPNKNZoV9HFoPgXjl7JF3leVC4AOWgY+yEL+EoBvcZvJEW5b/5DjJ4WQVUHPGPlGwNAAA",
+  "src": "Photography Rebuild/Rooms/Classic Queen/2.jpg"
+ },
+ "room-petite-queen": {
+  "w": 5359,
+  "h": 3573,
+  "widths": [
+   640,
+   1024,
+   1400,
+   1800
+  ],
+  "lqip": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAABwAwCdASoYABAAPu1Ct1apoqakGAEwHYlAFcOC65lhQrFHw2AA+bZymo3cLDltBX13kcmqNn11k38kV8dqJDztRlTXaPFb3J/AXpblo5RcUBgQVDOLAAAA",
+  "src": "Photography Rebuild/Rooms/Petite Queen/1.jpg"
+ },
+ "room-full-bed": {
+  "w": 8179,
+  "h": 5453,
+  "widths": [
+   640,
+   1024,
+   1400,
+   1800
+  ],
+  "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADQAwCdASoYABAAPu1orU2ppqSiMAgBMB2JZQABD1SSXjQyXh0ZXwAA/u2Cyw4uUT3fv3gmLc0OLzsM+b9WjZbnto8SOykdRSLpq6/VNTDP3n3utCsx8HuIIUK0jqBrw8ejDyAA",
+  "src": "Photography Rebuild/Rooms/Full Bed/2.jpg"
+ },
+ "room-accessible-king": {
+  "w": 5741,
+  "h": 3827,
+  "widths": [
+   640,
+   1024,
+   1400,
+   1800
+  ],
+  "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAwBACdASoYABAAPu1iqk2ppaQiMAgBMB2JZACdMoADTp6zGKaeujz4VNwA90HAxUQim+Mi3W6tthhrMOcImmu89s4GTKIKmMXEltj/UxILPRaxCXqbC0Hsr5oRrfDSTtiJMu+Io3Pndi3K3AA=",
+  "src": "Photography Rebuild/Rooms/Accessible King/1.jpg"
+ },
+ "balcony-king-veranda": {
+  "w": 8256,
+  "h": 5504,
+  "widths": [
+   400,
+   700,
+   1000
+  ],
+  "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JYgCdAB+C8A7VN68fYcAA/uE3Wzy2H3ybNi9ILH98z6II3YwNNwlcc+RplsRhMwKU3HtYJu8AefNukqzCZFOfrQqHL1AA",
+  "src": "Photography Rebuild/Rooms/Balcony King/4.jpg"
+ },
+ "social-wine": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADQAwCdASoYABAAPu1mqk2ppaQiMAgBMB2JQBYdgspB9y451Ssa9oAA/q+bKAq0Wl1ZD3BvIEGqTMBfVssHNH2kH7xBHuCFQPfzfYxBcJPvUF7SxFhNZJWVBkAsmhg0AAA=",
+  "src": "Photography/3 Amenities/MH 5-8-25 -16.webp"
+ },
+ "breakfast-buffet": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAwCdASoYABAAPu1iqk4ppaQiMAgBMB2JagCdLwABkFCBDEXfxpyIAP5xZcEXJkHWY9ICiJPdFqIaGvu/MkSlWMIbMnmxAP7C52VxLWPnsKXWl4XfaAdXJR9wAAAA",
+  "src": "Photography/3 Amenities/MH-Breakfast-6.webp"
+ },
+ "breakfast-table": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACQAwCdASoYABAAPu1kqU2ppaOiMAgBMB2JZgCo9Ax7+LNjbjOAAP6hDJT4jNihgSVXRi9guqsW/rvNkwmvgSP8K06jR4gSWf31qRBQDtlIgcxYdHCxIoHBIEAcUAAA",
+  "src": "Photography/3 Amenities/Breakfast-14.webp"
+ },
+ "breakfast-coffee": {
+  "w": 1960,
+  "h": 1307,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwBACdASoYABAAPu1iqk2ppaQiMAgBMB2JZACdMoADf89QiO7Pb08L4QAA/jJcc9nV0LPhd6iDPsOV+c70RfRLwpcnqOx+gcERv6v15sS3vM8/CA32O+p0CRgl4Z4YyAA=",
+  "src": "Photography/3 Amenities/MH-Breakfast.webp"
+ },
+ "robe": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAwCdASoYABAAPu1oqk6ppiQiMAgBMB2JYwCsABZjJFNv9lsevmTAAP4ULVMSw1ayeqC0I5Lo3NnfaU5zFdqsM9P8GJ2XmpteZqDJ+pQowGVMAAA=",
+  "src": "Photography/3 Amenities/Robe-0279.webp"
+ },
+ "library-2": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQBACdASoYABAAPu1oqk6ppiQiMAgBMB2JQBOmUABpqLKuCAauD3fMAAD+yFMj/HTThxsuMPq49dZ9GxU6skKHvWlhv1UYowliRvqc3LXIPDa51WuUBSFLXIheic/yzYuA2AAA",
+  "src": "Photography/0 Wild/Library/Library 2.webp"
+ },
+ "library-4": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADwAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JaACdL1yBytjrgbywreAgAP7V/j0I4CWib8q6bDFDDwY/UAPbr7uOSg+qQSU2e8Xivf3fWJ9tUzVJyH0hVOeRg0zaHxTyFg22V4/EAAA=",
+  "src": "Photography/0 Wild/Library/Library 4.webp"
+ },
+ "library-12": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   400,
+   700,
+   1000
+  ],
+  "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADwAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JaACdL1yBytjrgbywreAgAP7V/j0I4CWib8q6bDFDDwY/UAPbr7uOSg+qQSU2e8Xivf3fWJ9tUzVJyH0hVOeRg0zaHxTyFg22V4/EAAA=",
+  "src": "Photography/0 Wild/Library/Library 12.webp"
+ },
+ "library-20": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAwBACdASoYABAAPu1krU2ppaSiMAgBMB2JZAC7ABl51rxDbk3RYcM/rAAA/mVNtP7H+xtJKF6scgkIkgeShile1StZBnaCT2SBDsFuMKRyl+w+5I3E1XOgtI5+gAAA",
+  "src": "Photography/0 Wild/Library/Library 20.webp"
+ },
+ "lobby-2": {
+  "w": 1600,
+  "h": 700,
+  "widths": [
+   640,
+   1024,
+   1400,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAwCdASoYAAoAPu1kqk4ppaQiMAgBMB2JQBOmUI8DAZ6uIYp6t8AA9mV20/3SswsnfJVc37RXIj8dUZogEbp0yv+jBQHEDQtxlWnTwwJnWld6R5fhqdoKgAA=",
+  "src": "Photography/0 Wild/Lobby/Lobby 2.webp"
+ },
+ "lobby-7": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   400,
+   700,
+   1000
+  ],
+  "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAwBACdASoYABAAPu1kqU2ppaQiMAgBMB2JQBOmUABpwiXPsQFI9LEw6AAA/pgSBSJ2zRvLBxIt8vXl1gSKb3znAxoTs65HwxTaRSSiUdMdzHWkRYrZn37kGOVjhCAA",
+  "src": "Photography/0 Wild/Lobby/Lobby 7.webp"
+ },
+ "lobby-10": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   400,
+   700,
+   1000
+  ],
+  "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAwBACdASoYABAAPu1iqk2ppaQiMAgBMB2JQBOmUABqlfd1ZjBlSq/9s4AA/rIZAYG7JakeWSRppYNpKCBFhXmwOk3WmnMe/z+VzWD/UQxQ+kJ3czC7OQC3BuLklEjwn1/EDUTVddUGrW+NgAA=",
+  "src": "Photography/0 Wild/Lobby/Lobby 10.webp"
+ },
+ "veranda-1": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   400,
+   700,
+   1000
+  ],
+  "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JZwAAWzcdBIERmN8n/ygA/ptJLAAs9A8PjA9ErWHJAdMG4ywsBnHCuor/eSeoxggBn5xaoV7qurFT4NhtcOXDbmguAA==",
+  "src": "Photography/0 Wild/Veranda/Veranda 1.webp"
+ },
+ "veranda-3": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   640,
+   1024,
+   1600,
+   2000
+  ],
+  "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAwBACdASoYABAAPu1orU2ppqSiMAgBMB2JZACdMoR3AB0arA0pWNP3TkgA/qhlFyq0JwGGVk5e6r49W/PO+afMoRmR5NXn4ZyRvSMlMX1wXiiC1e0GTXoLtPdAAA==",
+  "src": "Photography/0 Wild/Veranda/Veranda 3.webp"
+ },
+ "atrium-1": {
+  "w": 1236,
+  "h": 1600,
+  "widths": [
+   400,
+   700,
+   1000
+  ],
+  "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAADwBQCdASoYAB8APu1eq04ppKQiMBgMATAdiWIArABU0Ra7peXeWvAhfgDBUjTBVc/4LMfEledkiAD+yQxwz4647jsI0PRKRaEFPzN5PCB/5+jGTnNj+wmocKiBAKQmRZvqSYvAcbgWJWPmDXpp45GmSOgmTlzMVNi0xBiO9P5geUmkbODyddWxjdkj3oixd6qsPCgw26MCgAAA",
+  "src": "Photography/0 Wild/Atrium 1.webp"
+ },
+ "atrium-2": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   640,
+   1024,
+   1600,
+   2000
+  ],
+  "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQBACdASoYABAAPu1oqk6ppiQiMAgBMB2JQBdgBC0TqGunob+OX8MMgADMcBONmjCo9Xey2kP9Teh3NWUGNOn5meZjfWBC71Lm1fFULOZZLDx5tQ3xfUgJLmYjSj6dTJET5gAA",
+  "src": "Photography/0 Wild/Atrium 2.webp"
+ },
+ "halls-1": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   400,
+   700,
+   1000
+  ],
+  "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoYABAAPu1kqk4ppaQiMAgBMB2JaACdACHaSUNhrv97sh5wAP7DUoHTdu+IMztplMq2KlMsOTT8Am/wQLsj8nkpOW6zOPAiImYoluAkKLN47yWRJLUQflCqyBAAAA==",
+  "src": "Photography/0 Wild/Halls/Halls 1.webp"
+ },
+ "halls-3": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   640,
+   1024,
+   1600,
+   2000
+  ],
+  "lqip": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQBACdASoYABAAPu1orU6ppiSiMAgBMB2JQBOgA+1WS0h02se3QDaUAAD+05aEv5niCfvYCj3CevFQu2QeQfRmuTdh34av6+PDJwTXwqJ00c0eIVFnKwAA",
+  "src": "Photography/0 Wild/Halls/Halls 3.webp"
+ },
+ "banquet-hall": {
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JQBOmUAAt3ccZs3IY8F8AAPcGyynvtsjq94cnTXr9/slFZxor0P7E9NmgXkY+kaqQnFZ2hDjjCVVlwiMjQrPExwcAAA==",
+  "src": "Photography/0 Wild/Banquet Hall 1.webp"
+ },
+ "boardroom": {
+  "w": 1800,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1400
+  ],
+  "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZgCsACLXIsKvIOEtAS5FD8wA/ZuilwIO7aJew2VydqsdSAPI8KtgZ1As7ay1tnz4I6RR9mXc2cHwgO2hVp7kawTNKmOt3PTbgyF3sBBbGaVV8cuL0hTWVPwAAA==",
+  "src": "Photography/Conference Room.jpg"
+ },
+ "forsyth-park": {
+  "w": 1500,
+  "h": 942,
+  "widths": [
+   640,
+   1024,
+   1500
+  ],
+  "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwBACdASoYAA8APu1iqU2ppaOiMAgBMB2JZgCdMoACblFsGPGcRSFvaoAA/uWdb6CszTtHjodhp9g3aYRx427fQ5p8jOz8dr+cC4rhskmHKwy8AAA=",
+  "src": "Photography/6 Savannah/ron-dylewski-PSZUu9zjbQw-unsplash.webp"
+ },
+ "forsyth-fountain": {
+  "w": 1000,
+  "h": 1500,
+  "widths": [
+   400,
+   700,
+   1000
+  ],
+  "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAAAQBwCdASoYACQAPu1wrVEppqQiqrgKATAdiWMAvVgLKYf6XOnQNWCfL8J8n2rhuYjk1R/XBl05kDp8pLuQKbZwAAD+5yiw/iOtE/d8SGdAl5YSsgp9bFKeVZJ9zSkS+mzvM2u07Vd6Qykw6b9LNFFHLNN5PJpLdV3obyEIv/A7uqHhKo9BdyuK+3XNMrkN+mXYzZR2u2rkoLaaNZsdoAAA",
+  "src": "Photography/6 Savannah/SED01136.webp"
+ },
+ "trolley": {
+  "w": 667,
+  "h": 1000,
+  "widths": [
+   400,
+   667
+  ],
+  "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAADwBQCdASoYACQAPu1mqE8ppSOiMBVaqTAdiWUAyCAsLnV18/FXXmyoKwhPOWTxnZGL3XRPItfN4AD+6aoMKc0iVjnrOuyXTYwpRLuvnMcuELF+JPJYoTVyQYZDZ41Vx5F2YgXPZTQoGRK/iDdVKU2gPG78nNG0lYSBKSSa+/TPLXxaAeHwN8QqV29bIjAA",
+  "src": "Photography/6 Savannah/jimmy-woo-RtP8gyCoUy8-unsplash.webp"
+ },
+ "broughton-street": {
+  "w": 667,
+  "h": 1000,
+  "widths": [
+   400,
+   667
+  ],
+  "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAwBgCdASoYACQAPulgqE2pJaQiNVgIASAdCUAXYAJFXD4jSFUR2W7ML/fCiJVkVC8RBqKQFjbesBvAAO9jUSvTTDi7ulbGK4mDQhOukGsh7hFmMOhT4Cy39JunlwUMvWmvfEfdxNTYo2CVGaSaW4UpK2jO4hbxC/mj3GxVBP4kLBSPdkpTdON3uqK5I5Pjbnb+AA==",
+  "src": "Photography/6 Savannah/jimmy-woo-d-veh2oiXWQ-unsplash.webp"
+ },
+ "mossy-oaks": {
+  "w": 2000,
+  "h": 941,
+  "widths": [
+   400,
+   700,
+   1000
+  ],
+  "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAwCdASoYAAsAPu1kq04ppaQiMAgBMB2JQBOgAihDw1p80tBeugAA9x8NZ96bTHLbqQlnr1uWRK0ZfPLXQpVwNnhh4QdAfeZBaNbgAAA=",
+  "src": "Photography/6 Savannah/SED09196.webp"
+ },
+ "live-oak": {
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   640,
+   1024,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAwCdASoYABAAPu1iqk2ppaQiMAgBMB2JYwDE2BekvM4SduqcYtaAAP0c3KIlVfqPKYGmCaAtmGyBPhwajatb9dij8nrSafpYUmv30V6RGLGgAAA=",
+  "src": "Photography/6 Savannah/SED09043.webp"
+ },
+ "madison-square": {
+  "w": 829,
+  "h": 1200,
+  "widths": [
+   400,
+   700,
+   829
+  ],
+  "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAwBgCdASoYACMAPuVapk2pJSOiNVv4ASAciWIAxzBRfYBgGIX0Od69cCdk/Jmi2dD95h3VbuKoepbgAP737dSwiIuIXhdUpOwuVLKCdtOwclMwb/JHFsUXzIrT5MwEX5QpvAy85XdR/x079h5PbNmUb0/P/spsi1hMc31nCwppMbkK62QTXQR+RsRk+0FIrIRFp9PyVDZDDtItAAA=",
+  "src": "Photography/6 Savannah/SED01153.webp"
+ },
+ "square-monument": {
+  "w": 752,
+  "h": 1200,
+  "widths": [
+   400,
+   700,
+   752
+  ],
+  "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAACwBgCdASoYACYAPu1irU+ppSQiMBVaqTAdiWIAp0epU/QExaIajzbJjwZ3dsiLmHE82M2gA1n6/3uoN9iOQAD+1u4UhY7x4TeZREYOZI+hk5a2sanuFMzDKuswD1T8YsXuiRAqMVRb+xJMvsmQZ+MLNbGseqg7QtwAGX+K2VzIXU8Tzj036sxqaC3MyY+ZQbI2ToA9C7JGDmPoE7RirI6dHREDsuFPPNewtGo516MwBdrRMMAAAA==",
+  "src": "Photography/6 Savannah/SED02396.webp"
+ },
+ "christmas-market": {
+  "w": 1200,
+  "h": 800,
+  "widths": [
+   400,
+   700,
+   1000
+  ],
+  "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAwCdASoYABAAPu1iqk2ppaQiMAgBMB2JQBOmUABfICAOTQerGoAA/unVEmx2CeOG131q+DI1nPBLECFly6Y72PIfx00n16YErUbXJZiRNpaDsgAAAA==",
+  "src": "Offers/IMG_8695_Christmas-in-Savannah_1200x800_TNY.jpg"
+ },
+ "paper": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [],
+  "raw": "/assets/img/paper.webp",
+  "src": "Textures/MH Paper Light.webp"
+ },
+ "dest-lucas-theatre": {
+  "w": 600,
+  "h": 600,
+  "widths": [
+   160,
+   320
+  ],
+  "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADwBACdASoYABgAPu1urlIppiQiqAgBMB2JQBYj0AA0HlbmaCDqTOFCp9mEVh1OjwAA/d1G9zohgcm3VLRpc+WYEjoqaEkHz1wtQkQCpH5rYjgpb/WXUBiTACWxCuI8miqanfnQu4Vm+nsawGcecSLbUitkh8hGNqOcytiYAAA=",
+  "src": "Map/Map Photos/lucas theatre.webp"
+ },
+ "dest-leopolds": {
+  "w": 281,
+  "h": 281,
+  "widths": [
+   160,
+   281
+  ],
+  "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAABQBQCdASoYABgAPu1sqlGppaOiqAqpMB2JQBYj2OgshE2RDVchnLeYn146lclkixcdbhAA7U0bkv7MEFrAgOmN1Jj+KpFdUOJ76CXqJlpXAgWmV6sVaOIiOAveLfD58KpZebeC9IX6dI+X5seOARV2mHrbE9UDFBL9cAjxeDBK02Euprr8XsiLLAAAAA==",
+  "src": "Map/Map Photos/leopolds.webp"
+ },
+ "dest-joe-veras": {
+  "w": 600,
+  "h": 600,
+  "widths": [
+   160,
+   320
+  ],
+  "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAABwBQCdASoYABgAPtFUoU2oJKMiN+gBABoJQBOgBCrk8/u9xdC/yYuW1eA0nH/mJLOI6mcAAPz0JT7lP9WQUtobmor+AbusKI6h4cLpw7M2f/376YXBMwRtqm4oDf+NwK/fVO7CKro0Hpoy+5UzQUSOtjAYXG3DHfX9kybNmgiv3DpCupBkatCFTwfQAA==",
+  "src": "Map/Map Photos/joe veras.webp"
+ },
+ "dest-olde-pink-house": {
+  "w": 600,
+  "h": 600,
+  "widths": [
+   160,
+   320
+  ],
+  "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAwBQCdASoYABgAPulipE2pJaMiMAwBIB0JagCdAB6tcI4GZ8455isd0II4PUG8sZ+PQAD6RTuW+ntTKNGy5xSzYUUAD3LIpbfI/5T82YNttxcm0u8PElbWTvs9RXqPSW4oI0IfFFALBrQ1RMe1egSBDLRocq1nu9RCxoUfVHlL37AOY7f0iOt7BeIVq2tUgAAAAA==",
+  "src": "Map/Map Photos/olde pink house.webp"
+ },
+ "dest-owen-thomas": {
+  "w": 600,
+  "h": 600,
+  "widths": [
+   160,
+   320
+  ],
+  "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAADwBACdASoYABgAPu1qqk8ppiOiMBgIATAdiUAXyQEE/hXT9JDTg0VRkBIQBneAVwAA9o/COULhmiwNpfQFg+7ykBoykLHbMwWquIK5R7UV8IMsa/qEYUxXZLZgTwlQGubdbTu7f+grc0ygbQIzTt1/HHtTqmHhAAA=",
+  "src": "Map/Map Photos/owen thomas.webp"
+ },
+ "dest-java-burrito": {
+  "w": 600,
+  "h": 600,
+  "widths": [
+   160,
+   320
+  ],
+  "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAACQBQCdASoYABgAPu1crU2ppKSiMBgMATAdiWQAnTKEfigICIIT/Jg7rH3deWsMqgWHbOAusAD4rmRab8CQWZjX2NaiLDNgQ5vBZU6sAl3L/wnNYrH20RjB9zi1uH6qA1AUI9O2ZcCl8BF2g80HQ2ugSidT4ICkvb4rAk5ZhBDmg5X3wU9wfEWCVnTqAAAA",
+  "src": "Map/Map Photos/java burrito.webp"
+ },
+ "dest-davenport": {
+  "w": 600,
+  "h": 600,
+  "widths": [
+   160,
+   320
+  ],
+  "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAABwBQCdASoYABgAPu1gp04ppSOiMBgMATAdiWMAwzQKoZ5aX4FwZtOinaYqaLBXmY/sVQAYAP7gbwTSPWGl6YoyEsDe0lt0tA7aH6c8wCjyTpmDsZOszJ3pdjOLC7veZ79+x3j0L2SduTz7LOl1J4ZLPTNd3ublBDjpCK19WpbZ1W1IAAA=",
+  "src": "Map/Map Photos/davenport.webp"
+ },
+ "dest-colonial-park-cemetery": {
+  "w": 600,
+  "h": 600,
+  "widths": [
+   160,
+   320
+  ],
+  "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAABQBQCdASoYABgAPu1kqE2ppaOiMAgBMB2JYwCnFCKeYh/BJrWXaVjz79vPt69nwbQUoQAA/rEAPEpaipJWg5Epg2yLeiDrL436x1PdnO0nOa66seJmTsXg4tPWkOJTxxuIbFteGFIuFv+CtLM+AAAA",
+  "src": "Map/Map Photos/colonial park cemetery.webp"
+ },
+ "dest-collins-quarter": {
+  "w": 600,
+  "h": 600,
+  "widths": [
+   160,
+   320
+  ],
+  "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAACwBACdASoYABgAPu1wsFKppiSiqAgBMB2JaACdMt8BUsmnENqbhziTYc2WQaDIAPqcoNWkwJSKqzmz3y4gOg5CHcSSYA9PqxMPusNJCY7nYYjvecLTtcUlV6LjWDO+euPPUoZVw/ARNkP0B8YqYp9hyx3/lgrtt0Ymc76umRouEEAIVgxW/z51jb1sFkd5t1WxG2fQRKZuDB8d7sAAAA==",
+  "src": "Map/Map Photos/collins quarter.webp"
+ },
+ "dest-juliette-gordon-low": {
+  "w": 600,
+  "h": 600,
+  "widths": [
+   160,
+   320
+  ],
+  "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAACQBACdASoYABgAPu1mpE2ppaMiMBgMATAdiWUAwNwNW2wQauwoEj0KdGXy0AAA2hR5CxyJejsx7a6GJydmH0kff6RWZFeBHGtWJgdBPjadkwVn/eGBIHxfcEQYEheOMXnaQ/gAAAA=",
+  "src": "Map/Map Photos/juliette gordon low.webp"
+ },
+ "dest-b-matthews": {
+  "w": 600,
+  "h": 600,
+  "widths": [
+   160,
+   320
+  ],
+  "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAAAwBQCdASoYABgAPu1qrVCppaQiqAqpMB2JZACdMoMdGCWBkXgr+MTIK/X8BaNYL7AD8AD+vHJuu6IDxcb6tSCYywr/0a9pU9b+yChwxruEdl7CWIySHoCQGresI2I3Xd81goAX996AVNpYyU8srcZ2CmASleneco6n7sPi0wu6iEnCj0IsXKc3uhHEwLJDMJoHZlUG8PBZQAAA",
+  "src": "Map/Map Photos/b matthews.webp"
+ },
+ "dest-jepson-center": {
+  "w": 600,
+  "h": 600,
+  "widths": [
+   160,
+   320
+  ],
+  "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADQBACdASoYABgAPu1orlCppaQiqAqpMB2JQBOgAYqNt+pnvIex5fpm0+vn33zBAAD9r0HNHn5hKILml2ga3qTDHidEQmEa3KVBsxKop35ghoHGaX1HBkHzVDIysg/rbVwISzIVgxC8uKf9wAA=",
+  "src": "Map/Map Photos/jepson center.webp"
+ },
+ "dest-city-market": {
+  "w": 600,
+  "h": 600,
+  "widths": [
+   160,
+   320
+  ],
+  "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADQBACdASoYABgAPu1kqU4ppaOiMAgBMB2JQBOmUABqoEREFyzie5GJF1LJZjcaoAD7o8NLM17yOU7Ur62exKySLFxwfuE++ryU/h+6fDVNUFKmipRDQKh2j1GrvTYACrPKDLbJbUbCx9nztwZbKN2HfEyruag4FFJaq888AAA=",
+  "src": "Map/Map Photos/city market.webp"
+ },
+ "dest-telfair": {
+  "w": 600,
+  "h": 600,
+  "widths": [
+   160,
+   320
+  ],
+  "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAwBQCdASoYABgAPu1orVCppaQiqAqpMB2JQBOgAiOfcQOmrYRqzmEHzm7MdNpapiHsgADhyoneyIdZvwP0QPJGTSbpZjNtqffpeaNB6Q/DncwmPSLMVESmnItK9aVIwzE8yVXyIg3+2AQmphcJD2UQ+6+Yv1iAkKSAAA==",
+  "src": "Map/Map Photos/telfair.webp"
+ },
+ "dest-savannah-theatre": {
+  "w": 600,
+  "h": 600,
+  "widths": [
+   160,
+   320
+  ],
+  "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADwBACdASoYABgAPu1gqU4ppSOiMBgMATAdiUAW2Qpjukex3gkk3tuq3DGlX7jmqAAA/r93CAi42IP5Ox4wWP0bx783FUXfda7AJr8zI8wt3VFG20c1VqtyitwN0kutao/3GtWa3I8Qe3+FVHvFmWfahobuOI6r6p3Y33V4HroPUAAA",
+  "src": "Map/Map Photos/savannah theatre.webp"
+ }
+}

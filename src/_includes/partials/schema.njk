@@ -1,0 +1,61 @@
+{%- set isNew = buildEra == "new" -%}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["Hotel", "LodgingBusiness"],
+      "@id": "{{ site.url }}/#hotel",
+      "name": "The Marshall House",
+      "alternateName": "Marshall House Hotel",
+      "description": "Savannah's oldest operating hotel, built in 1851, occupying a landmark position on Broughton Street in the heart of the Historic District. The Marshall House combines authentic antebellum character with boutique hospitality — featuring {% if isNew %}a complimentary grab-and-go breakfast, a nightly Evening Tea Social{% else %}complimentary breakfast, a nightly communal wine social{% endif %}, and a long-tenured staff whose institutional knowledge is part of the experience.",
+      "url": "{{ site.url }}/",
+      "logo": "{{ site.url }}/apple-touch-icon.png",
+      "image": "{{ site.url }}{{ 'exterior-11' | imgUrl(1600) }}",
+      "telephone": "+19126447896",
+      "email": "{{ site.email }}",
+      "address": { "@type": "PostalAddress", "streetAddress": "123 E. Broughton Street", "addressLocality": "Savannah", "addressRegion": "GA", "postalCode": "31401", "addressCountry": "US" },
+      "geo": { "@type": "GeoCoordinates", "latitude": "{{ site.geo.lat }}", "longitude": "{{ site.geo.lng }}" },
+      "hasMap": "{{ site.mapsUrl }}",
+      "numberOfRooms": 68,
+      "priceRange": "$$$",
+      "checkinTime": "16:00",
+      "checkoutTime": "11:00",
+      "currenciesAccepted": "USD",
+      "paymentAccepted": "Cash, Credit Card",
+      "petsAllowed": false,
+      "smokingAllowed": false,
+      "foundingDate": "1851",
+      "amenityFeature": [
+        { "@type": "LocationFeatureSpecification", "name": "{% if isNew %}Complimentary Grab-and-Go Breakfast{% else %}Complimentary Breakfast{% endif %}", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "{% if isNew %}Nightly Evening Tea Social{% else %}Nightly Wine & Cheese Social{% endif %}", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Nightly Live Entertainment", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Free WiFi", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Historic Building", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Downtown Location", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Air Conditioning", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Valet Parking", "value": true }
+      ],
+      "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.7", "reviewCount": "7574", "bestRating": "5", "worstRating": "1" },
+      "sameAs": [
+        "{{ site.facebook }}",
+        "{{ site.instagram }}",
+        "https://www.tripadvisor.com/Hotel_Review-g60814-d86782-Reviews-The_Marshall_House-Savannah_Georgia.html",
+        "https://en.wikipedia.org/wiki/The_Marshall_House_(Savannah,_Georgia)",
+        "https://visitsavannah.com/profile/marshall-house/5305"
+      ],
+      "containedInPlace": { "@type": "TouristDestination", "name": "Savannah Historic District" },
+      "parentOrganization": { "@type": "Organization", "name": "The Indigo Road Hospitality Group", "url": "{{ site.parent }}" }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "{{ site.url }}/#website",
+      "url": "{{ site.url }}/",
+      "name": "The Marshall House",
+      "publisher": { "@id": "{{ site.url }}/#hotel" }
+    }{% if faqSchema %},
+    {
+      "@type": "FAQPage",
+      "mainEntity": [{% for g in faq %}{% for it in g.items %}{% set v = (it.new if isNew else it.current) if it.current else it %}{ "@type": "Question", "name": {{ v.q | json | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ v.a | striptags | json | safe }} } }{% if not loop.last %},{% endif %}{% endfor %}{% if not loop.last %},{% endif %}{% endfor %}]
+    }{% endif %}
+  ]
+}
