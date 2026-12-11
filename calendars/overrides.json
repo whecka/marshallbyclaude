@@ -1,10 +1,18 @@
 {
-  "_help": "Standing weekly acts and one-off corrections for the nightly entertainment. Drop each month's calendar PDF in this folder; this file fills in and fixes. Use null for a date to clear it.",
+  "_help": "Standing weekly acts, added to every month. 'dates' can force or clear (null) a single night, though it's simpler to edit that month's JSON.",
   "recurring": {
-    "Monday": { "kind": "History Talk", "act": "History Talk", "name": "Mike Mack", "note": "Noble Jones Tours" },
-    "Thursday": { "kind": "History Talk", "act": "History Talk", "name": "Mike Mack", "note": "Noble Jones Tours" }
+    "Monday": {
+      "kind": "History Talk",
+      "act": "History Talk",
+      "name": "Mike Mack",
+      "note": "Noble Jones Tours"
+    },
+    "Thursday": {
+      "kind": "History Talk",
+      "act": "History Talk",
+      "name": "Mike Mack",
+      "note": "Noble Jones Tours"
+    }
   },
-  "dates": {
-    "2026-12-08": { "kind": "Live Music", "act": "Singer & Guitarist", "name": "Ben Robbins" }
-  }
+  "dates": {}
 }

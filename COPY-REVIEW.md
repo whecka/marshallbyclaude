@@ -52,6 +52,9 @@ These notes disappear automatically at midnight on January 1.
 |---|---|---|
 | `explore-intro` | Explore Savannah, intro (trimmed; concierge reference removed) | Savannah’s the perfect place for a few days away, and The Marshall House puts you right in the center of everything you’ll want to see. Here are a few favorites close by. Need a dinner reservation or a tour? Just ask at the front desk. |
 | `rooms-loading` | Rooms, loading screen | Gathering rooms & rates… (and, after 12 seconds, a note to refresh or call) |
+| `delights-help` | Amenities, Marshall Delights (replaces "Concierge and itinerary assistance") | Recommendations, and help booking select tours and activities |
+| `faq-tours-q` | FAQ question (replaces "…concierge or tour booking services?") | Can The Marshall House help me plan tours and reservations? |
+| `faq-fee-dec` | FAQ, amenity fee (December) | "professional concierge services" → "recommendations and help booking select tours and activities" (same change in the January version, `faq-fee`) |
 | `lineup-note` | Amenities, under the weekly lineup | The lineup changes from time to time; the front desk always has the latest. |
 | `404` | Not-found page | The page you were after has wandered off, as guests in a 175-year-old hotel sometimes do. |
 | (consent) | Cookie notice | "This site uses cookies to understand how it's used and to show relevant offers…" |
@@ -68,5 +71,5 @@ These notes disappear automatically at midnight on January 1.
 
 1. Will non-guests / additional guests still be able to buy breakfast, and at what price? (Currently $15.95 on Amenities and $20 in the FAQ.) The January copy leaves price out.
 2. Do children under 13 still "eat free" in the new format? Left out of the January copy.
-3. The entertainment lineup now comes from the monthly calendar PDFs in `/calendars` (see `calendars/README.md`).
+3. The entertainment lineup comes from one JSON file per month in `/calendars`, made from the emailed PDF (see `calendars/README.md`).
 4. New photography for the grab-and-go breakfast and the tea social. Stand-ins for now: coffee being poured at breakfast, and the Library.

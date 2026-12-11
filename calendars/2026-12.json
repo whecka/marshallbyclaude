@@ -1,0 +1,160 @@
+{
+  "month": "2026-12",
+  "source": "2026-12 MH Music Calendar.pdf",
+  "nights": {
+    "2026-12-01": [
+      {
+        "kind": "Live Music",
+        "act": "Singer & Guitarist",
+        "name": "Trae Gurley"
+      }
+    ],
+    "2026-12-02": [
+      {
+        "kind": "Live Music",
+        "act": "Singer & Pianist",
+        "name": "Kenny Munshaw"
+      }
+    ],
+    "2026-12-04": [
+      {
+        "kind": "Live Music",
+        "act": "Harpist",
+        "name": "Kristin King"
+      }
+    ],
+    "2026-12-05": [
+      {
+        "kind": "Live Music",
+        "act": "Singer & Guitarist",
+        "name": "Matt Eckstine"
+      }
+    ],
+    "2026-12-06": [
+      {
+        "kind": "Live Music",
+        "act": "Singer & Guitarist",
+        "name": "Susanna Kenney"
+      }
+    ],
+    "2026-12-08": [
+      {
+        "kind": "Live Music",
+        "act": "Singer & Guitarist",
+        "name": "Ben Robbins"
+      }
+    ],
+    "2026-12-09": [
+      {
+        "kind": "Live Music",
+        "act": "Singer & Guitarist",
+        "name": "Matt Eckstine"
+      }
+    ],
+    "2026-12-11": [
+      {
+        "kind": "Live Music",
+        "act": "Singer & Pianist",
+        "name": "Kenny Munshaw"
+      }
+    ],
+    "2026-12-12": [
+      {
+        "kind": "Live Music",
+        "act": "Singer & Guitarist",
+        "name": "CC Witt"
+      }
+    ],
+    "2026-12-13": [
+      {
+        "kind": "Live Music",
+        "act": "Singer & Guitarist",
+        "name": "Susanna Kenney"
+      }
+    ],
+    "2026-12-15": [
+      {
+        "kind": "Live Music",
+        "act": "Singer & Guitarist",
+        "name": "Mandy Madson"
+      }
+    ],
+    "2026-12-16": [
+      {
+        "kind": "Live Music",
+        "act": "Singer & Guitarist",
+        "name": "Cory Chambers"
+      }
+    ],
+    "2026-12-18": [
+      {
+        "kind": "Live Music",
+        "act": "Singer & Pianist",
+        "name": "Kenny Munshaw"
+      }
+    ],
+    "2026-12-19": [
+      {
+        "kind": "Live Music",
+        "act": "Singer & Guitarist",
+        "name": "Justin Vreeland"
+      }
+    ],
+    "2026-12-20": [
+      {
+        "kind": "Live Music",
+        "act": "Singer & Guitarist",
+        "name": "Susanna Kenney"
+      }
+    ],
+    "2026-12-22": [
+      {
+        "kind": "Live Music",
+        "act": "Singer & Pianist",
+        "name": "Dan Malone"
+      }
+    ],
+    "2026-12-23": [
+      {
+        "kind": "Live Music",
+        "act": "Singer & Guitarist",
+        "name": "Matt Eckstine"
+      }
+    ],
+    "2026-12-25": [
+      {
+        "kind": "Live Music",
+        "act": "Singer & Pianist",
+        "name": "Kenny Munshaw"
+      }
+    ],
+    "2026-12-26": [
+      {
+        "kind": "Live Music",
+        "act": "Singer & Guitarist",
+        "name": "Ray Lundy"
+      }
+    ],
+    "2026-12-27": [
+      {
+        "kind": "Live Music",
+        "act": "Singer & Guitarist",
+        "name": "Susanna Kenney"
+      }
+    ],
+    "2026-12-29": [
+      {
+        "kind": "Live Music",
+        "act": "Singer & Guitarist",
+        "name": "Patrick Ellington"
+      }
+    ],
+    "2026-12-30": [
+      {
+        "kind": "Live Music",
+        "act": "Harpist",
+        "name": "Kristin King"
+      }
+    ]
+  }
+}

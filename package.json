@@ -20,11 +20,9 @@
   "homepage": "https://github.com/whecka/marshallbyclaude#readme",
   "devDependencies": {
     "@11ty/eleventy": "^3.1.8",
+    "pdfjs-dist": "^4.10.38",
     "sharp": "^0.34.5"
   },
   "private": true,
-  "type": "module",
-  "dependencies": {
-    "pdfjs-dist": "^4.10.38"
-  }
+  "type": "module"
 }

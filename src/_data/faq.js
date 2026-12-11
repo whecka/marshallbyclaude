@@ -26,7 +26,7 @@ export default [
   {
     title: "Amenities",
     items: [
-      { q: "Does The Marshall House offer concierge or tour booking services?", a: "Absolutely. Our front desk team is happy to help you arrange trolley tours, walking tours, ghost tours, dinner reservations, and more. We’re happy to help you make the most of your time in Savannah." },
+      { draftQ: "faq-tours-q", q: "Can The Marshall House help me plan tours and reservations?", a: "Absolutely. Our front desk team is happy to help you arrange trolley tours, walking tours, ghost tours, dinner reservations, and more. We’re happy to help you make the most of your time in Savannah." },
       {
         current: { q: "Are there any historical tours or events offered at The Marshall House?", a: "We offer complimentary wine and hors d’oeuvres receptions every evening, and twice a week a local historian gives a talk about the building’s Civil War-era history. Be sure to check with the front desk for current schedules and recommendations for historical walking tours that include the hotel." },
         new: { q: "Are there any historical tours or events offered at The Marshall House?", a: "Every evening brings a complimentary Evening Tea Social, and twice a week a local historian gives a talk about the building’s Civil War-era history. Be sure to check with the front desk for current schedules and recommendations for historical walking tours that include the hotel.", draft: "faq-tours" },
@@ -76,8 +76,8 @@ export default [
       { q: "What is the cancellation policy at The Marshall House?", a: "Cancellations must be made 72 hours in advance for most flexible cancel rates. If you booked a pre-pay rate, that reservation may not be canceled. There are special cancellation policies for holidays and special events." },
       { q: "What is the Savannah hotel tax at The Marshall House?", a: "It’s 15% — 7% to the state of Georgia, and 8% to Savannah." },
       {
-        current: { q: "Is there an amenity fee at The Marshall House?", a: "The Marshall House does charge a $40 amenity fee per night. Included in the fee are two breakfasts ($20 for non-guests); wine reception nightly, professional concierge services, and WiFi throughout the hotel." },
-        new: { q: "Is there an amenity fee at The Marshall House?", a: "The Marshall House does charge a $40 amenity fee per night. Included in the fee are a daily grab-and-go breakfast with freshly brewed coffee, the nightly Evening Tea Social, professional concierge services, and WiFi throughout the hotel.", draft: "faq-fee" },
+        current: { q: "Is there an amenity fee at The Marshall House?", a: "The Marshall House does charge a $40 amenity fee per night. Included in the fee are two breakfasts ($20 for non-guests); wine reception nightly, recommendations and help booking select tours and activities, and WiFi throughout the hotel.", draft: "faq-fee-dec" },
+        new: { q: "Is there an amenity fee at The Marshall House?", a: "The Marshall House does charge a $40 amenity fee per night. Included in the fee are a daily grab-and-go breakfast with freshly brewed coffee, the nightly Evening Tea Social, recommendations and help booking select tours and activities, and WiFi throughout the hotel.", draft: "faq-fee" },
       },
       {
         current: { q: "Are there any other fees at The Marshall House?", a: "Yes, the State of Georgia requires a $5 per room, per night fee. The City of Savannah charges a $1 per room, per night fee. The Marshall House charges a $40+tax amenities fee, which includes breakfast for two, a wine reception, unlimited WiFi access, and more." },

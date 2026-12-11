@@ -18,8 +18,8 @@
   --gold: #b99a45;
   --rule: color-mix(in srgb, var(--navy) 55%, transparent);
 
-  --f-headline: "stilson-display", "Bodoni 72", "Didot", Georgia, serif;
-  --f-headline-c: "stilson-display-condensed", "stilson-display", "Bodoni 72 Condensed", Georgia, serif;
+  --f-headline: "stilson", "stilson-display", "Bodoni 72", "Didot", Georgia, serif;
+  --f-headline-c: "stilson-condensed", "stilson", "stilson-display-condensed", "Bodoni 72 Condensed", Georgia, serif;
   --f-sub: "craw-modern-urw", "Craw Modern", Georgia, serif;
   --f-body: "century-old-style-std", "Century Old Style", "Iowan Old Style", Georgia, serif;
   --f-ui: "new-atlas", "Helvetica Neue", Arial, sans-serif;
@@ -199,6 +199,7 @@ button { font: inherit; color: inherit; text-transform: inherit; letter-spacing:
 .menu__contact { display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; margin-top: clamp(1.4rem, 4vh, 2.5rem); padding-top: 1.1rem; border-top: 1px solid color-mix(in srgb, var(--cream) 22%, transparent); font: 500 .7rem/1.4 var(--f-ui); letter-spacing: .14em; text-transform: uppercase; }
 .menu__contact a { color: color-mix(in srgb, var(--cream) 82%, transparent); text-decoration: none; }
 .menu__contact a:hover { color: var(--red-light); }
+@media (max-width: 600px) { .menu__contact { flex-direction: column; gap: .7rem; } }
 .menu__photo { display: none; position: relative; }
 @media (min-width: 900px) { .menu__photo { display: block; } }
 .menu__photo .pic { position: absolute; inset: 0; }
@@ -241,7 +242,7 @@ button { font: inherit; color: inherit; text-transform: inherit; letter-spacing:
 .thennow__pics figcaption { position: absolute; left: 0; right: 0; bottom: .9rem; text-align: center; color: var(--cream); font: 400 .85rem/1.2 var(--f-body); font-style: italic; text-shadow: 0 1px 8px rgba(0,0,0,.6); }
 .welcome p { font-size: clamp(1.2rem, 1rem + .7vw, 1.55rem); line-height: 1.5; text-align: center; }
 .award { text-align: center; border-top: 1px solid var(--red); padding-top: 1.2rem; margin-top: 1.4rem; }
-.award .h-sub { font: 600 .95rem/1.3 var(--f-ambroise); letter-spacing: .04em; text-transform: uppercase; color: var(--navy); }
+.award .h-sub { font: 500 clamp(.95rem, .85rem + .35vw, 1.15rem)/1.3 var(--f-ui); letter-spacing: .1em; text-transform: uppercase; color: var(--navy); }
 .award strong { display: block; font: 400 clamp(1.7rem, 1.4rem + 1vw, 2.2rem)/1 var(--f-headline-c); color: var(--navy); margin-top: .3rem; letter-spacing: .01em; }
 
 /* ---------- Rooms carousel ---------- */
@@ -338,10 +339,11 @@ button { font: inherit; color: inherit; text-transform: inherit; letter-spacing:
 @media (max-width: 700px) { .mosaic { grid-template-columns: repeat(2, 1fr); } .mosaic .pic { grid-column: span 1 !important; grid-row: span 2 !important; } .mosaic .pic:nth-child(1) { grid-column: span 2 !important; } }
 
 /* ---------- 1851 quote ---------- */
-.press-quote { text-align: center; }
+.press-quote { text-align: center; padding-block: calc(var(--space) * .55); }
+.socials { padding-block: calc(var(--space) * .6); }
 .press-quote blockquote { margin: 0 auto; max-width: 40ch; font: 400 clamp(1.3rem, 1rem + 1.1vw, 1.95rem)/1.42 var(--f-body); color: var(--navy); }
 .press-quote cite { display: block; margin-top: 1.4rem; font-style: normal; }
-.press-quote .bird { width: 70px; margin: 0 auto 1.6rem; opacity: .9; }
+.press-quote .bird { width: 84px; margin: 0 auto 1.4rem; opacity: .9; }
 
 /* ---------- Broadside (period signage, typeset) ---------- */
 .broadside { container-type: inline-size; position: relative; text-align: center; color: var(--navy); padding: clamp(1.8rem, 4vw, 3rem) clamp(1.2rem, 3vw, 2.5rem); background: color-mix(in srgb, var(--cream) 55%, white); border: 2px solid var(--navy); outline: 1px solid var(--navy); outline-offset: -9px; }
@@ -417,8 +419,13 @@ details.qa .a > div { overflow: hidden; }
 .timeline li::after { content: ""; position: absolute; left: calc(7.2rem - 4px); top: 1.55rem; width: 9px; height: 9px; transform: rotate(45deg); background: var(--red); }
 .timeline .yr { font: 400 clamp(1.5rem, 1.2rem + 1vw, 2.1rem)/1 var(--f-headline-c); color: var(--navy); text-align: right; }
 @media (max-width: 560px) { .timeline::before { left: 4.9rem; } .timeline li { grid-template-columns: 4rem 1fr; gap: 1.6rem; } .timeline li::after { left: calc(4.9rem - 4px); } }
-.portrait { position: relative; max-width: 420px; margin-inline: auto; padding: 7%; }
-.portrait .frame { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.portrait { container-type: inline-size; position: relative; max-width: 440px; margin-inline: auto; border: 2px solid var(--navy); }
+.portrait__inner { padding: 13cqi; }
+.portrait .corner { position: absolute; width: 26cqi; height: 26cqi; pointer-events: none; background: url(/assets/svg/frame-corners.svg) no-repeat; background-size: 309.6% 309.6%; }
+.portrait .corner.tl { top: 2.5cqi; left: 2.5cqi; background-position: 0 0; }
+.portrait .corner.tr { top: 2.5cqi; right: 2.5cqi; background-position: 100% 0; }
+.portrait .corner.bl { bottom: 2.5cqi; left: 2.5cqi; background-position: 0 100%; }
+.portrait .corner.br { bottom: 2.5cqi; right: 2.5cqi; background-position: 100% 100%; }
 
 /* ---------- Events ---------- */
 .space { display: grid; gap: clamp(1.5rem, 4vw, 4rem); align-items: center; padding-block: clamp(2rem, 4vw, 3.5rem); border-top: 1px solid var(--rule); }
@@ -457,18 +464,20 @@ details.qa .a > div { overflow: hidden; }
 .footer__sub h2 small { display: block; font: 400 1.1rem/1 var(--f-rosella); color: var(--red-light); letter-spacing: .06em; margin-bottom: .6rem; }
 .footer__sub p { margin-top: .8rem; opacity: .9; }
 .footer__form { min-height: 120px; margin-top: 1rem; }
+.footer__form form, .footer__form form > div, .footer__form [data-testid="form-row"], .footer__form [data-testid="form-component"] { padding-left: 0 !important; padding-right: 0 !important; }
+.footer__form form { padding-top: 0 !important; }
 .footer__links { display: grid; gap: 2.4rem 3rem; grid-template-columns: 1fr; align-content: start; }
 @media (min-width: 620px) { .footer__links { grid-template-columns: 1fr auto; } .footer__legal { grid-column: 1 / -1; } }
 .footer__nav ul, .footer__contact ul, .footer__legal { list-style: none; margin: 0; padding: 0; }
-.footer__nav ul { display: grid; grid-template-columns: repeat(2, max-content); gap: .6rem 2.6rem; }
-@media (max-width: 400px) { .footer__nav ul { grid-template-columns: 1fr; } }
-.footer__nav a { white-space: nowrap; font: 400 clamp(1.3rem, 1.15rem + .45vw, 1.6rem)/1.15 var(--f-headline-c); text-transform: uppercase; letter-spacing: .02em; text-decoration: none; }
+.footer__nav ul { display: grid; gap: .5rem; }
+.footer__nav a { white-space: nowrap; font: 400 clamp(1.55rem, 1.3rem + .7vw, 2rem)/1.1 var(--f-headline-c); text-transform: uppercase; letter-spacing: .02em; text-decoration: none; }
 .footer__contact h2 { color: var(--red-light); margin-bottom: .8rem; font-size: .7rem; }
 .footer__contact ul { display: grid; gap: .55rem; font: 400 1rem/1.4 var(--f-body); }
 .footer__contact a { text-decoration: none; }
 .footer__contact .nowrap { white-space: nowrap; }
 @media (max-width: 380px) { .footer__contact .nowrap { font-size: .9rem; } }
-.footer__legal { display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; padding-top: 1.4rem; border-top: 1px solid color-mix(in srgb, var(--cream) 18%, transparent); font: 500 .66rem/1.4 var(--f-ui); letter-spacing: .14em; text-transform: uppercase; }
+@media (max-width: 620px) { .footer__legal { display: grid !important; grid-template-columns: repeat(6, auto); justify-content: center; text-align: center; } .footer__legal li { grid-column: span 2; } .footer__legal li:nth-child(4) { grid-column: 2 / span 2; } .footer__legal li:nth-child(5) { grid-column: 4 / span 2; } }
+.footer__legal { display: flex; flex-wrap: wrap; gap: .7rem 1.6rem; padding-top: 1.4rem; border-top: 1px solid color-mix(in srgb, var(--cream) 18%, transparent); font: 500 .66rem/1.4 var(--f-ui); letter-spacing: .14em; text-transform: uppercase; }
 .footer__legal a, .footer__legal button { color: color-mix(in srgb, var(--cream) 72%, transparent); text-decoration: none; }
 .footer__legal a:hover, .footer__legal button:hover { color: var(--cream); }
 .footer__social { display: flex; gap: 1.2rem; margin-top: 1.5rem; }

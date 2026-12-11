@@ -19,7 +19,7 @@ ERA=new npm run build   # build as if it were after January 1
 | Rooms on the homepage slider | `src/_data/rooms.json` |
 | Explore Savannah places (map pins) | `src/_data/destinations.json` |
 | Offers & promo codes | `src/_data/offers.json` |
-| Nightly entertainment | Monthly calendar PDFs in `calendars/` (see `calendars/README.md`); standing acts and fixes in `calendars/overrides.json` |
+| Nightly entertainment | One JSON file per month in `calendars/`, made from the emailed PDF with `node scripts/calendar.mjs` (see `calendars/README.md`); standing weekly acts in `calendars/overrides.json` |
 | Press & awards | `src/_data/press.json` |
 | Styles | `src/assets/css/main.css` (inlined into every page at build) |
 | Behavior | `src/assets/js/main.js` |
@@ -50,6 +50,10 @@ ASSETS="/path/to/OneDrive/The Marshall House/Website" npm run images -- slug-nam
 ```
 
 Use it in a page with `{% img "slug-name", "alt text", { sizes: "100vw" } %}`. Images fade in from a blurred placeholder, are lazy-loaded below the fold, and the browser picks the right size.
+
+## Fonts
+
+Headlines use **Stilson** (`stilson` / `stilson-condensed`), falling back to Stilson Display until Stilson is added to an Adobe Fonts kit.
 
 ## Third parties (same accounts as the WordPress site)
 
