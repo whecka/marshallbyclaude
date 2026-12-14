@@ -251,10 +251,16 @@
   };
   $$("[data-consent]").forEach((b) => b.addEventListener("click", () => applyConsent(b.dataset.consent)));
   $$("[data-consent-open]").forEach((b) => b.addEventListener("click", () => { consent.hidden = false; $("button", consent)?.focus(); }));
+  // A browser "Global Privacy Control" signal counts as a standing opt-out: no banner, tags stay denied.
+  const gpc = navigator.globalPrivacyControl === true;
+  if (gpc && !choice) choice = "denied"; // not stored, so an explicit "Accept" later still counts
   if (!choice && consent) setTimeout(() => (consent.hidden = false), 1200);
 
   const tags = () => {
-    if (MH.gtm) { (window.dataLayer = window.dataLayer || []).push({ "gtm.start": Date.now(), event: "gtm.js" }); loadScript(`https://www.googletagmanager.com/gtm.js?id=${MH.gtm}`).catch(() => {}); }
+    let forceGtm = false;
+    try { if (new URLSearchParams(location.search).get("gtm") === "1") sessionStorage.setItem("mh-gtm", "1"); forceGtm = sessionStorage.getItem("mh-gtm") === "1"; } catch (e) {}
+    const onProd = (MH.prodHosts || []).includes(location.hostname);
+    if (MH.gtm && (onProd || forceGtm)) { (window.dataLayer = window.dataLayer || []).push({ "gtm.start": Date.now(), event: "gtm.js" }); loadScript(`https://www.googletagmanager.com/gtm.js?id=${MH.gtm}`).catch(() => {}); }
     if (MH.klaviyo) loadScript(`https://static.klaviyo.com/onsite/js/${MH.klaviyo}/klaviyo.js?company_id=${MH.klaviyo}`).catch(() => {});
   };
   if (d.readyState === "complete") idle(tags); else addEventListener("load", () => idle(tags), { once: true });

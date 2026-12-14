@@ -1,0 +1,18 @@
+# Response headers (read by Cloudflare Workers and by Netlify)
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+  X-Frame-Options: SAMEORIGIN
+  Strict-Transport-Security: max-age=31536000
+
+# Photos never change under the same file name: cache for a year
+/assets/img/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Script and graphics can change; main.js is also versioned in the page
+/assets/js/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/svg/*
+  Cache-Control: public, max-age=86400

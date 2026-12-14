@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import crypto from "node:crypto";
 import site from "./src/_data/site.js";
 
 const images = () => {
@@ -13,6 +14,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/assets/svg": "assets/svg" });
   eleventyConfig.addPassthroughCopy({ "src/assets/js": "assets/js" });
   eleventyConfig.addPassthroughCopy({ "src/assets/icons": "/" });
+  eleventyConfig.addPassthroughCopy({ "src/static/_headers": "_headers" });
+  // Version stamp for main.js so a long browser cache never serves an old script
+  eleventyConfig.addGlobalData("jsVersion", () => crypto.createHash("sha1").update(fs.readFileSync("./src/assets/js/main.js")).digest("hex").slice(0, 10));
   eleventyConfig.addWatchTarget("src/assets/css");
 
   // Inline the stylesheet: one fewer render-blocking request, and it is small.

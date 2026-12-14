@@ -1,0 +1,62 @@
+---
+permalink: /_redirects
+eleventyExcludeFromCollections: true
+---
+# Redirects (read by Cloudflare Workers and by Netlify). Format: source destination status
+
+# Old WordPress / booking paths
+/reservations            /rooms/            301
+/reservations/*          /rooms/            301
+/faqs/*                  /faq/              301
+/press-awards/*          /press/            301
+/privacy/*               /privacy-policy/   301
+/wp-admin/*              /                  301
+/wp-login.php            /                  301
+/feed/*                  /                  301
+/feed                    /                  301
+/home                    /                  301
+
+# Photos from the WordPress site that other services may still link to (Olive's fallback
+# room photo is Veranda-3). Each catches the original and its resized copies.
+/wp-content/uploads/2026/11/IMG_8695_Christmas-in-Savannah_1200x800_TNY*  {{ "christmas-market" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/ron-dylewski-PSZUu9zjbQw-unsplash*  {{ "forsyth-park" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/tyler-edic-xP1ySp_Nnjo-unsplash*  {{ "savannah-skyline" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/jimmy-woo-RtP8gyCoUy8-unsplash*  {{ "trolley" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/The-Mary-Marshall-Suite-9*  {{ "room-mary-marshall-suite" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/Mary-Marshall-Portrait*  {{ "mary-marshall-portrait" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/Luxury-King-Suite-3*  {{ "room-luxury-king-suite" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/Accessible-King-1*  {{ "room-accessible-king" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/Superior-King-2*  {{ "room-superior-king" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/Classic-Queen-2*  {{ "room-classic-queen" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/Balcony-King-2*  {{ "room-balcony-king" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/Classic-King-1*  {{ "room-classic-king" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/Double-Queen-1*  {{ "room-double-queen" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/Petite-Queen-1*  {{ "room-petite-queen" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/Balcony-King-4*  {{ "balcony-king-veranda" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/MH-Breakfast-6*  {{ "breakfast-buffet" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/Banquet-Hall-1*  {{ "banquet-hall" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/MH-5-8-25-16*  {{ "social-wine" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/10/Grand-Stairs*  {{ "lobby-10" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/Exterior-11*  {{ "exterior-11" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/09/breakfast-2*  {{ "breakfast-atrium" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/Exterior-14*  {{ "exterior-14" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/Exterior-6*  {{ "exterior-6" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/Full-Bed-2*  {{ "room-full-bed" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/Exterior-7*  {{ "exterior-7" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/Exterior-8*  {{ "exterior-8" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/Library-12*  {{ "library-12" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/1879-fine*  {{ "history-1879" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/Veranda-3*  {{ "veranda-3" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/Veranda-1*  {{ "veranda-1" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/Robe-0279*  {{ "robe" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/1875-alt*  {{ "history-1875" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/SED09043*  {{ "live-oak" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/SED01136*  {{ "forsyth-fountain" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/SED01153*  {{ "madison-square" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/Atrium-1*  {{ "atrium-1" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/Atrium-2*  {{ "atrium-2" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/06/Lobby-4*  {{ "lobby-4" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/Gilbert*  {{ "history-gilbert" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/Lobby-2*  {{ "lobby-2" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/Lobby-7*  {{ "lobby-7" | imgUrl(1600) }}  301
+/wp-content/uploads/2026/05/Halls-3*  {{ "halls-3" | imgUrl(1600) }}  301

@@ -61,7 +61,7 @@ preloadImage: exterior-11
         {% img r.img, r.alt, { sizes: "(min-width: 900px) 520px, 84vw", cls: "notch" } %}
         <div class="carousel__meta">
           <div><h3>{{ r.name }}</h3><div class="room-quote">“{{ r.quote }}”</div></div>
-          <a class="link-arrow" href="/rooms/">Explore {% svg "arrow-long" %}</a>
+          <a class="link-arrow book-now" data-section="rooms" data-title="{{ r.name }}" href="/rooms/">Explore {% svg "arrow-long" %}</a>
         </div>
       </article>
       {%- endfor %}
@@ -99,7 +99,7 @@ preloadImage: exterior-11
         <p>{% draft "home-socials" %}At The Marshall House, every stay comes with more than just a beautiful room. Each morning brings a grab-and-go breakfast of thoughtfully curated, locally made fare and freshly brewed coffee, ready before a day on Savannah’s squares. Each evening, guests gather in the Library for the Evening Tea Social, with premium teas, pastries, finger sandwiches, and the live entertainment that has become a house tradition. No visit to Savannah would be complete without these classic touches of Southern hospitality.{% enddraft %}</p>
       {% endera %}
       <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.6rem">
-        <a class="btn notch" href="/rooms/">Book Your Stay</a>
+        <a class="btn notch book-now" data-section="midpage" data-title="Breakfast & Nightly Socials" href="/rooms/">Book Your Stay</a>
         <a class="btn btn--ghost" href="/amenities/">See Amenities</a>
       </div>
     </div>
@@ -138,7 +138,7 @@ preloadImage: exterior-11
       {% img o.img, o.alt, { sizes: "(min-width: 860px) 31vw, 92vw", cls: "notch" } %}
       <h3>{{ o.title }}</h3>
       {% if o.bullets %}<ul>{% for b in o.bullets %}<li>{{ b }}</li>{% endfor %}</ul>{% else %}<p>{{ o.summary }}</p>{% endif %}
-      <a class="btn notch" href="{{ site.bookingBase }}?promo={{ o.code }}&adults=2&children=0">Book Now</a>
+      <a class="btn notch book-now" data-section="specials" data-title="{{ o.title }}" href="{{ site.bookingBase }}?promo={{ o.code }}&adults=2&children=0">Book Now</a>
     </article>
     {%- endfor %}
   </div>

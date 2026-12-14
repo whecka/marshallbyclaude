@@ -3,10 +3,11 @@
   "version": "1.0.0",
   "description": "The Marshall House website (Era 2)",
   "scripts": {
-    "build": "eleventy",
+    "build": "TZ=America/New_York eleventy",
     "dev": "eleventy --serve",
     "images": "node scripts/images.mjs",
-    "build:new": "ERA=new eleventy"
+    "build:new": "TZ=America/New_York ERA=new eleventy",
+    "calendar": "node scripts/calendar.mjs"
   },
   "repository": {
     "type": "git",
@@ -24,5 +25,8 @@
     "sharp": "^0.34.5"
   },
   "private": true,
-  "type": "module"
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
 }

@@ -20,7 +20,7 @@ ogImage: forsyth-park
       <div class="stack">
         <h2 class="h-section">{{ o.title }}</h2>
         <p>{{ o.body }}</p>
-        <a class="btn notch" href="{{ site.bookingBase }}?promo={{ o.code }}&adults=2&children=0">Book Now</a>
+        <a class="btn notch book-now" data-section="specials" data-title="{{ o.title }}" href="{{ site.bookingBase }}?promo={{ o.code }}&adults=2&children=0">Book Now</a>
       </div>
     </article>
     {%- endfor %}

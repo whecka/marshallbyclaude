@@ -38,11 +38,16 @@ export default {
 
   // ── Integrations (same accounts as the current site) ──────────────────────
   gtm: "GTM-KMDCZDQS",
+  // Tag Manager loads only on these hosts, so test addresses (workers.dev, netlify.app)
+  // don't send data to the live container. Add ?gtm=1 to a test URL to load it anyway
+  // (for GTM Preview); it stays on for that browser tab.
+  productionHosts: ["marshallhouse.com", "www.marshallhouse.com"],
   klaviyoCompany: "YrmiiQ",
   klaviyoForm: "SDAenh",
   olivePropertyId: "ol_pty_VKEo6CksGmXSt7pgsej",
   bookingBase: "/rooms/#/marshall-house-savannah/group",
-  // Public Mapbox token (pk.…). Set MAPBOX_TOKEN in Netlify → Site configuration → Environment variables.
+  // Public Mapbox token (pk.…). Set MAPBOX_TOKEN as a build variable in Cloudflare
+  // (Worker → Settings → Builds → Variables) and in Netlify while it remains a standby.
   mapboxToken: process.env.MAPBOX_TOKEN || "",
   tripleseat: { formId: "2791", publicKey: "c44a37ef1ae5c1dbd7dcb99975da784bd6b6c5f2" },
   adobeFontKits: ["rav2jwb", "miu8lfv"],

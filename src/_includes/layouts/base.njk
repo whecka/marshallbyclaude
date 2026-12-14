@@ -69,7 +69,7 @@ try{var c=localStorage.getItem("mh-consent");if(c==="granted"){gtag("consent","u
 {% include "partials/footer.njk" %}
 {% include "partials/consent.njk" %}
 
-<script>window.MH={gtm:"{{ site.gtm }}",klaviyo:"{{ site.klaviyoCompany }}",mapbox:"{{ site.mapboxToken }}",hotel:[{{ site.geo.lng }},{{ site.geo.lat }}]};</script>
-<script src="/assets/js/main.js" defer></script>
+<script>window.MH={prodHosts:{{ site.productionHosts | json | safe }},gtm:"{{ site.gtm }}",klaviyo:"{{ site.klaviyoCompany }}",mapbox:"{{ site.mapboxToken }}",hotel:[{{ site.geo.lng }},{{ site.geo.lat }}]};</script>
+<script src="/assets/js/main.js?v={{ jsVersion }}" defer></script>
 </body>
 </html>

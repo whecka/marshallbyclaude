@@ -1,0 +1,14 @@
+// Cloudflare Workers (static assets) configuration.
+// The Worker created in the Cloudflare dashboard must have this same name.
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "marshallhouse",
+  "compatibility_date": "2026-12-14",
+  "assets": {
+    "directory": "./_site",
+    // /404.html for unknown pages; /history and /history/ both work
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  },
+  "observability": { "enabled": true }
+}
