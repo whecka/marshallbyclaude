@@ -1,6 +1,6 @@
 # The Marshall House — marshallhouse.com
 
-Static rebuild of marshallhouse.com (Era 2 brand), built with [Eleventy](https://www.11ty.dev/) and deployed on Netlify. No framework, one small script, one inlined stylesheet.
+Static rebuild of marshallhouse.com (Era 2 brand), built with [Eleventy](https://www.11ty.dev/) and deployed on Cloudflare Workers (static assets). Netlify (`marshall2027.netlify.app`) stays as a standby preview until the move is settled. No framework, one small script, one inlined stylesheet.
 
 ```
 npm install
@@ -30,7 +30,7 @@ ERA=new npm run build   # build as if it were after January 1
 Breakfast becomes grab-and-go and the wine reception becomes the Evening Tea Social at **midnight, January 1 (Savannah time)**. Both versions of the affected copy and photos are in the pages, wrapped in `{% era "current" %}` / `{% era "new" %}`. Every page checks the visitor's clock, so the switch happens on its own with no deploy. Until then, the December version carries a "Coming January 1" note.
 
 - Preview either version on any page: `?era=current` or `?era=new`.
-- `.github/workflows/new-year-rebuild.yml` triggers a Netlify rebuild at 12:10 am on January 1 so the pre-rendered HTML (what Google and link previews read) and the structured data match. It needs a Netlify build hook saved as the `NETLIFY_BUILD_HOOK` repository secret.
+- `.github/workflows/new-year-rebuild.yml` triggers a Cloudflare rebuild at 12:10 am on January 1 so the pre-rendered HTML (what Google and link previews read) and the structured data match. It needs a Cloudflare Deploy Hook saved as the `CF_DEPLOY_HOOK` repository secret.
 - After the switch has happened and settled, the `current` blocks can be deleted.
 
 ## Draft copy
@@ -58,16 +58,19 @@ Headlines use **Stilson** (`stilson` / `stilson-condensed`), falling back to Sti
 ## Third parties (same accounts as the WordPress site)
 
 - **Olive** booking engine: property `ol_pty_VKEo6CksGmXSt7pgsej`. Olive's own settings place the trip pill inside `#brxe-dbfefp` on the homepage (the hero) and the rooms widget right after `main#brx-content` on /rooms/ (clearing that element first, which is how the loading screen disappears). Those IDs come from the old WordPress build; keep them, or ask Olive to update the selectors if they change. Promo links use `/rooms/#/marshall-house-savannah/group?promo=CODE`.
-- **Google Tag Manager** `GTM-KMDCZDQS`, loaded after the page is interactive, with Consent Mode v2 (denied until the visitor accepts). This replaces the Complianz WordPress plugin.
+- **Google Tag Manager** `GTM-KMDCZDQS`, loaded after the page is interactive, with Consent Mode v2 (denied until the visitor accepts; a browser Global Privacy Control signal counts as declining). It loads only on marshallhouse.com, so previews don't send test traffic to the live container; add `?gtm=1` to a preview URL to load it for that tab (for GTM Preview). Booking links carry the `book-now` class with `data-section` / `data-title`, which the container's booking-entrance triggers read. This replaces the Complianz WordPress plugin.
 - **Klaviyo** company `YrmiiQ`, footer form `SDAenh`.
-- **Mapbox** map on the homepage and Explore Savannah; the library loads only when the map is about to scroll into view. The public token is read from the `MAPBOX_TOKEN` environment variable (set it in Netlify), since GitHub blocks committing it.
+- **Mapbox** map on the homepage and Explore Savannah; the library loads only when the map is about to scroll into view. The public token is read from the `MAPBOX_TOKEN` environment variable (set it as a build variable in Cloudflare, and in Netlify while it remains a standby), since GitHub blocks committing it.
 - **Tripleseat** event inquiry form (lead form 2791) on /events/.
-- **Adobe Fonts** kits `rav2jwb` (Stilson, Craw Modern, Century Old Style, New Atlas) and `miu8lfv` (Rosella, Ohno Fatface, Ambroise, Alternate Gothic). Each kit must list the domains it's used on (including the Netlify preview domain) in Adobe Fonts → Web Projects.
+- **Adobe Fonts** kits `rav2jwb` (Stilson, Craw Modern, Century Old Style, New Atlas) and `miu8lfv` (Rosella, Ohno Fatface, Ambroise, Alternate Gothic). Each kit must list the domains it's used on (including the workers.dev and Netlify preview domains) in Adobe Fonts → Web Projects.
+
+## Hosting (Cloudflare Workers)
+
+- `wrangler.jsonc` names the Worker (`marshallhouse`) and serves `_site` as static assets, with `404.html` for unknown pages and automatic trailing slashes.
+- Redirects live in `src/pages/redirects.njk` (built to `_redirects`), including old WordPress photo URLs that other services still link to. Headers live in `src/static/_headers`. Cloudflare and Netlify both read these two files.
+- Builds run in Savannah time (`TZ=America/New_York` in the build script) and Node 22 (`.node-version`).
+- Cloudflare build settings: build command `npm run build`, deploy command `npx wrangler deploy`, build variable `MAPBOX_TOKEN`.
 
 ## Going live checklist
 
-1. Add the Netlify site domain(s) to both Adobe Fonts web projects.
-2. Ask Olive to allow the new domain/preview domain, and confirm the pill and rooms widget mount.
-3. Confirm GTM tags fire (GA4, Bing, PostHog) after accepting cookies.
-4. Point marshallhouse.com DNS at Netlify; keep `www` redirecting to the apex.
-5. Add the `NETLIFY_BUILD_HOOK` secret for the January 1 rebuild.
+See the project doc *Marshall House — Cloudflare migration* for the full cutover steps.

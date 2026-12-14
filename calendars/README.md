@@ -8,7 +8,7 @@ Each month has one file here, `YYYY-MM.json`, listing every night's act. The Ame
 node scripts/calendar.mjs "path/to/Jan MH Music Calendar.pdf"
 ```
 
-checks the printed month against the PDF, applies any corrections, and commits. Netlify deploys on push.
+checks the printed month against the PDF, applies any corrections, and commits. Cloudflare deploys on push.
 
 **Correcting a night:** edit that date in the month's file, e.g.
 

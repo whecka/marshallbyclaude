@@ -7,7 +7,7 @@
 //   node scripts/images.mjs --force         # re-encode everything
 //   ASSETS=/path/to/Website node scripts/images.mjs
 //
-// Generated files are committed, so Netlify builds never need the originals.
+// Generated files are committed, so builds never need the originals.
 
 import sharp from "sharp";
 import fs from "node:fs/promises";
