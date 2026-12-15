@@ -47,7 +47,7 @@ export default {
   bookingBase: "/rooms/#/marshall-house-savannah/group",
   // Public Mapbox token (pk.…): it appears in every page anyway, so it lives here.
   // A MAPBOX_TOKEN build variable, if set, takes precedence.
-  mapboxToken: process.env.MAPBOX_TOKEN || "",
+  mapboxToken: process.env.MAPBOX_TOKEN || "pk.eyJ1Ijoic2hhbmVlZGF3c29uIiwiYSI6ImNtcGJwN2duMDFmbnUyenBpdmdubjNnZnQifQ.7LIYozZgbowF8-e1AdJ-3A",
   tripleseat: { formId: "2791", publicKey: "c44a37ef1ae5c1dbd7dcb99975da784bd6b6c5f2" },
   adobeFontKits: ["rav2jwb"],
 
