@@ -18,19 +18,19 @@ description: "Original floors and doors, tall ceilings, and memorable architectu
   {% if site.renovation.enabled and site.renovation.bookingNote %}
   <div class="wrap"><div class="note"><strong>{{ site.renovation.kicker }}</strong>{{ site.renovation.bookingNote }}</div></div>
   {% endif %}
-  <div class="wrap" data-era="current"><div class="note note--slim"><strong>Staying after January 1?</strong>{% draft "rooms-note" %}Breakfast becomes a grab-and-go selection of locally made fare with freshly brewed coffee, and the evening wine reception becomes an Evening Tea Social. Hours and the nightly amenity fee stay the same.{% enddraft %} <a href="/amenities/">See amenities</a></div></div>
+  <div class="wrap" data-era="current"><div class="note note--slim"><strong>Staying after January 1?</strong>Breakfast becomes a grab-and-go selection of locally made fare with freshly brewed coffee, and the evening wine reception becomes an Evening Tea Social. Hours and the nightly amenity fee stay the same. <a href="/amenities/">See amenities</a></div></div>
 </section>
 <main id="brx-content">
   <div class="booking-loader" role="status">
     <span class="booking-loader__mark">{% svg "lettermark" %}</span>
-    <span class="booking-loader__text">{% draft "rooms-loading" %}Gathering rooms &amp; rates…{% enddraft %}</span>
+    <span class="booking-loader__text">Gathering rooms &amp; rates…</span>
     <span class="booking-loader__fail" hidden>The reservation window is taking longer than usual. Please refresh, or call <a href="{{ site.phoneHref }}">{{ site.phone }}</a> and the front desk will book your stay directly.</span>
   </div>
 </main>
 <template id="booking-loader-tpl">
   <div class="booking-loader" role="status">
     <span class="booking-loader__mark">{% svg "lettermark" %}</span>
-    <span class="booking-loader__text">{% draft "rooms-loading" %}Gathering rooms &amp; rates…{% enddraft %}</span>
+    <span class="booking-loader__text">Gathering rooms &amp; rates…</span>
     <span class="booking-loader__fail" hidden>The reservation window is taking longer than usual. Please refresh, or call <a href="{{ site.phoneHref }}">{{ site.phone }}</a> and the front desk will book your stay directly.</span>
   </div>
 </template>

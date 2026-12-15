@@ -1,6 +1,4 @@
 // FAQ content. Items with `current` / `new` change with the January 1 amenity switch.
-// `draft: true` marks wording written for this rebuild that still needs a human rewrite
-// (listed in COPY-REVIEW.md, highlighted on the page with ?copy=review).
 
 export default [
   {
@@ -26,14 +24,14 @@ export default [
   {
     title: "Amenities",
     items: [
-      { draftQ: "faq-tours-q", q: "Can The Marshall House help me plan tours and reservations?", a: "Absolutely. Our front desk team is happy to help you arrange trolley tours, walking tours, ghost tours, dinner reservations, and more. We’re happy to help you make the most of your time in Savannah." },
+      { q: "Can The Marshall House help me plan tours and reservations?", a: "Absolutely. Our front desk team is happy to help you arrange trolley tours, walking tours, ghost tours, dinner reservations, and more. We’re happy to help you make the most of your time in Savannah." },
       {
         current: { q: "Are there any historical tours or events offered at The Marshall House?", a: "We offer complimentary wine and hors d’oeuvres receptions every evening, and twice a week a local historian gives a talk about the building’s Civil War-era history. Be sure to check with the front desk for current schedules and recommendations for historical walking tours that include the hotel." },
-        new: { q: "Are there any historical tours or events offered at The Marshall House?", a: "Every evening brings a complimentary Evening Tea Social, and twice a week a local historian gives a talk about the building’s Civil War-era history. Be sure to check with the front desk for current schedules and recommendations for historical walking tours that include the hotel.", draft: "faq-tours" },
+        new: { q: "Are there any historical tours or events offered at The Marshall House?", a: "Every evening brings a complimentary Evening Tea Social, and twice a week a local historian gives a talk about the building’s Civil War-era history. Be sure to check with the front desk for current schedules and recommendations for historical walking tours that include the hotel." },
       },
       {
         current: { q: "What amenities are included with my stay at The Marshall House?", a: "Your stay’s $40 amenity fee covers complimentary Wi-Fi, a daily breakfast, bottled water, and access to our evening wine &amp; cheese reception with a variety of complimentary entertainment events scheduled." },
-        new: { q: "What amenities are included with my stay at The Marshall House?", a: "Your stay’s $40 amenity fee covers complimentary Wi-Fi, a daily grab-and-go breakfast with freshly brewed coffee, bottled water, and the nightly Evening Tea Social, with a variety of complimentary entertainment.", draft: "faq-included" },
+        new: { q: "What amenities are included with my stay at The Marshall House?", a: "Your stay’s $40 amenity fee covers complimentary Wi-Fi, a daily grab-and-go breakfast with freshly brewed coffee, bottled water, and the nightly Evening Tea Social, with a variety of complimentary entertainment." },
       },
       { q: "Is daily housekeeping provided at the Marshall House?", a: "We provide full-service daily housekeeping unless otherwise requested." },
       { q: "Does the Marshall House have a fitness center or pool?", a: "No." },
@@ -55,18 +53,18 @@ export default [
     title: "Dining & Drinks",
     items: [
       {
-        current: { q: "Is breakfast available to guests at The Marshall House?", a: "Breakfast is served in the atrium from 7–10 am. Cost for breakfast for two guests is included in our $40+tax amenity fee, and children under age 13 eat free. Additional breakfasts are $15.95 each. Beginning January 1, breakfast becomes a grab-and-go selection of locally made offerings with freshly brewed coffee, during the same hours.", draft: "faq-breakfast-dec" },
-        new: { q: "Is breakfast available to guests at The Marshall House?", a: "Yes. Each morning from 7–10 am, a grab-and-go breakfast of thoughtfully curated, locally made offerings and freshly brewed coffee is set out for guests. It’s included in the $40+tax nightly amenity fee.", draft: "faq-breakfast" },
+        current: { q: "Is breakfast available to guests at The Marshall House?", a: "Breakfast is served in the atrium from 7–10 am. Cost for breakfast for two guests is included in our $40+tax amenity fee, and children under age 13 eat free. Additional breakfasts are $15.95 each. Beginning January 1, breakfast becomes a grab-and-go selection of locally made offerings with freshly brewed coffee, during the same hours." },
+        new: { q: "Is breakfast available to guests at The Marshall House?", a: "Yes. Each morning from 7–10 am, a grab-and-go breakfast of thoughtfully curated, locally made offerings and freshly brewed coffee is set out for guests. It’s included in the $40+tax nightly amenity fee." },
       },
       {
-        current: { q: "What is available during the Evening Reception at The Marshall House?", a: "Wine &amp; hors d’oeuvres are served in the Library from 5–6:30 pm. There’s also nightly entertainment, including a history talk, trivia game, and live music starting at 5:30 pm. Beginning January 1, the reception becomes an Evening Tea Social, with premium teas, pastries, and finger sandwiches alongside the same nightly entertainment.", draft: "faq-social-dec" },
-        new: { q: "What is the Evening Tea Social at The Marshall House?", a: "Each evening from 5–6:30 pm, premium teas, pastries, and finger sandwiches are served in the Library, with nightly entertainment, including a history talk, trivia game, and live music, starting at 5:30 pm.", draft: "faq-social" },
+        current: { q: "What is available during the Evening Reception at The Marshall House?", a: "Wine &amp; hors d’oeuvres are served in the Library from 5–6:30 pm. There’s also nightly entertainment, including a history talk, trivia game, and live music starting at 5:30 pm. Beginning January 1, the reception becomes an Evening Tea Social, with premium teas, pastries, and finger sandwiches alongside the same nightly entertainment." },
+        new: { q: "What is the Evening Tea Social at The Marshall House?", a: "Each evening from 5–6:30 pm, premium teas, pastries, and finger sandwiches are served in the Library, with nightly entertainment, including a history talk, trivia game, and live music, starting at 5:30 pm." },
       },
-      { q: "Does The Marshall House have an on-site restaurant?", a: "Not at this time. Some of Savannah’s best restaurants are just a few minutes’ walk away, and the front desk team is always glad to recommend a table and make the reservation. <a href=\"/explore-savannah/\">See a few favorites nearby</a>.", draft: "faq-restaurant" },
+      { q: "Does The Marshall House have an on-site restaurant?", a: "Not at this time. Some of Savannah’s best restaurants are just a few minutes’ walk away, and the front desk team is always glad to recommend a table and make the reservation. <a href=\"/explore-savannah/\">See a few favorites nearby</a>." },
       { q: "Can I order room service at The Marshall House?", a: "At this time, The Marshall House does not offer in-room dining or room service. However, our front desk can assist with takeout and delivery options from local restaurants." },
       {
         current: { q: "Are there vegan, vegetarian, or gluten-free options at breakfast?", a: "Yes. We aim to offer a variety of breakfast options, including fresh fruit, oatmeal, and select vegetarian or gluten-free items. If you have specific dietary needs, please let our staff know ahead of time so we can accommodate you." },
-        new: { q: "Are there vegan, vegetarian, or gluten-free options at breakfast?", a: "The grab-and-go selection aims to include a variety of options. If you have specific dietary needs, please let our staff know ahead of time so we can do our best to accommodate you.", draft: "faq-dietary" },
+        new: { q: "Are there vegan, vegetarian, or gluten-free options at breakfast?", a: "The grab-and-go selection aims to include a variety of options. If you have specific dietary needs, please let our staff know ahead of time so we can do our best to accommodate you." },
       },
     ],
   },
@@ -76,12 +74,12 @@ export default [
       { q: "What is the cancellation policy at The Marshall House?", a: "Cancellations must be made 72 hours in advance for most flexible cancel rates. If you booked a pre-pay rate, that reservation may not be canceled. There are special cancellation policies for holidays and special events." },
       { q: "What is the Savannah hotel tax at The Marshall House?", a: "It’s 15% — 7% to the state of Georgia, and 8% to Savannah." },
       {
-        current: { q: "Is there an amenity fee at The Marshall House?", a: "The Marshall House does charge a $40 amenity fee per night. Included in the fee are two breakfasts ($20 for non-guests); wine reception nightly, recommendations and help booking select tours and activities, and WiFi throughout the hotel.", draft: "faq-fee-dec" },
-        new: { q: "Is there an amenity fee at The Marshall House?", a: "The Marshall House does charge a $40 amenity fee per night. Included in the fee are a daily grab-and-go breakfast with freshly brewed coffee, the nightly Evening Tea Social, recommendations and help booking select tours and activities, and WiFi throughout the hotel.", draft: "faq-fee" },
+        current: { q: "Is there an amenity fee at The Marshall House?", a: "The Marshall House does charge a $40 amenity fee per night. Included in the fee are two breakfasts ($20 for non-guests); wine reception nightly, recommendations and help booking select tours and activities, and WiFi throughout the hotel." },
+        new: { q: "Is there an amenity fee at The Marshall House?", a: "The Marshall House does charge a $40 amenity fee per night. Included in the fee are a daily grab-and-go breakfast with freshly brewed coffee, the nightly Evening Tea Social, recommendations and help booking select tours and activities, and WiFi throughout the hotel." },
       },
       {
         current: { q: "Are there any other fees at The Marshall House?", a: "Yes, the State of Georgia requires a $5 per room, per night fee. The City of Savannah charges a $1 per room, per night fee. The Marshall House charges a $40+tax amenities fee, which includes breakfast for two, a wine reception, unlimited WiFi access, and more." },
-        new: { q: "Are there any other fees at The Marshall House?", a: "Yes, the State of Georgia requires a $5 per room, per night fee. The City of Savannah charges a $1 per room, per night fee. The Marshall House charges a $40+tax amenities fee, which includes a grab-and-go breakfast, the Evening Tea Social, unlimited WiFi access, and more.", draft: "faq-other-fees" },
+        new: { q: "Are there any other fees at The Marshall House?", a: "Yes, the State of Georgia requires a $5 per room, per night fee. The City of Savannah charges a $1 per room, per night fee. The Marshall House charges a $40+tax amenities fee, which includes a grab-and-go breakfast, the Evening Tea Social, unlimited WiFi access, and more." },
       },
       { q: "What are the special conditions for St. Patrick’s Day stay at The Marshall House?", a: "Cancellations must be received by Feb 1 for the St. Patrick’s Day Celebration (March 15–17). A valid credit card number is taken at the time of booking with the full, non-refundable deposit due on February 2nd." },
       { q: "Can I book a specific room or a balcony view at The Marshall House?", a: "We do our best to honor requests for specific room types or views (such as rooms with balcony access to Broughton Street). While we can’t guarantee individual room numbers, we encourage you to call directly for special requests." },

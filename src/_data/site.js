@@ -7,10 +7,9 @@
 // checks the clock on every visit, so the switch happens on its own; a rebuild on
 // January 1 (see .github/workflows/new-year-rebuild.yml) also updates the HTML
 // that search engines and link previews read.
-// Preview either version any time with ?era=current or ?era=new.
 const AMENITY_SWITCH = "2027-01-01T00:00:00-05:00";
 
-const buildEra = process.env.ERA || (Date.now() >= Date.parse(AMENITY_SWITCH) ? "new" : "current");
+const buildEra = (Date.now() >= Date.parse(AMENITY_SWITCH) ? "new" : "current");
 
 export default {
   name: "The Marshall House",

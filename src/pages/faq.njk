@@ -22,10 +22,10 @@ faqSchema: true
       {%- for it in g.items %}
         {%- if it.current %}
           {%- for era in ["current", "new"] %}{% set v = it[era] %}
-          <details class="qa" data-era="{{ era }}"><summary>{{ v.q }}{% svg "plus", "ico" %}</summary><div class="a"><div>{% if v.draft %}{% draft v.draft, "div" %}{{ v.a | safe }}{% enddraft %}{% else %}{{ v.a | safe }}{% endif %}</div></div></details>
+          <details class="qa" data-era="{{ era }}"><summary>{{ v.q }}{% svg "plus", "ico" %}</summary><div class="a"><div>{{ v.a | safe }}</div></div></details>
           {%- endfor %}
         {%- else %}
-          <details class="qa"><summary>{% if it.draftQ %}{% draft it.draftQ %}{{ it.q }}{% enddraft %}{% else %}{{ it.q }}{% endif %}{% svg "plus", "ico" %}</summary><div class="a"><div>{% if it.draft %}{% draft it.draft, "div" %}{{ it.a | safe }}{% enddraft %}{% else %}{{ it.a | safe }}{% endif %}</div></div></details>
+          <details class="qa"><summary>{{ it.q }}{% svg "plus", "ico" %}</summary><div class="a"><div>{{ it.a | safe }}</div></div></details>
         {%- endif %}
       {%- endfor %}
     </div>

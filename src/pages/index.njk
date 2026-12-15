@@ -93,10 +93,10 @@ preloadImage: exterior-11
       <h2 class="h-section" id="socials-h">Breakfast &amp; Nightly Socials</h2>
       {% era "current" %}
         <p>At The Marshall House, every stay comes with more than just a beautiful room. Guests enjoy a full breakfast each morning, along with wine &amp; hors d’oeuvres served daily in the evening. No visit to Savannah would be complete without experiencing these classic touches of Southern hospitality.</p>
-        <div class="note"><strong>Coming January 1</strong>{% draft "home-note" %}Breakfast becomes a grab-and-go selection of locally made fare with freshly brewed coffee, and the evening wine reception becomes an Evening Tea Social, with premium teas, pastries, finger sandwiches, and the same nightly entertainment. Hours and the nightly amenity fee stay the same.{% enddraft %}</div>
+        <div class="note"><strong>Coming January 1</strong>Breakfast becomes a grab-and-go selection of locally made fare with freshly brewed coffee, and the evening wine reception becomes an Evening Tea Social, with premium teas, pastries, finger sandwiches, and the same nightly entertainment. Hours and the nightly amenity fee stay the same.</div>
       {% endera %}
       {% era "new" %}
-        <p>{% draft "home-socials" %}At The Marshall House, every stay comes with more than just a beautiful room. Each morning brings a grab-and-go breakfast of thoughtfully curated, locally made fare and freshly brewed coffee, ready before a day on Savannah’s squares. Each evening, guests gather in the Library for the Evening Tea Social, with premium teas, pastries, finger sandwiches, and the live entertainment that has become a house tradition. No visit to Savannah would be complete without these classic touches of Southern hospitality.{% enddraft %}</p>
+        <p>At The Marshall House, every stay comes with more than just a beautiful room. Each morning brings a grab-and-go breakfast of thoughtfully curated, locally made fare and freshly brewed coffee, ready before a day on Savannah’s squares. Each evening, guests gather in the Library for the Evening Tea Social, with premium teas, pastries, finger sandwiches, and the live entertainment that has become a house tradition. No visit to Savannah would be complete without these classic touches of Southern hospitality.</p>
       {% endera %}
       <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.6rem">
         <a class="btn notch book-now" data-section="midpage" data-title="Breakfast & Nightly Socials" href="/rooms/">Book Your Stay</a>
@@ -133,11 +133,12 @@ preloadImage: exterior-11
     <p>We’ve bundled our most-loved extras to make your getaway even better.</p>
   </div>
   <div class="wrap offers" style="margin-top:2.6rem">
-    {%- for o in offers %}
-    <article class="offer" data-reveal style="--d:{{ loop.index0 * 0.1 }}s">
+    {%- for o in offers | activeOffers %}
+    <article class="offer"{% if o.ends %} data-ends="{{ o.ends | offerEnd }}"{% endif %} data-reveal style="--d:{{ loop.index0 * 0.1 }}s">
       {% img o.img, o.alt, { sizes: "(min-width: 860px) 31vw, 92vw", cls: "notch" } %}
       <h3>{{ o.title }}</h3>
       {% if o.bullets %}<ul>{% for b in o.bullets %}<li>{{ b }}</li>{% endfor %}</ul>{% else %}<p>{{ o.summary }}</p>{% endif %}
+      {% if o.endsLabel %}<p class="offer__ends">{{ o.endsLabel }}</p>{% endif %}
       <a class="btn notch book-now" data-section="specials" data-title="{{ o.title }}" href="{{ site.bookingBase }}?promo={{ o.code }}&adults=2&children=0">Book Now</a>
     </article>
     {%- endfor %}

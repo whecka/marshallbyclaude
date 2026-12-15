@@ -494,11 +494,9 @@ details.qa .a > div { overflow: hidden; }
 .consent .row { display: flex; gap: .6rem; margin-top: 1rem; flex-wrap: wrap; align-items: center; }
 .consent .btn { min-height: 42px; padding: .8em 1.3em; }
 
-/* ---------- Era switch & draft copy ---------- */
+/* ---------- Era switch ---------- */
 .era { display: contents; }
 html[data-era="current"] [data-era="new"], html[data-era="new"] [data-era="current"] { display: none !important; }
-.copy-review [data-copy="draft"] { background: linear-gradient(transparent 55%, rgba(255, 214, 10, .55) 55%); outline: 1px dashed #c99a00; outline-offset: 2px; }
-.copy-review-badge { position: fixed; left: 1rem; bottom: 1rem; z-index: 130; background: #ffd60a; color: #11103b; font: 500 .7rem/1.3 var(--f-ui); letter-spacing: .08em; text-transform: uppercase; padding: .6rem .8rem; box-shadow: 0 6px 20px -8px rgba(0,0,0,.4); }
 
 /* ---------- Reveal on scroll ---------- */
 @media (prefers-reduced-motion: no-preference) {
@@ -538,3 +536,10 @@ html[data-era="current"] [data-era="new"], html[data-era="new"] [data-era="curre
 .crest { width: 92px; margin: 0 auto 1.2rem; }
 
 .booking-loader.is-floating { min-height: 70vh; }
+
+/* Offer end date */
+.offer__ends { font: 500 .7rem/1.2 var(--f-ui); letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin: 0; }
+
+/* Olive checkout: hide the Rooms & Suites header; keep the content clear of the fixed header */
+.is-checkout .rooms-intro { display: none; }
+.is-checkout #brx-content { padding-top: var(--header-h); }

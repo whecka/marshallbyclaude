@@ -7,7 +7,7 @@ ogImage: atrium-2
 booking: false
 ---
 {%- set spaces = [
-  { name: "The Atrium", img: "atrium-2", alt: "tables surrounded by greenery in the atrium at the Marshall House in Savannah Georgia", body: "A sunlight-kissed courtyard at the heart of the hotel, for a quite-suitably tasteful gathering.", draft: "events-atrium", seated: "80", standing: "100", sqft: "1200", privacy: "Semi-Private" },
+  { name: "The Atrium", img: "atrium-2", alt: "tables surrounded by greenery in the atrium at the Marshall House in Savannah Georgia", body: "A sunlight-kissed courtyard at the heart of the hotel, for a quite-suitably tasteful gathering.", seated: "80", standing: "100", sqft: "1200", privacy: "Semi-Private" },
   { name: "Leopold Adler Boardroom", img: "boardroom", alt: "Meeting space in the Leopold Adler Boardroom at the Marshall House", body: "Old-world trappings and a wraparound Savannah mural make for an elegant venue for conversations of great import.", seated: "10", standing: "10", sqft: "275", privacy: "Private" },
   { name: "W. W. Law Banquet Hall", img: "banquet-hall", alt: "the W. W. Law Banquet Hall", body: "A classically-styled dinner or meeting hall that’s fully private and configurable to your wishes", seated: "70", standing: "80", sqft: "1200", privacy: "Private" }
 ] %}
@@ -15,7 +15,7 @@ booking: false
   <div class="page-hero__img">{% img "atrium-2", "tables surrounded by greenery in the atrium at the Marshall House in Savannah Georgia", { eager: true, sizes: "(min-width: 1400px) 1320px, 94vw" } %}</div>
   <div class="page-hero__head">
     <h1>Events</h1>
-    <p class="lede">{% draft "events-intro" %}The Marshall House features three beautifully appointed meeting venues with ample space for corporate functions, downtown Savannah business meetings, wedding events, and social gatherings.{% enddraft %} Located on the main floor, our three event spaces make it easy to host events for 10 to 200 guests.</p>
+    <p class="lede">The Marshall House features three beautifully appointed meeting venues with ample space for corporate functions, downtown Savannah business meetings, wedding events, and social gatherings. Located on the main floor, our three event spaces make it easy to host events for 10 to 200 guests.</p>
   </div>
 </section>
 <section class="section">
@@ -25,7 +25,7 @@ booking: false
       {% img s.img, s.alt, { sizes: "(min-width: 900px) 52vw, 94vw", cls: "notch" } %}
       <div>
         <h2 class="h-section">{{ s.name }}</h2>
-        <p style="margin-top:1rem">{% if s.draft %}{% draft s.draft %}{{ s.body }}{% enddraft %}{% else %}{{ s.body }}{% endif %}</p>
+        <p style="margin-top:1rem">{{ s.body }}</p>
         <div class="specs">
           <div><strong>{{ s.seated }}</strong>Seated</div>
           <div><strong>{{ s.standing }}</strong>Standing</div>

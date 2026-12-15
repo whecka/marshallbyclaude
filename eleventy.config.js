@@ -61,10 +61,6 @@ export default function (eleventyConfig) {
   eleventyConfig.addPairedShortcode("era", (content, which, tag = "div") =>
     `<${tag} class="era" data-era="${which}">${content}</${tag}>`);
 
-  // Draft copy marker: wraps new wording that is waiting on a human rewrite.
-  // Visible as a highlight when the page is opened with ?copy=review.
-  eleventyConfig.addPairedShortcode("draft", (content, id, tag = "span") =>
-    `<${tag} data-copy="draft" data-copy-id="${id}">${content}</${tag}>`);
 
   eleventyConfig.addFilter("slug", (s) => String(s).toLowerCase().replace(/[’']/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""));
   eleventyConfig.addFilter("cats", (list) => [...new Set(list.map((x) => x.cat).filter(Boolean))].sort());
@@ -79,6 +75,11 @@ export default function (eleventyConfig) {
       return { key, weekday: fmt(d, { weekday: "long" }), short: fmt(d, { weekday: "short" }), label: fmt(d, { month: "short", day: "numeric" }), acts: days[key] || [] };
     });
   });
+  // Offers with an "ends" date (last day, Savannah time) drop out of the build after it;
+  // pages built earlier hide them in the browser from midnight that night.
+  const offerEnd = (day) => new Date(Date.parse(`${day}T00:00:00-05:00`) + 864e5).toISOString();
+  eleventyConfig.addFilter("offerEnd", offerEnd);
+  eleventyConfig.addFilter("activeOffers", (list) => list.filter((o) => !o.ends || Date.now() < Date.parse(offerEnd(o.ends))));
   eleventyConfig.addFilter("json", (v) => JSON.stringify(v));
   eleventyConfig.addFilter("year", () => new Date().getFullYear());
   eleventyConfig.addGlobalData("buildEra", site.buildEra);

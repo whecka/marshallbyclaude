@@ -273,11 +273,7 @@
     tio.observe(ts);
   }
 
-  /* Copy review mode: ?copy=review */
-  if (root.classList.contains("copy-review")) {
-    const n = $$("[data-copy='draft']").filter((el) => el.offsetParent !== null).length;
-    const b = d.createElement("div"); b.className = "copy-review-badge";
-    b.textContent = `Copy review · ${n} draft passage${n === 1 ? "" : "s"} highlighted · showing the ${root.dataset.era === "new" ? "January" : "December"} version`;
-    d.body.appendChild(b);
-  }
+
+  /* Offers past their end date (pages built before it) */
+  $$("[data-ends]").forEach((el) => { if (Date.now() >= Date.parse(el.dataset.ends)) el.remove(); });
 })();

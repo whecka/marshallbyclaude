@@ -21,15 +21,16 @@
 <link rel="icon" href="/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-{# Era: which amenity copy to show. Built-in at build time, then corrected by the
-   visitor's clock against midnight Jan 1 in Savannah. ?era=new|current previews. #}
+{# Era: which amenity copy to show. Set at build time, then corrected by the visitor's
+   clock against midnight Jan 1 in Savannah. On /rooms/, Olive's checkout steps
+   (#/…/booking/…, #/…/reservations/…) hide the Rooms & Suites header. #}
 <script>
-(function(d){var h=d.documentElement,q=new URLSearchParams(location.search),e=q.get("era");
+(function(d,w){var h=d.documentElement;
 h.className=h.className.replace("no-js","js");
-if(e!=="new"&&e!=="current"){e=Date.now()>=Date.parse("{{ site.amenitySwitch }}")?"new":"current";}
-h.setAttribute("data-era",e);
-if(q.get("copy")==="review")h.classList.add("copy-review");
-})(document);
+h.setAttribute("data-era",Date.now()>=Date.parse("{{ site.amenitySwitch }}")?"new":"current");
+function co(){h.classList.toggle("is-checkout",/\/(booking|reservations)(\/|$|\?)/.test(location.hash));}
+co();w.addEventListener("hashchange",co);w.addEventListener("popstate",co);
+})(document,window);
 </script>
 
 <link rel="preconnect" href="https://use.typekit.net" crossorigin>
