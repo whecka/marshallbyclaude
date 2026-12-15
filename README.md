@@ -60,7 +60,7 @@ Headlines use **Stilson**; the full list is under Adobe Fonts below.
 - **Klaviyo** company `YrmiiQ`, footer form `SDAenh`.
 - **Mapbox** map on the homepage and Explore Savannah; the library loads only when the map is about to scroll into view. The public token is in `src/_data/site.js` (a `MAPBOX_TOKEN` build variable overrides it).
 - **Tripleseat** event inquiry form (lead form 2791) on /events/.
-- **Adobe Fonts** kit `rav2jwb`, the only kit the site loads: Stilson 400, Craw Modern 400, Century Old Style 400 / 400 italic / 700, New Atlas 500, Rosella Solid 400, Ambroise 400, Alternate Gothic ATF 500, Alternate Gothic Compressed 200, Ohno Fatface Squished 100. Kits work on any domain.
+- **Adobe Fonts** kit `rav2jwb`, the only kit the site loads: Stilson 400, Craw Modern 400, Century Old Style 400 / 400 italic / 700, New Atlas 500, Rosella Solid 400, Ambroise 600, Alternate Gothic ATF 500, Alternate Gothic Compressed 200, Ohno Fatface Squished 100. Kits work on any domain.
 
 ## Hosting (Cloudflare Workers)
 

@@ -347,7 +347,7 @@ button { font: inherit; color: inherit; text-transform: inherit; letter-spacing:
 /* ---------- Broadside (period signage, typeset) ---------- */
 .broadside { container-type: inline-size; position: relative; text-align: center; color: var(--navy); padding: clamp(1.8rem, 4vw, 3rem) clamp(1.2rem, 3vw, 2.5rem); background: color-mix(in srgb, var(--cream) 55%, white); border: 2px solid var(--navy); outline: 1px solid var(--navy); outline-offset: -9px; }
 .broadside > span { display: block; line-height: .9; text-transform: uppercase; }
-.bs-ambroise { font: 400 clamp(1.05rem, .8rem + 1.1vw, 1.7rem)/1 var(--f-ambroise); letter-spacing: .02em; }
+.bs-ambroise { font: 600 clamp(1.05rem, .8rem + 1.1vw, 1.7rem)/1 var(--f-ambroise); letter-spacing: .02em; }
 .bs-fat { font: 100 min(clamp(3.4rem, 2rem + 6.5vw, 7.2rem), 22cqi)/.82 var(--f-fat); letter-spacing: -.01em; }
 .bs-stilson { font: 400 min(clamp(3.2rem, 2rem + 6vw, 7rem), 15.5cqi)/.82 var(--f-headline); color: var(--navy); }
 .bs-stilson.bs-fit { font-size: min(clamp(2.4rem, 1.6rem + 5vw, 5.4rem), 10.4cqi); text-transform: uppercase; }
