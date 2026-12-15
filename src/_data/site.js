@@ -45,11 +45,11 @@ export default {
   klaviyoForm: "SDAenh",
   olivePropertyId: "ol_pty_VKEo6CksGmXSt7pgsej",
   bookingBase: "/rooms/#/marshall-house-savannah/group",
-  // Public Mapbox token (pk.…). Set MAPBOX_TOKEN as a build variable in Cloudflare
-  // (Worker → Settings → Builds → Variables) and in Netlify while it remains a standby.
+  // Public Mapbox token (pk.…): it appears in every page anyway, so it lives here.
+  // A MAPBOX_TOKEN build variable, if set, takes precedence.
   mapboxToken: process.env.MAPBOX_TOKEN || "",
   tripleseat: { formId: "2791", publicKey: "c44a37ef1ae5c1dbd7dcb99975da784bd6b6c5f2" },
-  adobeFontKits: ["rav2jwb", "miu8lfv"],
+  adobeFontKits: ["rav2jwb"],
 
   // ── Renovation messaging ─────────────────────────────────────────────────
   // Off until the public announcement (week of January 4). Turn on, paste the

@@ -51,16 +51,16 @@ Use it in a page with `{% img "slug-name", "alt text", { sizes: "100vw" } %}`. I
 
 ## Fonts
 
-Headlines use **Stilson** (`stilson` / `stilson-condensed`), falling back to Stilson Display until Stilson is added to an Adobe Fonts kit.
+Headlines use **Stilson**; the full list is under Adobe Fonts below.
 
 ## Third parties (same accounts as the WordPress site)
 
 - **Olive** booking engine: property `ol_pty_VKEo6CksGmXSt7pgsej`. Olive's own settings place the trip pill inside `#brxe-dbfefp` on the homepage (the hero) and the rooms widget right after `main#brx-content` on /rooms/ (clearing that element first, which is how the loading screen disappears). Those IDs come from the old WordPress build; keep them, or ask Olive to update the selectors if they change. Once a guest reaches Olive's checkout (`#/…/booking/…`) or a reservation lookup (`#/…/reservations/…`), the Rooms & Suites header hides. Promo links use `/rooms/#/marshall-house-savannah/group?promo=CODE`.
 - **Google Tag Manager** `GTM-KMDCZDQS`, loaded after the page is interactive, with Consent Mode v2 (denied until the visitor accepts; a browser Global Privacy Control signal counts as declining). It loads only on marshallhouse.com, so previews don't send test traffic to the live container; add `?gtm=1` to a preview URL to load it for that tab (for GTM Preview). Booking links carry the `book-now` class with `data-section` / `data-title`, which the container's booking-entrance triggers read. This replaces the Complianz WordPress plugin.
 - **Klaviyo** company `YrmiiQ`, footer form `SDAenh`.
-- **Mapbox** map on the homepage and Explore Savannah; the library loads only when the map is about to scroll into view. The public token is read from the `MAPBOX_TOKEN` environment variable (set it as a build variable in Cloudflare, and in Netlify while it remains a standby), since GitHub blocks committing it.
+- **Mapbox** map on the homepage and Explore Savannah; the library loads only when the map is about to scroll into view. The public token is in `src/_data/site.js` (a `MAPBOX_TOKEN` build variable overrides it).
 - **Tripleseat** event inquiry form (lead form 2791) on /events/.
-- **Adobe Fonts** kits `rav2jwb` (Stilson, Craw Modern, Century Old Style, New Atlas) and `miu8lfv` (Rosella, Ohno Fatface, Ambroise, Alternate Gothic). The kits work on any domain.
+- **Adobe Fonts** kit `rav2jwb`, the only kit the site loads: Stilson 400, Craw Modern 400, Century Old Style 400 / 400 italic / 700, New Atlas 500, Rosella Solid 400, Ambroise 600, Alternate Gothic ATF 500, Alternate Gothic Compressed 200, Ohno Fatface Squished 100. Kits work on any domain.
 
 ## Hosting (Cloudflare Workers)
 

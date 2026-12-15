@@ -18,16 +18,15 @@
   --gold: #b99a45;
   --rule: color-mix(in srgb, var(--navy) 55%, transparent);
 
-  --f-headline: "stilson", "stilson-display", "Bodoni 72", "Didot", Georgia, serif;
-  --f-headline-c: "stilson-condensed", "stilson", "stilson-display-condensed", "Bodoni 72 Condensed", Georgia, serif;
+  --f-headline: "stilson", "Bodoni 72", "Didot", Georgia, serif;
+  --f-headline-c: "stilson", "Bodoni 72 Condensed", Georgia, serif;
   --f-sub: "craw-modern-urw", "Craw Modern", Georgia, serif;
   --f-body: "century-old-style-std", "Century Old Style", "Iowan Old Style", Georgia, serif;
   --f-ui: "new-atlas", "Helvetica Neue", Arial, sans-serif;
   --f-rosella: "rosella-solid", var(--f-headline);
   --f-fat: "ohno-fatface-squished", var(--f-headline-c);
   --f-ambroise: "ambroise-std", var(--f-headline);
-  --f-francois: "ambroise-francois-std", var(--f-headline);
-  --f-gothic: "alternate-gothic-atf", "alternate-gothic-condensed-a", "Oswald", "Arial Narrow", sans-serif;
+  --f-gothic: "alternate-gothic-atf", "Oswald", "Arial Narrow", sans-serif;
   --f-gothic-x: "alternate-gothic-compressed", var(--f-gothic);
 
   --w: min(1320px, 100% - 2 * var(--gutter));
