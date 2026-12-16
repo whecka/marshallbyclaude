@@ -150,7 +150,6 @@ button { font: inherit; color: inherit; text-transform: inherit; letter-spacing:
   border-bottom: 1px solid color-mix(in srgb, var(--red) 70%, transparent);
   transition: transform .45s var(--ease), box-shadow .3s;
 }
-.site-header.is-hidden { transform: translateY(-100%); }
 .site-header.is-scrolled { box-shadow: 0 6px 24px -18px rgba(17, 16, 59, .5); }
 .menu-toggle { justify-self: start; height: 100%; padding-inline: var(--gutter); display: flex; align-items: center; gap: .7rem; font: 500 .82rem/1 var(--f-ui); letter-spacing: .14em; text-transform: uppercase; color: var(--ink); }
 .menu-toggle .bars { width: 22px; height: 12px; position: relative; }
@@ -396,8 +395,7 @@ button { font: inherit; color: inherit; text-transform: inherit; letter-spacing:
 .card h2, .card h3 { font: 400 clamp(1.8rem, 1.4rem + 1vw, 2.4rem)/.92 var(--f-headline-c); text-transform: uppercase; margin-bottom: .8rem; }
 
 /* ---------- FAQ ---------- */
-.faq-nav { position: sticky; top: var(--header-h); z-index: 20; display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; list-style: none; padding: .8rem 0; margin: 0 0 2.2rem; background: var(--paper); box-shadow: 0 1px 0 var(--rule); transition: top .35s var(--ease); }
-html.header-hidden .faq-nav { top: 0; }
+.faq-nav { position: sticky; top: var(--header-h); z-index: 20; display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; list-style: none; padding: .8rem 0; margin: 0 0 2.2rem; background: var(--paper); box-shadow: 0 1px 0 var(--rule); }
 .faq-nav a.is-current { background: var(--navy); color: var(--cream); }
 .faq-group { scroll-margin-top: calc(var(--header-h) + 8rem); }
 @media (max-width: 760px) {

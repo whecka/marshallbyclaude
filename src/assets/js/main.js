@@ -20,24 +20,10 @@
     else img.addEventListener("load", () => markLoaded(img), { once: true });
   });
 
-  /* Header: tuck away on scroll down, return on scroll up. */
+  /* Header: stays in place; it only picks up its "scrolled" look once the page moves. */
   const header = $("#site-header");
-  let lastY = scrollY, ticking = false, headerLocked = false;
-  // Used by in-page jumps (FAQ tabs): fix the header's state for the length of the jump.
-  const lockHeader = (hidden) => {
-    headerLocked = hidden !== null;
-    if (headerLocked) { header.classList.toggle("is-hidden", hidden); root.classList.toggle("header-hidden", hidden); }
-    lastY = scrollY;
-  };
-  const onScroll = () => {
-    const y = scrollY;
-    header.classList.toggle("is-scrolled", y > 8);
-    if (headerLocked) { lastY = y; ticking = false; return; }
-    if (!root.classList.contains("menu-open")) header.classList.toggle("is-hidden", y > 320 && y > lastY + 4);
-    if (y < lastY - 4 || y < 320) header.classList.remove("is-hidden");
-    root.classList.toggle("header-hidden", header.classList.contains("is-hidden"));
-    lastY = y; ticking = false;
-  };
+  let ticking = false;
+  const onScroll = () => { header.classList.toggle("is-scrolled", scrollY > 8); ticking = false; };
   addEventListener("scroll", () => { if (!ticking) { requestAnimationFrame(onScroll); ticking = true; } }, { passive: true });
 
   /* Renovation notice pushes the header down while it is on screen. */
@@ -54,7 +40,7 @@
     toggle.setAttribute("aria-expanded", open);
     menu.setAttribute("aria-hidden", !open);
     toggle.querySelector(".label").textContent = open ? "Close" : "Menu";
-    if (open) { header.classList.remove("is-hidden"); setTimeout(() => $("a", menu)?.focus(), 250); }
+    if (open) setTimeout(() => $("a", menu)?.focus(), 250);
   };
   toggle?.addEventListener("click", () => setMenu(!root.classList.contains("menu-open")));
   d.addEventListener("keydown", (e) => { if (e.key === "Escape" && root.classList.contains("menu-open")) { setMenu(false); toggle.focus(); } });
@@ -304,11 +290,7 @@
       if (!group) return;
       const heading = $("h2", group) || group;
       const y = heading.getBoundingClientRect().top + scrollY;
-      const headerH = header.offsetHeight;
-      // Going down tucks the header away (the tabs then sit at the very top); going up brings it back.
-      const hide = y > scrollY && y - faqNav.offsetHeight - gap > 320;
-      lockHeader(hide);
-      const top = Math.max(0, y - faqNav.offsetHeight - (hide ? 0 : headerH) - gap);
+      const top = Math.max(0, y - faqNav.getBoundingClientRect().height - header.offsetHeight - gap);
       jumping = true; clearTimeout(jumpTimer);
       const done = () => {
         if (!jumping) return;
@@ -316,7 +298,6 @@
         // Settle exactly: photos loading above can shift the page during the scroll.
         const off = heading.getBoundingClientRect().top - (faqNav.getBoundingClientRect().bottom + gap);
         if (Math.abs(off) > 2) scrollTo({ top: scrollY + off, behavior: "instant" });
-        requestAnimationFrame(() => requestAnimationFrame(() => lockHeader(null)));
       };
       addEventListener("scrollend", done);
       jumpTimer = setTimeout(done, 4000);
