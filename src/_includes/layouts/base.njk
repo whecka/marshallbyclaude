@@ -22,13 +22,14 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
 {# Era: which amenity copy to show. Set at build time, then corrected by the visitor's
-   clock against midnight Jan 1 in Savannah. On /rooms/, Olive's checkout steps
-   (#/…/booking/…, #/…/reservations/…) hide the Rooms & Suites header. #}
+   clock against midnight Jan 1 in Savannah. On /rooms/, the Rooms & Suites header shows
+   only on Olive's main room list (#/hotel/ or its promo list #/hotel/group); every other
+   Olive page (room details, checkout, reservations…) hides it. #}
 <script>
 (function(d,w){var h=d.documentElement;
 h.className=h.className.replace("no-js","js");
 h.setAttribute("data-era",Date.now()>=Date.parse("{{ site.amenitySwitch }}")?"new":"current");
-function co(){h.classList.toggle("is-checkout",/\/(booking|reservations)(\/|$|\?)/.test(location.hash));}
+function co(){var s=location.hash.replace(/^#\/?/,"").split("?")[0].split("/").filter(Boolean);h.classList.toggle("is-olive-sub",s.length>1&&!(s.length===2&&s[1]==="group"));}
 co();w.addEventListener("hashchange",co);w.addEventListener("popstate",co);
 ["pushState","replaceState"].forEach(function(k){var f=history[k];history[k]=function(){var r=f.apply(this,arguments);co();return r;};});
 })(document,window);

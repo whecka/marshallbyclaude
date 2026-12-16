@@ -28,6 +28,7 @@
     header.classList.toggle("is-scrolled", y > 8);
     if (!root.classList.contains("menu-open")) header.classList.toggle("is-hidden", y > 320 && y > lastY + 4);
     if (y < lastY - 4 || y < 320) header.classList.remove("is-hidden");
+    root.classList.toggle("header-hidden", header.classList.contains("is-hidden"));
     lastY = y; ticking = false;
   };
   addEventListener("scroll", () => { if (!ticking) { requestAnimationFrame(onScroll); ticking = true; } }, { passive: true });
@@ -276,4 +277,28 @@
 
   /* Offers past their end date (pages built before it) */
   $$("[data-ends]").forEach((el) => { if (Date.now() >= Date.parse(el.dataset.ends)) el.remove(); });
+
+  /* FAQ: highlight the tab for the section in view, and keep it visible in the tab row */
+  const faqLinks = $$(".faq-nav a");
+  if (faqLinks.length && "IntersectionObserver" in window) {
+    const byId = new Map(faqLinks.map((a) => [a.getAttribute("href").slice(1), a]));
+    const fio = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        faqLinks.forEach((a) => a.classList.remove("is-current"));
+        const a = byId.get(e.target.id);
+        if (a) { a.classList.add("is-current"); a.scrollIntoView({ block: "nearest", inline: "center" }); }
+      });
+    }, { rootMargin: "-35% 0px -60% 0px" });
+    $$(".faq-group").forEach((g) => fio.observe(g));
+  }
+
+  /* Links to other websites open in a new tab (covers links added after the page loads) */
+  d.addEventListener("click", (e) => {
+    const a = e.target.closest && e.target.closest("a[href]");
+    if (!a || a.target || !/^https?:/.test(a.href)) return;
+    const host = new URL(a.href).hostname;
+    if (host === location.hostname || /(^|\.)marshallhouse\.com$/.test(host)) return;
+    a.target = "_blank"; a.rel = ((a.rel || "") + " noopener").trim();
+  }, true);
 })();

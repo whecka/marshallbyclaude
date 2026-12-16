@@ -396,7 +396,15 @@ button { font: inherit; color: inherit; text-transform: inherit; letter-spacing:
 .card h2, .card h3 { font: 400 clamp(1.8rem, 1.4rem + 1vw, 2.4rem)/.92 var(--f-headline-c); text-transform: uppercase; margin-bottom: .8rem; }
 
 /* ---------- FAQ ---------- */
-.faq-nav { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; list-style: none; padding: 0; margin: 0 0 3rem; }
+.faq-nav { position: sticky; top: var(--header-h); z-index: 20; display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; list-style: none; padding: .8rem 0; margin: 0 0 2.2rem; background: var(--paper); box-shadow: 0 1px 0 var(--rule); transition: top .35s var(--ease); }
+html.header-hidden .faq-nav { top: 0; }
+.faq-nav a.is-current { background: var(--navy); color: var(--cream); }
+.faq-group { scroll-margin-top: calc(var(--header-h) + 5.5rem); }
+@media (max-width: 760px) {
+  .faq-nav { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); }
+  .faq-nav::-webkit-scrollbar { display: none; }
+  .faq-nav li { flex: none; }
+}
 .faq-nav a { display: block; font: 500 .74rem/1 var(--f-ui); letter-spacing: .12em; text-transform: uppercase; padding: .85em 1.15em; border: 1px solid var(--rule); text-decoration: none; color: var(--navy); }
 .faq-nav a:hover { background: var(--navy); color: var(--cream); }
 .faq-group + .faq-group { margin-top: clamp(3rem, 6vw, 5rem); }
@@ -421,10 +429,10 @@ details.qa .a > div { overflow: hidden; }
 .portrait { container-type: inline-size; position: relative; max-width: 440px; margin-inline: auto; border: 2px solid var(--navy); }
 .portrait__inner { padding: 13cqi; }
 .portrait .corner { position: absolute; width: 26cqi; height: 26cqi; pointer-events: none; background: url(/assets/svg/frame-corners.svg) no-repeat; background-size: 309.6% 309.6%; }
-.portrait .corner.tl { top: 2.5cqi; left: 2.5cqi; background-position: 0 0; }
-.portrait .corner.tr { top: 2.5cqi; right: 2.5cqi; background-position: 100% 0; }
-.portrait .corner.bl { bottom: 2.5cqi; left: 2.5cqi; background-position: 0 100%; }
-.portrait .corner.br { bottom: 2.5cqi; right: 2.5cqi; background-position: 100% 100%; }
+.portrait .corner.tl { top: 0; left: 0; background-position: 0 0; }
+.portrait .corner.tr { top: 0; right: 0; background-position: 100% 0; }
+.portrait .corner.bl { bottom: 0; left: 0; background-position: 0 100%; }
+.portrait .corner.br { bottom: 0; right: 0; background-position: 100% 100%; }
 
 /* ---------- Events ---------- */
 .space { display: grid; gap: clamp(1.5rem, 4vw, 4rem); align-items: center; padding-block: clamp(2rem, 4vw, 3.5rem); border-top: 1px solid var(--rule); }
@@ -539,6 +547,10 @@ html[data-era="current"] [data-era="new"], html[data-era="new"] [data-era="curre
 /* Offer end date */
 .offer__ends { font: 500 .7rem/1.2 var(--f-ui); letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin: 0; }
 
-/* Olive checkout: hide the Rooms & Suites header; keep the content clear of the fixed header */
-.is-checkout .rooms-intro { display: none; }
-.is-checkout #brx-content { padding-top: var(--header-h); }
+/* Olive subpages (room details, checkout, reservations): hide the Rooms & Suites header;
+   keep the content clear of the fixed header */
+.is-olive-sub .rooms-intro { display: none; }
+.is-olive-sub #brx-content { padding-top: var(--header-h); }
+
+/* Event spaces: renovation flag */
+.space .kicker { margin-bottom: .6rem; }

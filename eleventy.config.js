@@ -80,6 +80,19 @@ export default function (eleventyConfig) {
   const offerEnd = (day) => new Date(Date.parse(`${day}T00:00:00-05:00`) + 864e5).toISOString();
   eleventyConfig.addFilter("offerEnd", offerEnd);
   eleventyConfig.addFilter("activeOffers", (list) => list.filter((o) => !o.ends || Date.now() < Date.parse(offerEnd(o.ends))));
+  // Links to other websites open in a new tab
+  eleventyConfig.addTransform("externalLinks", function (content) {
+    if (!(this.page.outputPath || "").endsWith(".html")) return content;
+    return content.replace(/<a\s[^>]*href="(https?:\/\/[^"]+)"[^>]*>/g, (tag, href) => {
+      let host = "";
+      try { host = new URL(href).hostname; } catch (e) { return tag; }
+      if (/(^|\.)marshallhouse\.com$/.test(host) || /\starget=/.test(tag)) return tag;
+      tag = /\srel="/.test(tag)
+        ? tag.replace(/\srel="([^"]*)"/, (m, r) => ` rel="${/noopener/.test(r) ? r : (r + " noopener").trim()}"`)
+        : tag.replace(/>$/, ' rel="noopener">');
+      return tag.replace(/>$/, ' target="_blank">');
+    });
+  });
   eleventyConfig.addFilter("json", (v) => JSON.stringify(v));
   eleventyConfig.addFilter("year", () => new Date().getFullYear());
   eleventyConfig.addGlobalData("buildEra", site.buildEra);
