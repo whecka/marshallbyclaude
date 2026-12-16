@@ -319,11 +319,12 @@
         requestAnimationFrame(() => requestAnimationFrame(() => lockHeader(null)));
       };
       addEventListener("scrollend", done);
-      jumpTimer = setTimeout(done, 2500);
+      jumpTimer = setTimeout(done, 4000);
+      // Move the tab row first: scrolling any other box after this would cancel the page's smooth scroll.
+      setCurrent(byId.get(id));
       const instant = !smooth || matchMedia("(prefers-reduced-motion: reduce)").matches;
       scrollTo({ top, behavior: instant ? "instant" : "smooth" });
       if (instant || Math.abs(top - scrollY) < 2) setTimeout(done, 400);
-      setCurrent(byId.get(id));
     };
     faqLinks.forEach((a) => a.addEventListener("click", (e) => {
       e.preventDefault();
