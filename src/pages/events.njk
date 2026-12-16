@@ -24,7 +24,6 @@ booking: false
     <article class="space" data-reveal>
       {% img s.img, s.alt, { sizes: "(min-width: 900px) 52vw, 94vw", cls: "notch" } %}
       <div>
-        {% if s.reno %}<p class="kicker">{% era "current", "span" %}Under renovation from January 1{% endera %}{% era "new", "span" %}Currently under renovation{% endera %}</p>{% endif %}
         <h2 class="h-section">{{ s.name }}</h2>
         <p style="margin-top:1rem">{{ s.body }}</p>
         <div class="specs">
@@ -34,6 +33,7 @@ booking: false
           <div><strong style="font-size:1.25rem;line-height:1.5">{{ s.privacy }}</strong>Privacy</div>
         </div>
         <a class="btn notch" href="#events-form">Book This Space</a>
+        {% if s.reno %}{% era "current" %}<div class="note"><strong>Coming January 1</strong>This space will be closed for renovation.</div>{% endera %}{% era "new" %}<div class="note"><strong>Under renovation</strong>This space is currently closed for renovation.</div>{% endera %}{% endif %}
       </div>
     </article>
     {%- endfor %}

@@ -278,19 +278,47 @@
   /* Offers past their end date (pages built before it) */
   $$("[data-ends]").forEach((el) => { if (Date.now() >= Date.parse(el.dataset.ends)) el.remove(); });
 
-  /* FAQ: highlight the tab for the section in view, and keep it visible in the tab row */
-  const faqLinks = $$(".faq-nav a");
-  if (faqLinks.length && "IntersectionObserver" in window) {
+  /* FAQ tabs: jump to a category with its heading just under the pinned tabs, and
+     highlight the category in view. While a jump is under way the highlight holds
+     still, and the tab row only ever scrolls sideways (never the page). */
+  const faqNav = $(".faq-nav");
+  if (faqNav) {
+    const faqLinks = $$("a", faqNav);
     const byId = new Map(faqLinks.map((a) => [a.getAttribute("href").slice(1), a]));
-    const fio = new IntersectionObserver((entries) => {
-      entries.forEach((e) => {
-        if (!e.isIntersecting) return;
-        faqLinks.forEach((a) => a.classList.remove("is-current"));
-        const a = byId.get(e.target.id);
-        if (a) { a.classList.add("is-current"); a.scrollIntoView({ block: "nearest", inline: "center" }); }
-      });
-    }, { rootMargin: "-35% 0px -60% 0px" });
-    $$(".faq-group").forEach((g) => fio.observe(g));
+    let jumping = false, jumpTimer;
+    const setCurrent = (a) => {
+      faqLinks.forEach((l) => l.classList.toggle("is-current", l === a));
+      if (a && faqNav.scrollWidth > faqNav.clientWidth) faqNav.scrollTo({ left: a.offsetLeft - (faqNav.clientWidth - a.offsetWidth) / 2, behavior: "smooth" });
+    };
+    const jumpTo = (id, smooth) => {
+      const group = d.getElementById(id);
+      if (!group) return;
+      const y = group.getBoundingClientRect().top + scrollY;
+      const down = y > scrollY;
+      const headerH = parseFloat(getComputedStyle(root).getPropertyValue("--header-h")) || header.offsetHeight;
+      // Scrolling down tucks the header away, so the tabs sit at the very top; scrolling up brings it back.
+      const top = Math.max(0, y - faqNav.offsetHeight - (down && y > 320 ? 0 : headerH) - 20);
+      jumping = true; clearTimeout(jumpTimer);
+      const done = () => { jumping = false; removeEventListener("scrollend", done); };
+      addEventListener("scrollend", done, { once: true });
+      jumpTimer = setTimeout(done, 1500);
+      scrollTo({ top, behavior: smooth && !matchMedia("(prefers-reduced-motion: reduce)").matches ? "smooth" : "auto" });
+      setCurrent(byId.get(id));
+    };
+    faqLinks.forEach((a) => a.addEventListener("click", (e) => {
+      e.preventDefault();
+      const id = a.getAttribute("href").slice(1);
+      history.replaceState(null, "", "#" + id);
+      jumpTo(id, true);
+    }));
+    if (location.hash && byId.has(location.hash.slice(1))) addEventListener("load", () => jumpTo(location.hash.slice(1), false), { once: true });
+    if ("IntersectionObserver" in window) {
+      const fio = new IntersectionObserver((entries) => {
+        if (jumping) return;
+        entries.forEach((e) => { if (e.isIntersecting) setCurrent(byId.get(e.target.id)); });
+      }, { rootMargin: "-30% 0px -65% 0px" });
+      $$(".faq-group").forEach((g) => fio.observe(g));
+    }
   }
 
   /* Links to other websites open in a new tab (covers links added after the page loads) */

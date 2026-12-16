@@ -399,7 +399,7 @@ button { font: inherit; color: inherit; text-transform: inherit; letter-spacing:
 .faq-nav { position: sticky; top: var(--header-h); z-index: 20; display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; list-style: none; padding: .8rem 0; margin: 0 0 2.2rem; background: var(--paper); box-shadow: 0 1px 0 var(--rule); transition: top .35s var(--ease); }
 html.header-hidden .faq-nav { top: 0; }
 .faq-nav a.is-current { background: var(--navy); color: var(--cream); }
-.faq-group { scroll-margin-top: calc(var(--header-h) + 5.5rem); }
+.faq-group { scroll-margin-top: calc(var(--header-h) + 8rem); }
 @media (max-width: 760px) {
   .faq-nav { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); }
   .faq-nav::-webkit-scrollbar { display: none; }
@@ -462,6 +462,7 @@ details.qa .a > div { overflow: hidden; }
 .site-footer { position: relative; background: var(--navy); color: var(--cream); }
 .site-footer a { color: var(--cream); }
 .site-footer a:hover { color: var(--red-light); }
+.site-footer .btn:hover { --bg: var(--cream); color: var(--navy); }
 .footer__sign { position: relative; height: clamp(220px, 32vw, 420px); }
 .footer__sign .pic { position: absolute; inset: 0; }
 .footer__sign::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 40%, var(--navy)); }
@@ -551,6 +552,3 @@ html[data-era="current"] [data-era="new"], html[data-era="new"] [data-era="curre
    keep the content clear of the fixed header */
 .is-olive-sub .rooms-intro { display: none; }
 .is-olive-sub #brx-content { padding-top: var(--header-h); }
-
-/* Event spaces: renovation flag */
-.space .kicker { margin-bottom: .6rem; }
