@@ -54,7 +54,7 @@ export default [
     items: [
       {
         current: { q: "Is breakfast available to guests at The Marshall House?", a: "Breakfast is served in the atrium from 7–10 am. Cost for breakfast for two guests is included in our $40+tax amenity fee, and children under age 13 eat free. Additional breakfasts are $15.95 each. Beginning January 1, breakfast becomes a grab-and-go selection of locally made offerings with freshly brewed coffee, during the same hours." },
-        new: { q: "Is breakfast available to guests at The Marshall House?", a: "Yes. Each morning from 7–10 am, a grab-and-go breakfast of thoughtfully curated, locally made offerings and freshly brewed coffee is set out for guests. It’s included in the $40+tax nightly amenity fee." },
+        new: { q: "Is breakfast available to guests at The Marshall House?", a: "Yes. Each morning from 7–10 am, a grab-and-go breakfast of thoughtfully curated, locally made offerings and freshly brewed coffee is set out for guests. It’s included for every guest in the room, covered by the $40+tax nightly amenity fee." },
       },
       {
         current: { q: "What is available during the Evening Reception at The Marshall House?", a: "Wine &amp; hors d’oeuvres are served in the Library from 5–6:30 pm. There’s also nightly entertainment, including a history talk, trivia game, and live music starting at 5:30 pm. Beginning January 1, the reception becomes an Evening Tea Social, with premium teas, pastries, and finger sandwiches alongside the same nightly entertainment." },
